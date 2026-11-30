@@ -90,7 +90,7 @@ footer a{color:var(--muted)}
   <form id="checkout-form" action="https://api.vellops.com/create-checkout-session.php" method="post">
     <div class="checkout">
       <div>
-        <div class="panel" style="margin-bottom:22px">
+        <div class="panel" id="start-panel" style="margin-bottom:22px">
           <h2>1 · How do you want to start?</h2>
           <div class="plan-pick">
             <label class="plan sel" id="start-trial-card">
@@ -128,6 +128,11 @@ footer a{color:var(--muted)}
               <input type="radio" name="plan" value="voice">
               <div><b>Voice — AI phone answering</b><div class="p">A separate Vellops product: an AI receptionist on your business line. Answers inbound calls day and night, takes messages, qualifies callers, books by your rules, and emails you a summary of every call. Starts with a free 7-day pilot.</div></div>
               <div class="amt">$247<small>/mo</small></div>
+            </label>
+            <label class="plan" id="plan-solo">
+              <input type="radio" name="plan" value="solo">
+              <div><b>Solo — self-serve</b><div class="p">Our self-serve chatbot: trained on your website pages and up to 25 of your FAQs, lead capture with instant email alerts, up to 150 conversations a month, and a monthly digest. You install it yourself with our step-by-step guide. No trial — covered by a 14-day money-back guarantee.</div></div>
+              <div class="amt">$39<small>/mo</small></div>
             </label>
           </div>
           <p id="annual-note" style="color:var(--muted);font-size:.85rem;margin-top:14px"><strong style="color:var(--ink)">No setup fee</strong> — your first charge is your first month. Month-to-month, no contract. Prefer to pay yearly? Annual billing takes 2 months off your plan price ($3,970 / $4,970 / $5,970 a year) — tell us in the chat or by reply after checkout and we'll set it up.</p>
@@ -174,7 +179,7 @@ footer a{color:var(--muted)}
 
         <p class="snote">Already a customer? Refer a business and get a month free when they sign up and pay. <a href="refer.html" style="color:var(--accent)">How referrals work</a></p>
 
-        <label class="bump">
+        <label class="bump" id="faq-bump">
           <input type="checkbox" name="faq_build" value="1" id="faq-box">
           <span><strong>Add a done-for-you FAQ build</strong> — we write/expand your website FAQ from your services &amp; prices so your chatbot launches with richer answers. <strong>One-time $149.</strong></span>
         </label>
@@ -205,7 +210,7 @@ footer a{color:var(--muted)}
 
 <script>
 (function(){
-  var plans = {starter:{name:'Starter', monthly:397}, standard:{name:'Standard', monthly:497}, enhanced:{name:'Premium', monthly:597}, voice:{name:'Voice', monthly:247}};
+  var plans = {starter:{name:'Starter', monthly:397}, standard:{name:'Standard', monthly:497}, enhanced:{name:'Premium', monthly:597}, voice:{name:'Voice', monthly:247}, solo:{name:'Solo', monthly:39}};
   var radios = document.querySelectorAll('input[name=plan]');
   var agree = document.getElementById('agree-box');
   var faqBox = document.getElementById('faq-box');
@@ -223,17 +228,19 @@ footer a{color:var(--muted)}
     try { localStorage.setItem('vellops_ref', String(qs.ref).toUpperCase()); } catch (e) {}
   }
   if (qs.plan === 'premium') qs.plan = 'enhanced';
-  if (qs.plan === 'starter' || qs.plan === 'standard' || qs.plan === 'enhanced' || qs.plan === 'voice') {
+  if (qs.plan === 'starter' || qs.plan === 'standard' || qs.plan === 'enhanced' || qs.plan === 'voice' || qs.plan === 'solo') {
     var qr = document.querySelector('input[name=plan][value="' + qs.plan + '"]');
     if (qr) qr.checked = true;
   }
   var savedRef = '';
   try { savedRef = (localStorage.getItem('vellops_ref') || '').toUpperCase(); } catch(e){}
   if (!/^[A-Z0-9]{2,8}-[A-Z0-9]{4}$/.test(savedRef)) savedRef = '';
+  var refInput = null;
   if (savedRef) {
     var ri = document.createElement('input');
-    ri.type = 'hidden'; ri.name = 'ref_code'; ri.value = savedRef;
+    ri.type = 'hidden'; ri.name = 'ref_code'; ri.value = savedRef; ri.id = 'ref-code-input';
     form.appendChild(ri);
+    refInput = ri;
   }
   function current(){ return document.querySelector('input[name=plan]:checked').value; }
   function startMode(){ var s = document.querySelector('input[name=start]:checked'); return s ? s.value : 'buy'; }
@@ -253,16 +260,42 @@ footer a{color:var(--muted)}
   // must say 21/day-22 whenever a referral code is carried, never 14/day-15.
   var REF_SUB = 'Start with a free 21-day live trial — $0 today, card required, and your first charge lands on day 22 only if you keep it. Or buy now and skip the trial. Either way: no setup fee, no contract, and your chatbot is live on your website in about 7 days — you approve every word it says before it goes live.';
   var REF_TRIAL_DESC = 'We build and install your chatbot on your real website. $0 today; your card is saved and the first monthly charge lands on day 22, only if you keep it. Cancel by reply before then and you never pay a cent.';
+  // Solo (2026-11-30): self-serve tier — no trial, no founding, no referral
+  // discount, no order bumps. Selecting Solo swaps the whole page to the
+  // Solo wording and hides every element that doesn't apply; the server
+  // enforces the same rules.
+  var SOLO_SUB = 'Solo is our self-serve chatbot: $39/month, charged today — no trial, no setup fee. We train it on your website pages and your FAQs, then email you a simple install kit: you paste one snippet into your website and it is live. Covered by a 14-day money-back guarantee.';
+  var SOLO_GUARANTEE = '<strong>Your 14-day promise:</strong> if Solo is not right for you, email us within 14 days of your first charge and we refund it in full and remove the chatbot. No form, no hassle.';
+  var SOLO_TERMS = 'I agree to the <a href="terms-of-service.html" target="_blank" rel="noopener">Vellops Terms of Service</a>, including the <strong>Solo terms (§20)</strong>: Solo is self-serve — I install the chatbot on my own website using the guide provided; it includes up to 150 conversations per month and a monthly digest email; it does not include appointment booking or done-for-you setup or training. If I email within 14 days of my first charge, that charge is refunded in full. There is no setup fee.';
+  var foundingAvail = false;
   function render(){
     var planKey = current();
     var p = plans[planKey];
     var isVoice = planKey === 'voice';
+    var isSolo = planKey === 'solo';
+    // Solo: no trial exists — force buy mode, clear every discount/bump
+    // control, and keep the referral code out of the submission (the $100
+    // coupon never applies to Solo; the server strips + logs it too).
+    if (isSolo) {
+      var buyRadio = document.querySelector('input[name=start][value="buy"]');
+      if (buyRadio) buyRadio.checked = true;
+      if (foundingCheck) foundingCheck.checked = false;
+      if (faqBox) faqBox.checked = false;
+      if (addonBox) addonBox.checked = false;
+      if (refInput) refInput.disabled = true;
+    } else if (refInput) {
+      refInput.disabled = false;
+    }
+    var startPanel = document.getElementById('start-panel');
+    if (startPanel) startPanel.style.display = isSolo ? 'none' : 'block';
+    var fbox = document.getElementById('founding-box');
+    if (fbox) fbox.style.display = (!isSolo && foundingAvail) ? 'flex' : 'none';
     var refTrial = !isVoice && !!savedRef;
     var trialDays = refTrial ? 21 : 14;
     var firstChargeDay = refTrial ? 22 : 15;
     var trial = startMode() === 'trial';
     var founding = !!(foundingCheck && foundingCheck.checked);
-    var refDisc = (!trial && savedRef && !founding) ? 100 : 0;
+    var refDisc = (!trial && savedRef && !founding && !isSolo) ? 100 : 0;
     // No setup fee. The referral $100 comes off the first monthly charge
     // (the server enforces the same math via a one-time coupon). A
     // Founding-3 claim beats the referral discount: $197/mo for the first
@@ -272,14 +305,16 @@ footer a{color:var(--muted)}
     // The FAQ bump is buy-now chatbot only: in trial mode a one-time
     // charge would land today and break the "$0 today" promise, and it
     // is a chatbot extra, not a Voice one (server enforces too).
-    var faqOff = trial || isVoice;
+    var faqOff = trial || isVoice || isSolo;
     if (faqOff && faqBox) { faqBox.checked = false; }
     if (faqBox) { faqBox.disabled = faqOff; faqBox.closest('.bump').style.opacity = faqOff ? '.5' : '1'; }
+    var faqBump = document.getElementById('faq-bump');
+    if (faqBump) faqBump.style.display = isSolo ? 'none' : 'flex';
     var faq = (faqBox && faqBox.checked) ? 149 : 0;
     // Voice add-on: chatbot plans only; it rides the same trial in trial
     // mode ($0 today) and the first paid invoice in buy mode.
     var addonBump = document.getElementById('voice-addon-bump');
-    if (addonBump) addonBump.style.display = isVoice ? 'none' : 'flex';
+    if (addonBump) addonBump.style.display = (isVoice || isSolo) ? 'none' : 'flex';
     if (isVoice && addonBox) addonBox.checked = false;
     var addon = (!isVoice && addonBox && addonBox.checked) ? 100 : 0;
     document.getElementById('sum-voice-row').style.display = addon ? 'flex' : 'none';
@@ -296,18 +331,18 @@ footer a{color:var(--muted)}
       ? (isVoice ? 'Voice — 7-day free pilot' : (p.name + ' — ' + trialDays + '-day free trial'))
       : (p.name + ' — monthly');
     document.getElementById('sum-plan-amt').textContent = trial ? '$0.00' : ('$' + mo.toFixed(2));
-    document.getElementById('sum-ref-banner').style.display = (!trial && savedRef && !founding) ? 'flex' : 'none';
+    document.getElementById('sum-ref-banner').style.display = (!trial && savedRef && !founding && !isSolo) ? 'flex' : 'none';
     document.getElementById('sum-total').textContent = '$' + ((trial ? 0 : mo) + faq + (trial ? 0 : addon)).toFixed(2);
     // Voice selection swaps the page copy to the Voice product; any
     // chatbot plan restores the original wording exactly.
-    document.getElementById('page-h1').textContent = isVoice ? 'Get Vellops Voice' : 'Get my AI chatbot';
-    document.getElementById('page-sub').textContent = isVoice ? VOICE_SUB : (refTrial ? REF_SUB : CHAT_SUB);
+    document.getElementById('page-h1').textContent = isSolo ? 'Get Vellops Solo' : (isVoice ? 'Get Vellops Voice' : 'Get my AI chatbot');
+    document.getElementById('page-sub').textContent = isSolo ? SOLO_SUB : (isVoice ? VOICE_SUB : (refTrial ? REF_SUB : CHAT_SUB));
     document.getElementById('trial-title').textContent = isVoice ? 'Free 7-day pilot' : (refTrial ? 'Free 21-day live trial' : 'Free 14-day live trial');
     document.getElementById('trial-desc').textContent = isVoice ? VOICE_TRIAL_DESC : (refTrial ? REF_TRIAL_DESC : CHAT_TRIAL_DESC);
-    document.getElementById('guarantee-box').innerHTML = isVoice ? VOICE_GUARANTEE : CHAT_GUARANTEE;
-    document.getElementById('terms-text').innerHTML = isVoice ? VOICE_TERMS : CHAT_TERMS;
+    document.getElementById('guarantee-box').innerHTML = isSolo ? SOLO_GUARANTEE : (isVoice ? VOICE_GUARANTEE : CHAT_GUARANTEE);
+    document.getElementById('terms-text').innerHTML = isSolo ? SOLO_TERMS : (isVoice ? VOICE_TERMS : CHAT_TERMS);
     var annualNote = document.getElementById('annual-note');
-    if (annualNote) annualNote.style.display = isVoice ? 'none' : 'block';
+    if (annualNote) annualNote.style.display = (isVoice || isSolo) ? 'none' : 'block';
     var note;
     if (trial) {
       if (isVoice) {
@@ -318,7 +353,9 @@ footer a{color:var(--muted)}
         if (founding) note = 'Due today is $0. Founding-3 claimed: your first 3 monthly charges are $' + (197 + addon) + ' — the first lands on day ' + firstChargeDay + ', only if you keep the chatbot — then $' + (p.monthly + addon) + '/month at standard pricing. Cancel by reply anytime.';
       }
     } else {
-      if (isVoice) {
+      if (isSolo) {
+        note = 'Due today is your first month. Then $39/month, billed monthly. No setup fee. No contract — cancel by reply or in the billing portal; service runs to the end of your paid period. Your first charge is covered by the 14-day money-back guarantee.';
+      } else if (isVoice) {
         note = 'Due today is your first month. Then $247/month, billed monthly. No setup fee. No contract — cancel by email; service runs to the end of your paid period.';
         if (founding) note = 'Founding-3 claimed: due today is $147 — your first 3 monthly charges are $147, then $247/month at standard pricing. No setup fee. No contract — cancel by email; service runs to the end of your paid period.';
         else if (savedRef) note = 'Your first month is $' + mo + ' after your $100 referral discount. ' + note;
@@ -331,7 +368,7 @@ footer a{color:var(--muted)}
     document.getElementById('sum-note').textContent = note;
     if (agree.checked) btn.textContent = trial
       ? (isVoice ? 'Start my 7-day pilot — $0 today' : 'Start my free trial — $0 today')
-      : (isVoice ? 'Get Vellops Voice — secure checkout' : 'Get my AI chatbot — secure checkout');
+      : (isSolo ? 'Get Vellops Solo — secure checkout' : (isVoice ? 'Get Vellops Voice — secure checkout' : 'Get my AI chatbot — secure checkout'));
   }
   radios.forEach(function(r){ r.addEventListener('change', render); });
   document.querySelectorAll('input[name=start]').forEach(function(r){ r.addEventListener('change', render); });
@@ -342,8 +379,9 @@ footer a{color:var(--muted)}
   try {
     fetch('https://api.vellops.com/founding-status.php', {cache:'no-store'}).then(function(r){ return r.json(); }).then(function(j){
       if (j && j.founding_available) {
+        foundingAvail = true;
         document.getElementById('founding-left').textContent = j.slots_left;
-        document.getElementById('founding-box').style.display = 'flex';
+        render();
       }
     }).catch(function(){});
   } catch(e) {}
