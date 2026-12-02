@@ -1,0 +1,94 @@
+{
+  "_comment": "Demo Drop knowledge file (mode b: client) for Solar 24 Hour Electrician. Facts harvested from the business's own website on 2026-12-02. Preview/demo use only - Vellops Demo Drop Pilot-18 Wave 1 Group A.",
+  "accent_color": "#0f766e",
+  "booking": {
+    "action": "lead",
+    "instructions": "Call 817-527-8140 to schedule, or leave your details here and we'll follow up by email.",
+    "link": null,
+    "checkout_url": null
+  },
+  "business_name": "Solar 24 Hour Electrician",
+  "client_id": "solar-24-hour-electrician",
+  "demo_chips": [
+    "Do you offer 24/7 emergency service?",
+    "What services do you offer?",
+    "What areas do you serve?"
+  ],
+  "contact": {
+    "email": "Service@Solar24HourElectrician.com",
+    "phone": "817-527-8140"
+  },
+  "fallback": "Great question - I don't want to guess on that one. You can reach Solar 24 Hour Electrician at 817-527-8140 or Service@Solar24HourElectrician.com, or leave your name and email here and we'll follow up.",
+  "faqs": [
+    {
+      "q": "Do you offer 24/7 emergency service?",
+      "a": "Yes - emergency electrical repairs day or night, 24/7/365, from licensed master electricians.",
+      "keywords": [
+        "emergency",
+        "24/7"
+      ]
+    },
+    {
+      "q": "Are you a franchise or call center?",
+      "a": "No. We're family-owned and Fort Worth-focused since 1999 - not a corporate call center or a franchise. When you call, you're talking to someone who knows Fort Worth homes.",
+      "keywords": [
+        "franchise",
+        "call center"
+      ]
+    },
+    {
+      "q": "Who runs the company?",
+      "a": "Solar 24 Hour Electrician was opened in 1999 by Lawerence Lewandowski, owner and master electrician, and it remains family-owned today.",
+      "keywords": [
+        "owner",
+        "who",
+        "lawerence"
+      ]
+    }
+  ],
+  "greeting": "Hi there! I'm the Solar 24 Hour Electrician assistant - happy to help with emergency repairs, panels, rewiring, lighting, generators, EV chargers, or any electrical question.",
+  "hours": "24/7 service, 365 days a year - day or night, we answer the call.",
+  "handoff_mode": "owner_text",
+  "identity_reply": "I'm the AI assistant for Solar 24 Hour Electrician - I'm an AI, not a person, and I'm happy to help with questions about our services. (This chat is a preview demo built by Vellops.)",
+  "handoff_ask": "Of course - happy to pass this to the team at Solar 24 Hour Electrician! What's the best email address for them to reach you at?",
+  "handoff_confirm": "Thank you so much! I've passed this to the Solar 24 Hour Electrician team with your email - they'll email you shortly.",
+  "lead_confirm": "Thank you so much, {name}! We've got your info - the Solar 24 Hour Electrician team will follow up by email very soon. Anything else I can help with?",
+  "lead_prompt": "I'd love to help with that! Could I grab your name, the best email, and a quick note about what you need? Or call us anytime at 817-527-8140.",
+  "location": "Fort Worth and surrounding communities, TX",
+  "pricing": {
+    "summary": "Pricing is provided by the business for each job - we show up with licensed electricians and the tools and parts to get the job done right the first time, with no subcontractors and no surprises. Contact us for pricing on your specific job."
+  },
+  "quick_replies": [
+    "What services do you offer?",
+    "What are your hours?",
+    "How do I get started?"
+  ],
+  "services": [
+    {
+      "name": "Emergency electrical repair",
+      "description": "24/7 emergency repair for power outages, sparking outlets, burning smells, storm and water damage."
+    },
+    {
+      "name": "Panel services",
+      "description": "100A to 200A panel upgrades, Federal Pacific and Zinsco replacements, breaker repairs and sub-panels."
+    },
+    {
+      "name": "Complete home rewiring",
+      "description": "Whole-house rewiring, knob-and-tube and aluminum wiring remediation, to current code."
+    },
+    {
+      "name": "Lighting, outlets and ceiling fans",
+      "description": "Lighting installation and design, outlets and switches, ceiling fans and ventilation."
+    },
+    {
+      "name": "Generators and EV chargers",
+      "description": "Standby generator installation and maintenance, and Level 2 EV charger installation including Tesla Wall Connectors."
+    },
+    {
+      "name": "Commercial electrical and smart home",
+      "description": "Commercial electrical work plus smart home integration, code compliance and safety inspections."
+    }
+  ],
+  "tagline": "Fort Worth's trusted electrician since 1999 - 24 hours a day",
+  "website": "https://www.solar24hourelectrician.com/"
+}

@@ -1,0 +1,86 @@
+{
+  "_comment": "Demo Drop knowledge file (mode b: client) for Victory Heating & Air Conditioning. Facts harvested from the business's own website on 2026-12-02. Preview/demo use only - Vellops Demo Drop Pilot-18 Wave 1 Group A.",
+  "accent_color": "#0f766e",
+  "booking": {
+    "action": "lead",
+    "instructions": "Call 770-899-6334 to schedule, or leave your details here and we'll follow up by email.",
+    "link": null,
+    "checkout_url": null
+  },
+  "business_name": "Victory Heating & Air Conditioning",
+  "client_id": "victory-heating-air-conditioning",
+  "demo_chips": [
+    "Do you offer 24/7 emergency service?",
+    "Are your prices flat-rate or hourly?",
+    "Do you service every brand?"
+  ],
+  "contact": {
+    "email": "service@victoryhvacr.com",
+    "phone": "770-899-6334"
+  },
+  "fallback": "Great question - I don't want to guess on that one. You can reach Victory Heating & Air Conditioning at 770-899-6334 or service@victoryhvacr.com, or leave your name and email here and we'll follow up.",
+  "faqs": [
+    {
+      "q": "Do you offer 24/7 emergency service?",
+      "a": "Yes. A live dispatcher answers day or night, and we hold same-day slots every day of the week.",
+      "keywords": [
+        "emergency",
+        "24/7"
+      ]
+    },
+    {
+      "q": "Are your prices flat-rate or hourly?",
+      "a": "Flat-rate, always. You approve the total price before we lift a wrench, so there are no billing surprises.",
+      "keywords": [
+        "flat",
+        "hourly",
+        "price"
+      ]
+    },
+    {
+      "q": "Do you service every brand?",
+      "a": "Yes. Trane, Carrier, Lennox, Goodman, Bryant, Rheem, Amana, Daikin and everything in between.",
+      "keywords": [
+        "brand",
+        "service"
+      ]
+    }
+  ],
+  "greeting": "Hi there! I'm the Victory Heating & Air Conditioning assistant - happy to help with heating, cooling, repairs, or emergency service. Se habla español.",
+  "hours": "Mon-Fri 7 AM - 6 PM, Sat 7 AM - 3 PM, with 24/7 emergency service - a live dispatcher answers day or night.",
+  "handoff_mode": "owner_text",
+  "identity_reply": "I'm the AI assistant for Victory Heating & Air Conditioning - I'm an AI, not a person, and I'm happy to help with questions about our services. (This chat is a preview demo built by Vellops.)",
+  "handoff_ask": "Of course - happy to pass this to the team at Victory Heating & Air Conditioning! What's the best email address for them to reach you at?",
+  "handoff_confirm": "Thank you so much! I've passed this to the Victory Heating & Air Conditioning team with your email - they'll email you shortly.",
+  "lead_confirm": "Thank you so much, {name}! We've got your info - the Victory Heating & Air Conditioning team will follow up by email very soon. Anything else I can help with?",
+  "lead_prompt": "I'd love to help with that! Could I grab your name, the best email, and a quick note about what you need? Or call us anytime at 770-899-6334.",
+  "location": "Snellville and Gwinnett County / Metro Atlanta, GA",
+  "pricing": {
+    "summary": "Flat-rate pricing, always - you approve the total price before any work starts. The Victory Comfort Club starts at $16/month with two precision tune-ups a year, 15% off every repair, priority scheduling and no overtime fees. Financing includes 0% interest plans with approved credit. Specific job pricing is provided by the business in your upfront quote."
+  },
+  "quick_replies": [
+    "What services do you offer?",
+    "What are your hours?",
+    "How do I get started?"
+  ],
+  "services": [
+    {
+      "name": "Heating and AC repair",
+      "description": "Expert repairs by NATE-certified technicians, with a full diagnostic and an upfront flat-rate quote."
+    },
+    {
+      "name": "System installation",
+      "description": "New system installation with financing options, including 0% interest plans with approved credit."
+    },
+    {
+      "name": "Victory Comfort Club maintenance",
+      "description": "Two 22-point precision tune-ups a year, priority dispatch, 15% off repairs and no overtime fees, starting at $16/month."
+    },
+    {
+      "name": "Duct cleaning",
+      "description": "Duct cleaning services for homes across Metro Atlanta."
+    }
+  ],
+  "tagline": "Local heating and air comfort experts in Gwinnett County",
+  "website": "https://victoryhvacr.com/"
+}

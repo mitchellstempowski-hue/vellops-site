@@ -1,0 +1,94 @@
+{
+  "_comment": "Demo Drop knowledge file (mode b: client) for Hometown Roofing. Facts harvested from the business's own website on 2026-12-02. Preview/demo use only - Vellops Demo Drop Pilot-18 Wave 1 Group B.",
+  "accent_color": "#0f766e",
+  "booking": {
+    "action": "lead",
+    "instructions": "Call 843-331-5850 to schedule, or leave your details here and we'll follow up by email.",
+    "link": null,
+    "checkout_url": null
+  },
+  "business_name": "Hometown Roofing",
+  "client_id": "hometown-roofing",
+  "demo_chips": [
+    "Do you offer free inspections?",
+    "What warranty do you offer?",
+    "What areas do you serve?"
+  ],
+  "contact": {
+    "email": "info@hometownroofingsc.com",
+    "phone": "843-331-5850"
+  },
+  "fallback": "Great question - I don't want to guess on that one. You can reach Hometown Roofing at 843-331-5850 or info@hometownroofingsc.com, or leave your name and email here and we'll follow up.",
+  "faqs": [
+    {
+      "q": "Do you offer free inspections?",
+      "a": "Yes - free personal onsite roof inspections, available 24/7 for storm emergencies.",
+      "keywords": [
+        "free inspection",
+        "inspection"
+      ]
+    },
+    {
+      "q": "What warranty do you offer?",
+      "a": "A 20-year labor warranty on new asphalt architectural shingle and standing seam metal roofs, 10-year labor on Tuffrib metal, and up to a 50-year manufacturer warranty through Owens Corning Platinum Preferred status.",
+      "keywords": [
+        "warranty",
+        "guarantee"
+      ]
+    },
+    {
+      "q": "How long have you been in business?",
+      "a": "Hometown Roofing has served the Lowcountry for 5 generations; the company was established in Summerville in 1997.",
+      "keywords": [
+        "how long",
+        "since",
+        "generations"
+      ]
+    }
+  ],
+  "greeting": "Hi there! I'm the Hometown Roofing assistant - happy to help with questions about our services, pricing, or booking a job.",
+  "hours": "Available 24 hours a day, 7 days a week.",
+  "handoff_mode": "owner_text",
+  "identity_reply": "I'm the AI assistant for Hometown Roofing - I'm an AI, not a person, and I'm happy to help with questions about our services. (This chat is a preview demo built by Vellops.)",
+  "handoff_ask": "Of course - happy to pass this to the team at Hometown Roofing! What's the best email address for them to reach you at?",
+  "handoff_confirm": "Thank you so much! I've passed this to the Hometown Roofing team with your email - they'll email you shortly.",
+  "lead_confirm": "Thank you so much, {name}! We've got your info - the Hometown Roofing team will follow up by email very soon. Anything else I can help with?",
+  "lead_prompt": "I'd love to help with that! Could I grab your name, the best email, and a quick note about what you need? Or call us anytime at 843-331-5850.",
+  "location": "Summerville, Charleston and the Charleston Lowcountry, South Carolina",
+  "pricing": {
+    "summary": "Pricing is provided by the business on request - free hands-on inspections and free quotes, transparent pricing with no hidden fees, and flexible financing is available."
+  },
+  "quick_replies": [
+    "What services do you offer?",
+    "What are your hours?",
+    "How do I get started?"
+  ],
+  "services": [
+    {
+      "name": "Roof replacement",
+      "description": "Full tear-off and replacement with premium Owens Corning shingles."
+    },
+    {
+      "name": "Roof repair",
+      "description": "Repair of leaks, damaged shingles and flashing, with fast 24/7 response."
+    },
+    {
+      "name": "Roof inspection",
+      "description": "Free personal onsite inspections - we walk your roof ourselves."
+    },
+    {
+      "name": "Storm damage and insurance help",
+      "description": "Complete documentation to support your insurance claim after hail, wind or hurricane damage, plus emergency tarping."
+    },
+    {
+      "name": "Metal roofing",
+      "description": "Metal roofing installation with custom cuts."
+    },
+    {
+      "name": "Commercial roofing",
+      "description": "Flat roofs, TPO and metal roofing for Lowcountry businesses."
+    }
+  ],
+  "tagline": "Summerville roofing contractor - 5 generations, Owens Corning Platinum Preferred",
+  "website": "https://www.hometownroofingsc.com/"
+}

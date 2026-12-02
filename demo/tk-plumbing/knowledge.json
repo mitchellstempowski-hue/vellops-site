@@ -1,0 +1,96 @@
+{
+  "_comment": "Demo Drop knowledge file (mode b: client) for TK Plumbing. Facts harvested from the business's own website on 2026-12-02. Preview/demo use only - Vellops Demo Drop Pilot-18 Wave 1 Group B.",
+  "accent_color": "#0f766e",
+  "booking": {
+    "action": "lead",
+    "instructions": "Call 941-392-3846 to schedule, or leave your details here and we'll follow up by email.",
+    "link": null,
+    "checkout_url": null
+  },
+  "business_name": "TK Plumbing",
+  "client_id": "tk-plumbing",
+  "demo_chips": [
+    "How much does a plumber cost in Sarasota?",
+    "How fast can you get here?",
+    "Do you offer 24/7 emergency service?"
+  ],
+  "contact": {
+    "email": "info@tkplumbing941.com",
+    "phone": "941-392-3846"
+  },
+  "fallback": "Great question - I don't want to guess on that one. You can reach TK Plumbing at 941-392-3846 or info@tkplumbing941.com, or leave your name and email here and we'll follow up.",
+  "faqs": [
+    {
+      "q": "How fast can you get to my home?",
+      "a": "For emergencies in Sarasota, Bradenton, Venice and most of the Suncoast, typical on-site arrival is 30-60 minutes, and we answer in under two minutes, 24/7.",
+      "keywords": [
+        "how fast",
+        "arrival",
+        "emergency"
+      ]
+    },
+    {
+      "q": "How much does a plumber cost in Sarasota?",
+      "a": "Most service calls fall between $150 and $450. Drain cleaning typically runs $179-$320, water heater installs $1,400-$2,800, and slab leak detection $250-$550 - with a written quote before work begins.",
+      "keywords": [
+        "cost",
+        "price",
+        "how much"
+      ]
+    },
+    {
+      "q": "Do you charge for a service call?",
+      "a": "There is a small diagnostic fee, waived if you book the repair with us.",
+      "keywords": [
+        "service call",
+        "trip charge",
+        "fee"
+      ]
+    }
+  ],
+  "greeting": "Hi there! I'm the TK Plumbing assistant - happy to help with questions about our services, pricing, or booking a job.",
+  "hours": "Mon-Fri open 24 hours; Sat 9 AM-5 PM; Sun closed. Emergency calls are taken 24/7.",
+  "handoff_mode": "owner_text",
+  "identity_reply": "I'm the AI assistant for TK Plumbing - I'm an AI, not a person, and I'm happy to help with questions about our services. (This chat is a preview demo built by Vellops.)",
+  "handoff_ask": "Of course - happy to pass this to the team at TK Plumbing! What's the best email address for them to reach you at?",
+  "handoff_confirm": "Thank you so much! I've passed this to the TK Plumbing team with your email - they'll email you shortly.",
+  "lead_confirm": "Thank you so much, {name}! We've got your info - the TK Plumbing team will follow up by email very soon. Anything else I can help with?",
+  "lead_prompt": "I'd love to help with that! Could I grab your name, the best email, and a quick note about what you need? Or call us anytime at 941-392-3846.",
+  "location": "Sarasota, Bradenton, Venice and the Suncoast, Florida",
+  "pricing": {
+    "summary": "Most service calls fall between $150 and $450 depending on the job. Drain cleaning typically runs $179-$320, water heater installs $1,400-$2,800, and slab leak detection $250-$550. You get a written, fixed quote before any work begins, and the trip charge is $0 with a booked repair."
+  },
+  "quick_replies": [
+    "What services do you offer?",
+    "What are your hours?",
+    "How do I get started?"
+  ],
+  "services": [
+    {
+      "name": "Emergency plumbing",
+      "description": "24/7 emergency response - on-site in 30-60 minutes for most of the Suncoast."
+    },
+    {
+      "name": "Slab leak detection",
+      "description": "Same-day detection of hidden leaks under concrete slabs, no floor demolition required."
+    },
+    {
+      "name": "Drain cleaning and hydro jetting",
+      "description": "Clearing drains and main lines, including hydro jetting."
+    },
+    {
+      "name": "Water heaters",
+      "description": "Installation and repair of tank and tankless water heaters."
+    },
+    {
+      "name": "Repiping",
+      "description": "Whole-home repiping for aging Florida homes."
+    },
+    {
+      "name": "Trenchless sewer repair",
+      "description": "Trenchless pipe lining (CIPP) for sewer repair without trenching the yard."
+    }
+  ],
+  "tagline": "Sarasota's family-run plumber - live answer in under 2 minutes, 24/7",
+  "website": "https://tkplumbing941.com/"
+}

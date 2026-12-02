@@ -1,0 +1,94 @@
+{
+  "_comment": "Demo Drop knowledge file (mode b: client) for P D Roofing. Facts harvested from the business's own website on 2026-12-02. Preview/demo use only - Vellops Demo Drop Pilot-18 Wave 1 Group A.",
+  "accent_color": "#0f766e",
+  "booking": {
+    "action": "lead",
+    "instructions": "Call (313) 790-5946 to schedule, or leave your details here and we'll follow up by email.",
+    "link": null,
+    "checkout_url": null
+  },
+  "business_name": "P D Roofing",
+  "client_id": "p-d-roofing",
+  "demo_chips": [
+    "How much does a roof replacement cost?",
+    "How long does a roof replacement take?",
+    "Do you help with insurance claims?"
+  ],
+  "contact": {
+    "email": "dema@pdroofme.com",
+    "phone": "(313) 790-5946"
+  },
+  "fallback": "Great question - I don't want to guess on that one. You can reach P D Roofing at (313) 790-5946 or dema@pdroofme.com, or leave your name and email here and we'll follow up.",
+  "faqs": [
+    {
+      "q": "How much does a roof replacement cost?",
+      "a": "Every roof is different, so we don't post one-size-fits-all prices. You can get a ballpark in about a minute with our satellite estimator, and we follow up with a free on-site inspection before locking in a flat, itemized quote.",
+      "keywords": [
+        "cost",
+        "how much",
+        "price"
+      ]
+    },
+    {
+      "q": "How long does a roof replacement take?",
+      "a": "Most residential replacements are done in one to two days, from tear-off to the final magnetic sweep for nails. We schedule inspections the same week in most cases.",
+      "keywords": [
+        "how long",
+        "take"
+      ]
+    },
+    {
+      "q": "Are you licensed and insured in Michigan?",
+      "a": "Yes. P D Roofing is licensed and insured - Michigan builder's license #2102163038. Every replacement is backed by a workmanship warranty on top of the manufacturer's shingle warranty.",
+      "keywords": [
+        "licensed",
+        "insured"
+      ]
+    }
+  ],
+  "greeting": "Hi there! I'm the P D Roofing assistant - happy to help with roof replacement, repairs, flat roofs, storm damage, or a free quote.",
+  "hours": "Mon-Sat 8 AM - 7 PM. Sunday: emergency calls only. We respond to emergency leaks and storm damage within 24 hours.",
+  "handoff_mode": "owner_text",
+  "identity_reply": "I'm the AI assistant for P D Roofing - I'm an AI, not a person, and I'm happy to help with questions about our services. (This chat is a preview demo built by Vellops.)",
+  "handoff_ask": "Of course - happy to pass this to the team at P D Roofing! What's the best email address for them to reach you at?",
+  "handoff_confirm": "Thank you so much! I've passed this to the P D Roofing team with your email - they'll email you shortly.",
+  "lead_confirm": "Thank you so much, {name}! We've got your info - the P D Roofing team will follow up by email very soon. Anything else I can help with?",
+  "lead_prompt": "I'd love to help with that! Could I grab your name, the best email, and a quick note about what you need? Or call us anytime at (313) 790-5946.",
+  "location": "Detroit and Wayne, Oakland and Macomb Counties, MI",
+  "pricing": {
+    "summary": "Free on-site inspections with a flat, itemized quote, valid for 30 days. You can also get a ballpark price range in about a minute with the satellite estimator on our site. Specific pricing is provided by the business after the free inspection."
+  },
+  "quick_replies": [
+    "What services do you offer?",
+    "What are your hours?",
+    "How do I get started?"
+  ],
+  "services": [
+    {
+      "name": "Roof replacement",
+      "description": "Full tear-off and re-roof with architectural shingles and factory-certified installation."
+    },
+    {
+      "name": "Commercial and flat roofing",
+      "description": "Flat and low-slope roofs for storefronts, offices, warehouses, churches, and apartment buildings."
+    },
+    {
+      "name": "Roof repair",
+      "description": "Leaks, missing shingles, flashing, and vent boots - diagnosed honestly and fixed to last."
+    },
+    {
+      "name": "Storm and hail damage",
+      "description": "We document the damage and walk you through the insurance claim."
+    },
+    {
+      "name": "Roof coatings, gutters and inspections",
+      "description": "Silicone and elastomeric coatings, seamless gutters and guards, and written inspection reports with photos."
+    },
+    {
+      "name": "Emergency tarping",
+      "description": "Active leak or storm damage - we secure your roof fast to stop water before it ruins your interior."
+    }
+  ],
+  "tagline": "Metro Detroit roofing contractor - roofs built for Michigan weather",
+  "website": "https://pdroofme.com/"
+}

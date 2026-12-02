@@ -1,0 +1,96 @@
+{
+  "_comment": "Demo Drop knowledge file (mode b: client) for The Pipefather Plumbing & Drain. Facts harvested from the business's own website on 2026-12-02. Preview/demo use only - Vellops Demo Drop Pilot-18 Wave 1 Group A.",
+  "accent_color": "#0f766e",
+  "booking": {
+    "action": "lead",
+    "instructions": "Call (440) 640-7711 to schedule, or leave your details here and we'll follow up by email.",
+    "link": null,
+    "checkout_url": null
+  },
+  "business_name": "The Pipefather Plumbing & Drain",
+  "client_id": "the-pipefather-plumbing-drain",
+  "demo_chips": [
+    "Do you charge for an estimate?",
+    "Do you charge extra for emergencies?",
+    "What areas do you serve?"
+  ],
+  "contact": {
+    "email": "info@thepipefather.com",
+    "phone": "(440) 640-7711"
+  },
+  "fallback": "Great question - I don't want to guess on that one. You can reach The Pipefather Plumbing & Drain at (440) 640-7711 or info@thepipefather.com, or leave your name and email here and we'll follow up.",
+  "faqs": [
+    {
+      "q": "Do you charge for an estimate?",
+      "a": "No. Estimates are free and there is no obligation. We look at the job and give you the price before any work starts.",
+      "keywords": [
+        "estimate",
+        "charge",
+        "free"
+      ]
+    },
+    {
+      "q": "Do you charge extra for emergencies?",
+      "a": "No. Emergency calls are answered 24 hours a day, 7 days a week, and there is no emergency service fee.",
+      "keywords": [
+        "emergency",
+        "extra",
+        "after hours"
+      ]
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Yes. The Pipefather is an Ohio-licensed plumbing contractor, license #51828, and fully insured.",
+      "keywords": [
+        "licensed",
+        "insured",
+        "license"
+      ]
+    }
+  ],
+  "greeting": "Hi there! I'm The Pipefather Plumbing & Drain assistant - happy to help with drains, sewer lines, water heaters, leaks, or a free estimate.",
+  "hours": "Mon-Fri 8 AM - 8 PM, Sat-Sun 8 AM - 5 PM. Emergency calls are answered 24/7, and there is no emergency service fee.",
+  "handoff_mode": "owner_text",
+  "identity_reply": "I'm the AI assistant for The Pipefather Plumbing & Drain - I'm an AI, not a person, and I'm happy to help with questions about our services. (This chat is a preview demo built by Vellops.)",
+  "handoff_ask": "Of course - happy to pass this to the team at The Pipefather Plumbing & Drain! What's the best email address for them to reach you at?",
+  "handoff_confirm": "Thank you so much! I've passed this to the The Pipefather Plumbing & Drain team with your email - they'll email you shortly.",
+  "lead_confirm": "Thank you so much, {name}! We've got your info - the The Pipefather Plumbing & Drain team will follow up by email very soon. Anything else I can help with?",
+  "lead_prompt": "I'd love to help with that! Could I grab your name, the best email, and a quick note about what you need? Or call us anytime at (440) 640-7711.",
+  "location": "North Olmsted and Cleveland's west side suburbs, Ohio",
+  "pricing": {
+    "summary": "Estimates are free and there is no obligation - we look at the job and give you the price before any work starts. There is no emergency service fee. Specific job pricing is provided by the business after seeing the job."
+  },
+  "quick_replies": [
+    "What services do you offer?",
+    "What are your hours?",
+    "How do I get started?"
+  ],
+  "services": [
+    {
+      "name": "Drain cleaning",
+      "description": "Drain cleaning for clogged sinks, floor drains and lines."
+    },
+    {
+      "name": "Sewer line repair and replacement",
+      "description": "Sewer line work, with camera inspection on sewer and drain jobs."
+    },
+    {
+      "name": "Hydro jetting",
+      "description": "Hydro jetting to clear underground pipes and roots."
+    },
+    {
+      "name": "Hot water tanks",
+      "description": "Hot water tank replacement and service."
+    },
+    {
+      "name": "Sump pumps and backwater valves",
+      "description": "Sump pump and backwater valve work for west side basements."
+    },
+    {
+      "name": "Emergency plumbing",
+      "description": "Emergency calls answered 24/7 with no emergency service fee."
+    }
+  ],
+  "tagline": "The family plumber for Cleveland's west side",
+  "website": "https://www.thepipefather.com/"
+}

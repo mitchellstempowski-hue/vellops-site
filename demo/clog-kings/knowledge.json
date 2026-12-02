@@ -1,0 +1,97 @@
+{
+  "_comment": "Demo Drop knowledge file (mode b: client) for Clog Kings LLC. Facts harvested from the business's own website on 2026-12-02. Preview/demo use only - Vellops Demo Drop Pilot-18 Wave 1 Group B.",
+  "accent_color": "#0f766e",
+  "booking": {
+    "action": "lead",
+    "instructions": "Call (727) 479-4028 to schedule, or leave your details here and we'll follow up by email.",
+    "link": null,
+    "checkout_url": null
+  },
+  "business_name": "Clog Kings LLC",
+  "client_id": "clog-kings",
+  "demo_chips": [
+    "Do you give free quotes?",
+    "Are you open 24/7?",
+    "What services do you offer?"
+  ],
+  "contact": {
+    "email": "info@clogkingsllc.com",
+    "phone": "(727) 479-4028"
+  },
+  "fallback": "Great question - I don't want to guess on that one. You can reach Clog Kings at (727) 479-4028 or info@clogkingsllc.com, or leave your name and email here and we'll follow up.",
+  "faqs": [
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Yes - Florida certified plumbing contractor, license CFC1429816, insured for homes and businesses.",
+      "keywords": [
+        "licensed",
+        "insured",
+        "license"
+      ]
+    },
+    {
+      "q": "Do you give free quotes?",
+      "a": "Yes - we look at the problem and give you a free quote before any work starts.",
+      "keywords": [
+        "free quote",
+        "estimate",
+        "cost"
+      ]
+    },
+    {
+      "q": "Are you really open 24/7?",
+      "a": "Yes - we answer 24 hours a day, seven days a week.",
+      "keywords": [
+        "24/7",
+        "open",
+        "hours",
+        "emergency"
+      ]
+    }
+  ],
+  "greeting": "Hi there! I'm the Clog Kings assistant - happy to help with questions about our services, pricing, or booking a job.",
+  "hours": "Open 24/7, every day of the year.",
+  "handoff_mode": "owner_text",
+  "identity_reply": "I'm the AI assistant for Clog Kings - I'm an AI, not a person, and I'm happy to help with questions about our services. (This chat is a preview demo built by Vellops.)",
+  "handoff_ask": "Of course - happy to pass this to the team at Clog Kings! What's the best email address for them to reach you at?",
+  "handoff_confirm": "Thank you so much! I've passed this to the Clog Kings team with your email - they'll email you shortly.",
+  "lead_confirm": "Thank you so much, {name}! We've got your info - the Clog Kings team will follow up by email very soon. Anything else I can help with?",
+  "lead_prompt": "I'd love to help with that! Could I grab your name, the best email, and a quick note about what you need? Or call us anytime at (727) 479-4028.",
+  "location": "St. Petersburg and Pinellas, Hillsborough and Pasco counties, Florida",
+  "pricing": {
+    "summary": "We do not publish set prices - we look at the problem and give you a free quote before any work starts. Current coupons: $50 off water heater install, water softener install, hydro jetting, and the snake and camera combo - mention the coupon when you call."
+  },
+  "quick_replies": [
+    "What services do you offer?",
+    "What are your hours?",
+    "How do I get started?"
+  ],
+  "services": [
+    {
+      "name": "Drain cleaning and hydro jetting",
+      "description": "Clearing drains and lines, including hydro jetting."
+    },
+    {
+      "name": "Sewer camera inspection, repair and epoxy lining",
+      "description": "Camera inspections before any sewer recommendation, plus repair, replacement and epoxy pipe lining."
+    },
+    {
+      "name": "Water heaters - tank and tankless",
+      "description": "Install and repair, including Rinnai and Navien tankless units."
+    },
+    {
+      "name": "Whole-home repiping",
+      "description": "Replacing galvanized, polybutylene or repeatedly leaking supply pipe."
+    },
+    {
+      "name": "Leak detection and repair",
+      "description": "Tracing hidden leaks, including slab leaks, then repairing them."
+    },
+    {
+      "name": "Toilets and general plumbing repair",
+      "description": "Toilet repair and replacement, faucets, valves and everyday repairs."
+    }
+  ],
+  "tagline": "Family-owned plumber in St. Petersburg, open 24/7",
+  "website": "https://www.clogkingsllc.com/"
+}

@@ -1,0 +1,92 @@
+{
+  "_comment": "Demo Drop knowledge file (mode b: client) for Palmetto State Roofing. Facts harvested from the business's own website on 2026-12-02. Preview/demo use only - Vellops Demo Drop Pilot-18 Wave 1 Group B.",
+  "accent_color": "#0f766e",
+  "booking": {
+    "action": "lead",
+    "instructions": "Call 803-419-0600 to schedule, or leave your details here and we'll follow up by email.",
+    "link": null,
+    "checkout_url": null
+  },
+  "business_name": "Palmetto State Roofing",
+  "client_id": "palmetto-state-roofing",
+  "demo_chips": [
+    "Do you offer free estimates?",
+    "What roofing materials do you specialize in?",
+    "How long does a slate roof last?"
+  ],
+  "contact": {
+    "email": "hello@palmettostateroofing.com",
+    "phone": "803-419-0600"
+  },
+  "fallback": "Great question - I don't want to guess on that one. You can reach Palmetto State Roofing at 803-419-0600 or hello@palmettostateroofing.com, or leave your name and email here and we'll follow up.",
+  "faqs": [
+    {
+      "q": "Do you offer free estimates?",
+      "a": "Yes - free detailed estimates, and financing options are available.",
+      "keywords": [
+        "free estimate",
+        "estimate",
+        "financing"
+      ]
+    },
+    {
+      "q": "How long does a slate roof last?",
+      "a": "Natural slate can last 100+ years with proper maintenance.",
+      "keywords": [
+        "slate last",
+        "lifespan",
+        "how long"
+      ]
+    },
+    {
+      "q": "What areas do you serve?",
+      "a": "Columbia, SC and surrounding areas, across South Carolina with select work in Augusta.",
+      "keywords": [
+        "areas",
+        "serve",
+        "where"
+      ]
+    }
+  ],
+  "greeting": "Hi there! I'm the Palmetto State Roofing assistant - happy to help with questions about our services, pricing, or booking a job.",
+  "hours": "Mon-Fri 8:00 AM-5:00 PM.",
+  "handoff_mode": "owner_text",
+  "identity_reply": "I'm the AI assistant for Palmetto State Roofing - I'm an AI, not a person, and I'm happy to help with questions about our services. (This chat is a preview demo built by Vellops.)",
+  "handoff_ask": "Of course - happy to pass this to the team at Palmetto State Roofing! What's the best email address for them to reach you at?",
+  "handoff_confirm": "Thank you so much! I've passed this to the Palmetto State Roofing team with your email - they'll email you shortly.",
+  "lead_confirm": "Thank you so much, {name}! We've got your info - the Palmetto State Roofing team will follow up by email very soon. Anything else I can help with?",
+  "lead_prompt": "I'd love to help with that! Could I grab your name, the best email, and a quick note about what you need? Or call us anytime at 803-419-0600.",
+  "location": "Columbia and across South Carolina, with select work in Augusta",
+  "pricing": {
+    "summary": "Pricing is provided by the business on request - we offer free detailed estimates and financing options are available."
+  },
+  "quick_replies": [
+    "What services do you offer?",
+    "What are your hours?",
+    "How do I get started?"
+  ],
+  "services": [
+    {
+      "name": "Slate roofing",
+      "description": "Natural slate installation and historic restoration - 100+ year lifespan with proper maintenance."
+    },
+    {
+      "name": "Tile roofing",
+      "description": "Clay and concrete tile in Spanish, flat, interlocking, barrel and mission profiles, plus repair and restoration."
+    },
+    {
+      "name": "Metal roofing",
+      "description": "Standing seam metal roofing for homes, churches and commercial properties."
+    },
+    {
+      "name": "Copper gutters and roofing",
+      "description": "Custom-fabricated copper gutters, flashing, caps and roof accents."
+    },
+    {
+      "name": "Repairs and full replacement",
+      "description": "Detailed roof inspections, repairs and full replacement."
+    }
+  ],
+  "tagline": "Slate, metal, tile and copper roofing in Columbia since 1984",
+  "website": "https://palmettostateroofing.com/"
+}

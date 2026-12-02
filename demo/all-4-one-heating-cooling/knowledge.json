@@ -1,0 +1,91 @@
+{
+  "_comment": "Demo Drop knowledge file (mode b: client) for All 4 One Heating & Cooling. Facts harvested from the business's own website on 2026-12-02. Preview/demo use only - Vellops Demo Drop Pilot-18 Wave 1 Group A.",
+  "accent_color": "#0f766e",
+  "booking": {
+    "action": "lead",
+    "instructions": "Call (816) 699-8366 to schedule, or leave your details here and we'll follow up by email.",
+    "link": null,
+    "checkout_url": null
+  },
+  "business_name": "All 4 One Heating & Cooling",
+  "client_id": "all-4-one-heating-cooling",
+  "demo_chips": [
+    "What services do you offer?",
+    "Do you offer emergency service?",
+    "Are you licensed in Kansas and Missouri?"
+  ],
+  "contact": {
+    "email": "info@all4onekc.com",
+    "phone": "(816) 699-8366"
+  },
+  "fallback": "Great question - I don't want to guess on that one. You can reach All 4 One Heating & Cooling at (816) 699-8366 or info@all4onekc.com, or leave your name and email here and we'll follow up.",
+  "faqs": [
+    {
+      "q": "Are you licensed in Kansas and Missouri?",
+      "a": "Yes. All 4 One holds a Johnson County, Kansas contractor license and a Kansas City, Missouri contractor license, so the same team can handle a job on either side of the state line.",
+      "keywords": [
+        "licensed",
+        "kansas",
+        "missouri"
+      ]
+    },
+    {
+      "q": "Do you offer emergency service?",
+      "a": "Yes. We answer emergency calls for no-heat, no-cooling, and major plumbing failures, with a team ready to respond quickly across the metro.",
+      "keywords": [
+        "emergency",
+        "24/7"
+      ]
+    },
+    {
+      "q": "How does getting help work?",
+      "a": "Call or book online and describe the issue, a licensed technician inspects the full system and explains the repair and its price before any work starts, and most repairs are completed during that same appointment.",
+      "keywords": [
+        "how",
+        "process",
+        "book"
+      ]
+    }
+  ],
+  "greeting": "Hi there! I'm the All 4 One Heating & Cooling assistant - happy to help with heating, cooling, plumbing, water heaters, or emergency service.",
+  "hours": "Open 24 hours, Monday through Sunday, with 24/7 emergency service.",
+  "handoff_mode": "owner_text",
+  "identity_reply": "I'm the AI assistant for All 4 One Heating & Cooling - I'm an AI, not a person, and I'm happy to help with questions about our services. (This chat is a preview demo built by Vellops.)",
+  "handoff_ask": "Of course - happy to pass this to the team at All 4 One Heating & Cooling! What's the best email address for them to reach you at?",
+  "handoff_confirm": "Thank you so much! I've passed this to the All 4 One Heating & Cooling team with your email - they'll email you shortly.",
+  "lead_confirm": "Thank you so much, {name}! We've got your info - the All 4 One Heating & Cooling team will follow up by email very soon. Anything else I can help with?",
+  "lead_prompt": "I'd love to help with that! Could I grab your name, the best email, and a quick note about what you need? Or call us anytime at (816) 699-8366.",
+  "location": "The Kansas City metro, on both the Kansas and Missouri sides",
+  "pricing": {
+    "summary": "Current specials include 10% off AC installation, $100 off furnace installation, $25 off furnace repair, $50 off fixture installation, 15% off duct cleaning, and $25 off residential maintenance. Financing is available for larger projects. Specific job pricing is provided by the business after a full diagnostic."
+  },
+  "quick_replies": [
+    "What services do you offer?",
+    "What are your hours?",
+    "How do I get started?"
+  ],
+  "services": [
+    {
+      "name": "Furnace, boiler and heat pump services",
+      "description": "Repair, maintenance and installation of furnaces, boilers and heat pumps, specializing in high-efficiency Carrier systems."
+    },
+    {
+      "name": "AC and mini-split services",
+      "description": "Repair, maintenance and installation of central air conditioners and ductless mini-split systems."
+    },
+    {
+      "name": "Plumbing services",
+      "description": "Leak repair, clogged drains, fixture installation, and re-piping for homes and businesses."
+    },
+    {
+      "name": "Water heater services",
+      "description": "Repair, maintenance and installation of tank and tankless water heaters."
+    },
+    {
+      "name": "Commercial HVAC and plumbing",
+      "description": "Installation, maintenance and repair for commercial systems, with 24/7 emergency service."
+    }
+  ],
+  "tagline": "Full-service HVAC and plumbing for Kansas City homes and businesses",
+  "website": "https://all4onekc.com/"
+}

@@ -1,0 +1,96 @@
+{
+  "_comment": "Demo Drop knowledge file (mode b: client) for Falling Star Home Services. Facts harvested from the business's own website on 2026-12-02. Preview/demo use only - Vellops Demo Drop Pilot-18 Wave 1 Group B.",
+  "accent_color": "#0f766e",
+  "booking": {
+    "action": "lead",
+    "instructions": "Call (719) 217-1681 to schedule, or leave your details here and we'll follow up by email.",
+    "link": null,
+    "checkout_url": null
+  },
+  "business_name": "Falling Star Home Services",
+  "client_id": "falling-star-home-services",
+  "demo_chips": [
+    "What services do you offer?",
+    "Do you offer a maintenance plan?",
+    "What are your hours?"
+  ],
+  "contact": {
+    "email": "info@fallingstarhvac.com",
+    "phone": "(719) 217-1681"
+  },
+  "fallback": "Great question - I don't want to guess on that one. You can reach Falling Star Home Services at (719) 217-1681 or info@fallingstarhvac.com, or leave your name and email here and we'll follow up.",
+  "faqs": [
+    {
+      "q": "Who founded Falling Star?",
+      "a": "Falling Star was founded in 2021 by Josh and Brad, two military veterans.",
+      "keywords": [
+        "founded",
+        "veteran",
+        "owner"
+      ]
+    },
+    {
+      "q": "Do you offer a maintenance plan?",
+      "a": "Yes - Comfort Club plans include priority service, seasonal tune-ups and member savings, and signing up includes a free HVAC tune-up.",
+      "keywords": [
+        "maintenance",
+        "plan",
+        "tune-up",
+        "comfort club"
+      ]
+    },
+    {
+      "q": "What services do you offer?",
+      "a": "Heating, cooling, indoor air quality, maintenance plans, plumbing and commercial HVAC across Colorado Springs and El Paso County.",
+      "keywords": [
+        "services",
+        "offer"
+      ]
+    }
+  ],
+  "greeting": "Hi there! I'm the Falling Star Home Services assistant - happy to help with questions about our services, pricing, or booking a job.",
+  "hours": "Mon-Fri 8 AM-5 PM; Sat-Sun closed (per the site's published business hours).",
+  "handoff_mode": "owner_text",
+  "identity_reply": "I'm the AI assistant for Falling Star Home Services - I'm an AI, not a person, and I'm happy to help with questions about our services. (This chat is a preview demo built by Vellops.)",
+  "handoff_ask": "Of course - happy to pass this to the team at Falling Star Home Services! What's the best email address for them to reach you at?",
+  "handoff_confirm": "Thank you so much! I've passed this to the Falling Star Home Services team with your email - they'll email you shortly.",
+  "lead_confirm": "Thank you so much, {name}! We've got your info - the Falling Star Home Services team will follow up by email very soon. Anything else I can help with?",
+  "lead_prompt": "I'd love to help with that! Could I grab your name, the best email, and a quick note about what you need? Or call us anytime at (719) 217-1681.",
+  "location": "Colorado Springs and El Paso County, Colorado",
+  "pricing": {
+    "summary": "Pricing is provided by the business on request - transparent pricing on every job, backed by our Best Price Promise. Maintenance plan members save on repairs and replacements and get a free HVAC tune-up."
+  },
+  "quick_replies": [
+    "What services do you offer?",
+    "What are your hours?",
+    "How do I get started?"
+  ],
+  "services": [
+    {
+      "name": "Heating repair and replacement",
+      "description": "Furnace repairs, replacements and emergency heating service."
+    },
+    {
+      "name": "AC installation and repair",
+      "description": "Central AC installations, swamp cooler repairs and cooling service."
+    },
+    {
+      "name": "Indoor air quality",
+      "description": "Air purifiers and whole-home humidifiers."
+    },
+    {
+      "name": "Maintenance plans and tune-ups",
+      "description": "AC and furnace tune-ups; Comfort Club plans with priority service and member savings."
+    },
+    {
+      "name": "Plumbing",
+      "description": "Faucet installation through full sewer line replacement."
+    },
+    {
+      "name": "Commercial HVAC",
+      "description": "Commercial heating and cooling for Colorado Springs businesses."
+    }
+  ],
+  "tagline": "Veteran-operated HVAC and plumbing in Colorado Springs",
+  "website": "https://fallingstarhvac.com/"
+}

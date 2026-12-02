@@ -1,0 +1,91 @@
+{
+  "_comment": "Demo Drop knowledge file (mode b: client) for Greenlee Roofing. Facts harvested from the business's own website on 2026-12-02. Preview/demo use only - Vellops Demo Drop Pilot-18 Wave 1 Group B.",
+  "accent_color": "#0f766e",
+  "booking": {
+    "action": "lead",
+    "instructions": "Call (541) 316-9567 to schedule, or leave your details here and we'll follow up by email.",
+    "link": null,
+    "checkout_url": null
+  },
+  "business_name": "Greenlee Roofing",
+  "client_id": "greenlee-roofing",
+  "demo_chips": [
+    "Is the roof inspection free?",
+    "How long does a shingle roof last here?",
+    "What services do you offer?"
+  ],
+  "contact": {
+    "email": "hello@greenleeroofing.com",
+    "phone": "(541) 316-9567"
+  },
+  "fallback": "Great question - I don't want to guess on that one. You can reach Greenlee Roofing at (541) 316-9567 or hello@greenleeroofing.com, or leave your name and email here and we'll follow up.",
+  "faqs": [
+    {
+      "q": "Is the roof inspection free?",
+      "a": "Yes - free, with no obligation. A roofer, not a salesperson, walks your roof and you get a written assessment and proposal, usually the next business day.",
+      "keywords": [
+        "inspection free",
+        "free inspection",
+        "inspection"
+      ]
+    },
+    {
+      "q": "How long does a shingle roof last in Central Oregon?",
+      "a": "About 18 to 20 years in our experience, and today's shingles should do better.",
+      "keywords": [
+        "how long",
+        "last",
+        "shingle roof"
+      ]
+    },
+    {
+      "q": "What warranty do you provide?",
+      "a": "A ten-year workmanship warranty, which transfers to the next owner with the original contract and paid-in-full invoice.",
+      "keywords": [
+        "warranty",
+        "workmanship"
+      ]
+    }
+  ],
+  "greeting": "Hi there! I'm the Greenlee Roofing assistant - happy to help with questions about our services, pricing, or booking a job.",
+  "hours": "Mon-Fri 8:00 AM-5:00 PM. During business hours we get back to you within the hour, the same way you reached us.",
+  "handoff_mode": "owner_text",
+  "identity_reply": "I'm the AI assistant for Greenlee Roofing - I'm an AI, not a person, and I'm happy to help with questions about our services. (This chat is a preview demo built by Vellops.)",
+  "handoff_ask": "Of course - happy to pass this to the team at Greenlee Roofing! What's the best email address for them to reach you at?",
+  "handoff_confirm": "Thank you so much! I've passed this to the Greenlee Roofing team with your email - they'll email you shortly.",
+  "lead_confirm": "Thank you so much, {name}! We've got your info - the Greenlee Roofing team will follow up by email very soon. Anything else I can help with?",
+  "lead_prompt": "I'd love to help with that! Could I grab your name, the best email, and a quick note about what you need? Or call us anytime at (541) 316-9567.",
+  "location": "Central Oregon - Bend, Redmond, Sunriver, Sisters, La Pine, Prineville, Madras, Powell Butte and Camp Sherman",
+  "pricing": {
+    "summary": "Pricing is provided by the business on request - roof inspections are free with no obligation, and you get a written assessment and a line-item proposal, usually the next business day. Financing is available through Service Finance."
+  },
+  "quick_replies": [
+    "What services do you offer?",
+    "What are your hours?",
+    "How do I get started?"
+  ],
+  "services": [
+    {
+      "name": "Roof replacement",
+      "description": "Full roof replacement for Central Oregon homes."
+    },
+    {
+      "name": "Roof repair",
+      "description": "Repair for leaks, flashing, pipe gaskets and skylights."
+    },
+    {
+      "name": "Metal roofing",
+      "description": "Metal roofing installation."
+    },
+    {
+      "name": "Commercial roofing",
+      "description": "Low-slope and TPO roofing for businesses."
+    },
+    {
+      "name": "Roof snow removal",
+      "description": "Snow and ice services when winter gets serious."
+    }
+  ],
+  "tagline": "Central Oregon's family-owned roofing company since 1993",
+  "website": "https://www.greenleeroofing.com/"
+}

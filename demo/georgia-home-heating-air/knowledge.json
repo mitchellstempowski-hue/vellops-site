@@ -1,0 +1,85 @@
+{
+  "_comment": "Demo Drop knowledge file (mode b: client) for Georgia Home Heating & Air. Facts harvested from the business's own website on 2026-12-02. Preview/demo use only - Vellops Demo Drop Pilot-18 Wave 1 Group A.",
+  "accent_color": "#0f766e",
+  "booking": {
+    "action": "lead",
+    "instructions": "Call (404) 661-8529 to schedule, or leave your details here and we'll follow up by email.",
+    "link": null,
+    "checkout_url": null
+  },
+  "business_name": "Georgia Home Heating & Air",
+  "client_id": "georgia-home-heating-air",
+  "demo_chips": [
+    "Do you offer same-day repairs?",
+    "How do your prices compare?",
+    "What services do you offer?"
+  ],
+  "contact": {
+    "email": "georgiahome@georgiahomeac.com",
+    "phone": "(404) 661-8529"
+  },
+  "fallback": "Great question - I don't want to guess on that one. You can reach Georgia Home Heating & Air at (404) 661-8529 or georgiahome@georgiahomeac.com, or leave your name and email here and we'll follow up.",
+  "faqs": [
+    {
+      "q": "Do you offer emergency or same-day HVAC repairs?",
+      "a": "Yes. Because we are a local, independent shop, we prioritize our North Georgia neighbors and can often get a technician to your door the same day you call.",
+      "keywords": [
+        "same day",
+        "emergency"
+      ]
+    },
+    {
+      "q": "How often should I schedule HVAC maintenance?",
+      "a": "We recommend scheduling maintenance at least twice a year: once in the spring for your air conditioning system and once in the fall for your heating system.",
+      "keywords": [
+        "maintenance",
+        "how often"
+      ]
+    },
+    {
+      "q": "Will I have to deal with a high-pressure salesperson?",
+      "a": "Never. When you call us, you get a certified technician who diagnoses the problem and gives you an honest, fixed-rate quote, not a sales pitch.",
+      "keywords": [
+        "salesperson",
+        "pressure"
+      ]
+    }
+  ],
+  "greeting": "Hi there! I'm the Georgia Home Heating & Air assistant - happy to help with AC or heating repair, installation, maintenance, or indoor air quality.",
+  "hours": "Monday to Sunday, 24 hours, with same-day or next-day service often available because we are local.",
+  "handoff_mode": "owner_text",
+  "identity_reply": "I'm the AI assistant for Georgia Home Heating & Air - I'm an AI, not a person, and I'm happy to help with questions about our services. (This chat is a preview demo built by Vellops.)",
+  "handoff_ask": "Of course - happy to pass this to the team at Georgia Home Heating & Air! What's the best email address for them to reach you at?",
+  "handoff_confirm": "Thank you so much! I've passed this to the Georgia Home Heating & Air team with your email - they'll email you shortly.",
+  "lead_confirm": "Thank you so much, {name}! We've got your info - the Georgia Home Heating & Air team will follow up by email very soon. Anything else I can help with?",
+  "lead_prompt": "I'd love to help with that! Could I grab your name, the best email, and a quick note about what you need? Or call us anytime at (404) 661-8529.",
+  "location": "Woodstock, Alpharetta, Milton, Marietta and Metro Atlanta, GA",
+  "pricing": {
+    "summary": "Pricing is provided by the business as a clear, fixed-rate quote after diagnosis - no high-pressure sales pitch. Federal tax credits of 30% (up to $2,000) for high-efficiency heat pumps and up to $600 for high-efficiency central AC may apply, and we help you choose a system that maximizes these savings."
+  },
+  "quick_replies": [
+    "What services do you offer?",
+    "What are your hours?",
+    "How do I get started?"
+  ],
+  "services": [
+    {
+      "name": "AC and heating repair",
+      "description": "No-nonsense repairs with a certified technician, not a salesperson, and an honest fixed-rate quote."
+    },
+    {
+      "name": "System installation",
+      "description": "High-efficiency system installation, properly sized and installed for your home."
+    },
+    {
+      "name": "Routine maintenance",
+      "description": "Seasonal maintenance to keep your system running efficiently all year."
+    },
+    {
+      "name": "Indoor air quality",
+      "description": "Air purifiers, high-quality filters, duct cleaning and other indoor air quality solutions."
+    }
+  ],
+  "tagline": "Trusted Atlanta HVAC services without the big company prices",
+  "website": "https://georgiahomeac.com/"
+}

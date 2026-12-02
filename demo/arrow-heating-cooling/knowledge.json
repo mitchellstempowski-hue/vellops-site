@@ -1,0 +1,91 @@
+{
+  "_comment": "Demo Drop knowledge file (mode b: client) for Arrow Heating & Cooling. Facts harvested from the business's own website on 2026-12-02. Preview/demo use only - Vellops Demo Drop Pilot-18 Wave 1 Group A.",
+  "accent_color": "#0f766e",
+  "booking": {
+    "action": "lead",
+    "instructions": "Call 765-623-5756 to schedule, or leave your details here and we'll follow up by email.",
+    "link": null,
+    "checkout_url": null
+  },
+  "business_name": "Arrow Heating & Cooling",
+  "client_id": "arrow-heating-cooling",
+  "demo_chips": [
+    "Do you offer free second opinions?",
+    "What does emergency service cost?",
+    "What maintenance plans do you offer?"
+  ],
+  "contact": {
+    "email": "powervac@comcast.net",
+    "phone": "765-623-5756"
+  },
+  "fallback": "Great question - I don't want to guess on that one. You can reach Arrow Heating & Cooling at 765-623-5756 or powervac@comcast.net, or leave your name and email here and we'll follow up.",
+  "faqs": [
+    {
+      "q": "Do you offer free second opinions?",
+      "a": "Yes - free second opinions from the owner himself, Paul Clark. If your furnace, AC, or boiler can be fixed, we'll tell you.",
+      "keywords": [
+        "second opinion",
+        "free"
+      ]
+    },
+    {
+      "q": "Do you charge extra for emergency or after-hours service?",
+      "a": "No. Arrow offers 24/7 emergency service at the same price any day of the year - no after-hours markup and no holiday surcharge.",
+      "keywords": [
+        "emergency",
+        "after hours",
+        "extra"
+      ]
+    },
+    {
+      "q": "What areas do you serve?",
+      "a": "We serve Anderson, Muncie, Noblesville and the surrounding I-69 corridor - roughly within 50 miles of Anderson, Indiana.",
+      "keywords": [
+        "areas",
+        "serve",
+        "where"
+      ]
+    }
+  ],
+  "greeting": "Hi there! I'm the Arrow Heating & Cooling assistant - happy to help with furnace, AC, boiler, or duct cleaning questions, second opinions, or emergency service.",
+  "hours": "24/7 emergency service, every day of the year including weekends and holidays - at the same price as any other service call, with no after-hours markup.",
+  "handoff_mode": "owner_text",
+  "identity_reply": "I'm the AI assistant for Arrow Heating & Cooling - I'm an AI, not a person, and I'm happy to help with questions about our services. (This chat is a preview demo built by Vellops.)",
+  "handoff_ask": "Of course - happy to pass this to the team at Arrow Heating & Cooling! What's the best email address for them to reach you at?",
+  "handoff_confirm": "Thank you so much! I've passed this to the Arrow Heating & Cooling team with your email - they'll email you shortly.",
+  "lead_confirm": "Thank you so much, {name}! We've got your info - the Arrow Heating & Cooling team will follow up by email very soon. Anything else I can help with?",
+  "lead_prompt": "I'd love to help with that! Could I grab your name, the best email, and a quick note about what you need? Or call us anytime at 765-623-5756.",
+  "location": "Anderson, Muncie, Noblesville and the I-69 corridor, Indiana",
+  "pricing": {
+    "summary": "Free second opinions from the owner. Maintenance plans: a Yearly Agreement at less than $5/month, and a 5-Year Service Package at $599 total ($119.80/year) including free duct cleanings. Financing is available through Synchrony. Repair and installation pricing is provided by the business after a real diagnosis."
+  },
+  "quick_replies": [
+    "What services do you offer?",
+    "What are your hours?",
+    "How do I get started?"
+  ],
+  "services": [
+    {
+      "name": "HVAC repair",
+      "description": "Honest repair for all brands and system types - gas, oil and electric furnaces, heat pumps, geothermal, boilers and split AC."
+    },
+    {
+      "name": "Furnace and AC installation",
+      "description": "Full furnace and AC system installation, warranty-backed, from an authorized American Standard dealer."
+    },
+    {
+      "name": "Certified duct cleaning",
+      "description": "Nationally certified duct cleaning with a truck-mounted American Caddy Vac system, camera inspection before and after."
+    },
+    {
+      "name": "24/7 emergency service",
+      "description": "True 24-hour emergency service at the same rate any day, any hour - no after-hours upcharge."
+    },
+    {
+      "name": "Maintenance plans",
+      "description": "Yearly and 5-year maintenance agreements with tune-ups, priority service and parts and labor discounts."
+    }
+  ],
+  "tagline": "Family-owned HVAC in Anderson, Indiana since 1960",
+  "website": "https://callarrowhvac.com/"
+}

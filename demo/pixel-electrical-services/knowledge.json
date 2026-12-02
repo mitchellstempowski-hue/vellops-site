@@ -1,0 +1,90 @@
+{
+  "_comment": "Demo Drop knowledge file (mode b: client) for Pixel Electrical Services. Facts harvested from the business's own website on 2026-12-02. Preview/demo use only - Vellops Demo Drop Pilot-18 Wave 1 Group A.",
+  "accent_color": "#0f766e",
+  "booking": {
+    "action": "lead",
+    "instructions": "Call 682-350-3154 to schedule, or leave your details here and we'll follow up by email.",
+    "link": null,
+    "checkout_url": null
+  },
+  "business_name": "Pixel Electrical Services",
+  "client_id": "pixel-electrical-services",
+  "demo_chips": [
+    "Do you offer 24/7 emergency service?",
+    "What areas do you serve?",
+    "How does your pricing work?"
+  ],
+  "contact": {
+    "email": "Emergency@PixelElectricalServices.com",
+    "phone": "682-350-3154"
+  },
+  "fallback": "Great question - I don't want to guess on that one. You can reach Pixel Electrical Services at 682-350-3154 or Emergency@PixelElectricalServices.com, or leave your name and email here and we'll follow up.",
+  "faqs": [
+    {
+      "q": "What areas do you serve?",
+      "a": "Our primary area is Bedford, Colleyville, Grapevine, North Richland Hills, Southlake and Keller, and we also serve the greater DFW metroplex including Arlington, Fort Worth, Irving, Coppell, Flower Mound, Lewisville, Grand Prairie and Mansfield.",
+      "keywords": [
+        "areas",
+        "serve"
+      ]
+    },
+    {
+      "q": "How does your pricing work?",
+      "a": "Upfront pricing - you'll know the cost before we start. No surprises, no hidden fees, just honest, transparent pricing.",
+      "keywords": [
+        "pricing",
+        "cost",
+        "upfront"
+      ]
+    },
+    {
+      "q": "Are you licensed and insured?",
+      "a": "Yes - fully licensed master electricians, with comprehensive liability insurance and workers' comp coverage.",
+      "keywords": [
+        "licensed",
+        "insured"
+      ]
+    }
+  ],
+  "greeting": "Hi there! I'm the Pixel Electrical Services assistant - happy to help with emergency electrical, panel upgrades, rewiring, lighting, or generator work.",
+  "hours": "Always open - 24/7 emergency service, day and night.",
+  "handoff_mode": "owner_text",
+  "identity_reply": "I'm the AI assistant for Pixel Electrical Services - I'm an AI, not a person, and I'm happy to help with questions about our services. (This chat is a preview demo built by Vellops.)",
+  "handoff_ask": "Of course - happy to pass this to the team at Pixel Electrical Services! What's the best email address for them to reach you at?",
+  "handoff_confirm": "Thank you so much! I've passed this to the Pixel Electrical Services team with your email - they'll email you shortly.",
+  "lead_confirm": "Thank you so much, {name}! We've got your info - the Pixel Electrical Services team will follow up by email very soon. Anything else I can help with?",
+  "lead_prompt": "I'd love to help with that! Could I grab your name, the best email, and a quick note about what you need? Or call us anytime at 682-350-3154.",
+  "location": "Bedford and the DFW area, TX",
+  "pricing": {
+    "summary": "Upfront pricing - you'll know the cost before we start, with no surprises and no hidden fees. Specific pricing is provided by the business before work begins."
+  },
+  "quick_replies": [
+    "What services do you offer?",
+    "What are your hours?",
+    "How do I get started?"
+  ],
+  "services": [
+    {
+      "name": "24/7 emergency electrical",
+      "description": "Emergency electrical service, always here when you need us - Ernesto has responded to late-night power outages within the hour."
+    },
+    {
+      "name": "Panel upgrades",
+      "description": "Full panel upgrades for home additions and modern electrical loads, passing inspection first try."
+    },
+    {
+      "name": "Rewiring",
+      "description": "Whole-home and kitchen rewiring, including historic farmhouse rewiring."
+    },
+    {
+      "name": "Lighting and fixtures",
+      "description": "New lighting fixtures, landscape lighting, ceiling fans, outlets and GFCI installation."
+    },
+    {
+      "name": "Generator installation",
+      "description": "Generator consultation and installation for backup power peace of mind."
+    }
+  ],
+  "tagline": "Your neighborhood electrician in Bedford, TX since 2008",
+  "website": "http://pixelelectricalservices.com/"
+}
