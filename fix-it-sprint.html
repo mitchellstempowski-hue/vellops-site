@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fix-It Sprint — Google &amp; Missed-Call Fix for Plumbers | $397, Done in 7 Days — Vellops</title>
+<meta name="description" content="The Vellops Fix-It Sprint: we audit your Google Business Profile and what happens when you miss a call, fix both, and hand you a before/after report in 7 days. One flat price: $397. Now booking Metro Detroit plumbing companies.">
+<meta property="og:title" content="Fix-It Sprint — Your Google listing, fixed in 7 days">
+<meta property="og:description" content="Categories, services, citations and missed-call text-back — fixed, tested, and proven with a before/after report. One flat $397. No subscription.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vellops.com/fix-it-sprint.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<style>
+:root{
+  --bg:#0b1220; --bg2:#0f1a30; --card:#131f38; --line:#22304f;
+  --ink:#f2f6ff; --muted:#a7b4cf;
+  --accent:#3ddc84; --accent-d:#22b867; --gold:#ffc24b;
+  --radius:14px; --max:1080px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:50;background:rgba(11,18,32,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-inner{max-width:var(--max);margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.3px;text-decoration:none;color:var(--ink)}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:22px;align-items:center}
+.nav-links a.nl{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:600}
+.nav-links a.nl:hover{color:var(--ink)}
+@media(max-width:720px){.nav-links a.nl{display:none}}
+.btn{display:inline-block;background:var(--accent);color:#06130b;font-weight:700;text-decoration:none;padding:13px 26px;border-radius:10px;font-size:1rem;transition:.15s;border:none;cursor:pointer}
+.btn:hover{background:var(--accent-d);transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent);background:transparent;transform:none}
+.nav-cta{padding:10px 18px;font-size:.92rem;white-space:nowrap}
+.announce{background:var(--gold);color:#3a2a00;text-align:center;font-size:.9rem;font-weight:600;padding:10px 16px}
+.announce a{color:#3a2a00;font-weight:800}
+.guarantee{max-width:780px;margin:0 auto 26px;background:rgba(255,194,75,.08);border:1px solid var(--gold);border-radius:var(--radius);padding:16px 20px;text-align:center;color:var(--muted);font-size:.95rem}
+.guarantee strong{color:var(--gold)}
+.hero{padding:72px 0 60px;text-align:center;background:radial-gradient(700px 380px at 50% -60px,#1a2c55 0%,var(--bg) 70%)}
+.badge{display:inline-block;font-size:.8rem;font-weight:600;color:var(--accent);border:1px solid var(--accent-d);border-radius:999px;padding:6px 16px;margin-bottom:22px;letter-spacing:.4px}
+h1{font-size:clamp(2.1rem,5.4vw,3.4rem);line-height:1.15;font-weight:800;margin-bottom:18px}
+h1 .hl{color:var(--accent)}
+.lede{font-size:1.13rem;color:var(--muted);max-width:660px;margin:0 auto 30px}
+.lede strong{color:var(--ink)}
+.cta-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:48px}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:780px;margin:0 auto;text-align:left}
+@media(max-width:640px){.trust{grid-template-columns:1fr;max-width:420px}}
+.trust-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;display:flex;gap:14px;align-items:flex-start}
+.trust-item .tick{color:var(--accent);font-weight:800;font-size:1.2rem;line-height:1.4}
+.trust-item b{display:block;font-size:.98rem}
+.trust-item span{font-size:.85rem;color:var(--muted)}
+section{padding:60px 0}
+.sec-title{text-align:center;font-size:clamp(1.5rem,3.6vw,2.1rem);font-weight:800;margin-bottom:12px}
+.sec-sub{text-align:center;color:var(--muted);max-width:640px;margin:0 auto 36px}
+.mock{max-width:720px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 28px;box-shadow:0 20px 60px rgba(0,0,0,.45);text-align:left}
+.mock .pin{font-size:1.8rem}
+.mock .stars{color:var(--gold);letter-spacing:2px}
+.mock .blk{background:#0a0f1d;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:14px}
+.mock .blk .lbl{font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px}
+.mock .cap{text-align:center;color:var(--muted);font-size:.82rem;margin-top:14px}
+.score{display:inline-block;background:#3a1420;border:1px solid #a33;border-radius:10px;padding:4px 14px;font-weight:800;color:#ff8f8f}
+ol.steps{list-style:none;counter-reset:s;display:grid;gap:18px;max-width:720px;margin:0 auto}
+ol.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px 18px 64px;position:relative}
+ol.steps li::before{content:counter(s);position:absolute;left:18px;top:16px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:#06130b;font-weight:800;display:flex;align-items:center;justify-content:center}
+ol.steps b{display:block;margin-bottom:4px}
+ol.steps p{color:var(--muted);font-size:.95rem}
+.price-grid{display:grid;grid-template-columns:1fr;gap:18px;max-width:560px;margin:0 auto}
+.price{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:32px 28px;position:relative}
+.price.hot{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent),0 18px 50px rgba(61,220,132,.12)}
+.price .tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--accent);color:#06130b;font-size:.75rem;font-weight:800;padding:4px 14px;border-radius:999px;letter-spacing:.5px;white-space:nowrap}
+.price h3{font-size:1.15rem;margin-bottom:6px}
+.price .amt{font-size:2.4rem;font-weight:800;margin:10px 0 2px}
+.price .per{color:var(--muted);font-size:.9rem;margin-bottom:18px}
+.price ul{list-style:none;margin-bottom:24px;display:grid;gap:10px}
+.price ul li{font-size:.93rem;color:var(--muted);padding-left:26px;position:relative}
+.price ul li::before{content:"✓";color:var(--accent);font-weight:800;position:absolute;left:2px}
+.trust-strip{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:center;color:var(--muted);font-size:.93rem;margin:0 auto 30px;max-width:840px}
+.scope{max-width:720px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.scope h3{font-size:1.15rem;margin-bottom:14px;text-align:center}
+.scope ul{list-style:none;display:grid;gap:12px}
+.scope ul li{font-size:.95rem;color:var(--muted);padding-left:26px;position:relative}
+.scope ul li::before{content:"✓";color:var(--accent);font-weight:800;position:absolute;left:2px}
+.scope ul li strong{color:var(--ink)}
+.faq{max-width:720px;margin:0 auto;display:grid;gap:12px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px}
+.faq summary{font-weight:700;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:var(--accent);font-size:1.3rem;font-weight:800}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:var(--muted);font-size:.94rem;margin-top:10px}
+.final{background:radial-gradient(600px 320px at 50% 120%,#1a2c55 0%,var(--bg2) 75%);border-top:1px solid var(--line);text-align:center;padding:64px 20px}
+.final h2{font-size:clamp(1.6rem,4vw,2.4rem);font-weight:800;margin-bottom:14px}
+.final p{color:var(--muted);max-width:560px;margin:0 auto 28px}
+footer{border-top:1px solid var(--line);padding:28px 20px;text-align:center;color:var(--muted);font-size:.85rem}
+footer a{color:var(--muted)}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/premium.css?v=20261027a">
+<link rel="canonical" href="https://vellops.com/fix-it-sprint.html">
+<meta property="og:image" content="https://vellops.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://vellops.com/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://vellops.com/#org","name":"Vellops","url":"https://vellops.com/","email":"mitchell@msecomllc.com","telephone":"+1-586-203-9434","logo":"https://vellops.com/favicon.svg","address":{"@type":"PostalAddress","addressLocality":"Troy","addressRegion":"MI","addressCountry":"US"}},
+{"@type":"Service","name":"Vellops Fix-It Sprint — Google & Missed-Call Fix","provider":{"@id":"https://vellops.com/#org"},"areaServed":"Metro Detroit, Michigan","serviceType":"Google Business Profile correction and missed-call text-back setup","description":"A one-time fix of a plumbing company's Google Business Profile and missed-call setup: categories, services, photos and posts corrected; citation and NAP fixes across top directories; missed-call text-back with a booking link installed and tested; and a before/after report. Delivered in 7 days for one flat price of $397. The audit comes first and is free; if the audit comes back clean, the sprint is not sold.","offers":[
+{"@type":"Offer","name":"Fix-It Sprint","price":"397","priceCurrency":"USD","description":"$397 one-time. 50% to start, 50% on delivery of the before/after report. Optional upkeep after delivery is $149/month, month-to-month."}]}]}
+</script>
+</head>
+<body>
+
+<div class="announce">New from Vellops: <strong>the Fix-It Sprint — your Google listing and missed calls, fixed in 7 days for one flat $397. No subscription.</strong></div>
+
+<nav>
+  <div class="nav-inner">
+    <a class="logo" href="index.html">Vell<span>ops</span></a>
+    <div class="nav-links">
+      <a class="nl" href="#how">How it works</a>
+      <a class="nl" href="#pricing">Pricing</a>
+      <a class="nl" href="local-visibility.html">Local Visibility</a>
+      <a class="nl" href="index.html">Chatbot</a>
+      <a class="nl" href="faq.html">FAQ</a>
+      <!-- STRIPE LINK SWAP: when Payment Link A exists (see fix-it-sprint/stripe-payment-link-spec.md), replace the mailto href on every .btn CTA on this page with the verified link URL. -->
+      <a class="btn nav-cta" href="mailto:mitchell@msecomllc.com?subject=Fix-It%20Sprint%20%E2%80%94%20start%20my%20fix&amp;body=Business%20name%3A%0ACity%3A%0APhone%20on%20our%20Google%20listing%3A%0A">Start my fix — $397</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="badge">🔧 ONE-TIME FIX · NOW BOOKING METRO DETROIT PLUMBING COMPANIES</div>
+    <h1>Your Google listing is leaking calls. <span class="hl">We fix it in 7 days.</span></h1>
+    <p class="lede">Most plumbing listings we audit have the same leaks: the wrong categories, half their services missing, reviews sitting unanswered — and when a call goes to voicemail, the caller gets nothing and dials the next shop. The <strong>Fix-It Sprint</strong> finds every leak on your listing and your phone setup, fixes them all, and hands you a <strong>before/after report</strong> proving it. One flat price. No subscription, no sales call.</p>
+    <div class="cta-row">
+      <!-- STRIPE LINK SWAP -->
+      <a class="btn" href="mailto:mitchell@msecomllc.com?subject=Fix-It%20Sprint%20%E2%80%94%20start%20my%20fix&amp;body=Business%20name%3A%0ACity%3A%0APhone%20on%20our%20Google%20listing%3A%0A">Start my Fix-It Sprint — $397</a>
+      <a class="btn btn-ghost" href="#sample">See a sample audit ↓</a>
+    </div>
+    <div class="trust">
+      <div class="trust-item"><span class="tick">✓</span><div><b>One flat price — $397</b><span>half to start, half when your before/after report lands. Printed here, not "quoted" later</span></div></div>
+      <div class="trust-item"><span class="tick">✓</span><div><b>Done in 7 days</b><span>from the day you grant profile access — every fix verified live before we call it done</span></div></div>
+      <div class="trust-item"><span class="tick">✓</span><div><b>The audit comes first</b><span>we show you exactly what's broken on your own listing before you pay a cent — if it comes back clean, we'll tell you</span></div></div>
+    </div>
+  </div>
+</header>
+
+<section id="sample">
+  <div class="wrap">
+    <h2 class="sec-title">What an audit finds</h2>
+    <p class="sec-sub">A sample audit on a fictional company — labeled a sample because we don't borrow results we haven't earned. Yours is built from your real listing, your real reviews, and a real test call to your number.</p>
+    <div class="mock" aria-label="Sample Fix-It Sprint audit">
+      <div style="display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap">
+        <div class="pin">📍</div>
+        <div>
+          <div style="font-weight:800;font-size:1.15rem">River City Plumbing <span style="color:var(--muted);font-weight:400;font-size:.85rem">· Google &amp; Missed-Call Audit</span></div>
+          <div style="margin-top:6px"><span class="score">SCORE: 41 / 100</span></div>
+        </div>
+      </div>
+      <div class="blk">
+        <div class="lbl">Leak #1 — Missed calls go nowhere</div>
+        <p style="font-size:.95rem">We placed a test call after hours. It rang out to a carrier-default voicemail — and <strong>no text-back ever arrived</strong>. A homeowner with a burst pipe doesn't leave a message; they call the next plumber on the list.</p>
+      </div>
+      <div class="blk">
+        <div class="lbl">Leak #2 — Half the services are invisible</div>
+        <p style="font-size:.95rem">The listing shows <strong>3 services</strong>; the company's own website lists <strong>11</strong> — including water heaters and sewer lines, the two jobs worth the most. Google can't rank you for work it doesn't know you do.</p>
+      </div>
+      <div class="blk">
+        <div class="lbl">Leak #3 — Reviews selling against you</div>
+        <p style="font-size:.95rem"><span class="stars">★★★★☆</span> 4.1 rating, and the <strong>last 6 reviews have no reply</strong> — while the two shops ranked above them answer every one. Searchers read silence as "they don't care."</p>
+      </div>
+      <p class="mock cap">Sample — a fictional plumbing company (illustrative, not a client). Every real audit is scored on the same 100-point checklist.</p>
+    </div>
+  </div>
+</section>
+
+<section id="how" style="background:var(--bg2)">
+  <div class="wrap">
+    <h2 class="sec-title">How it works</h2>
+    <p class="sec-sub">Four steps. No sales call, no contract, no subscription to start.</p>
+    <ol class="steps">
+      <li><b>We audit first — free</b><p>We score your Google listing and phone setup on a 100-point checklist and send you the breakdown with screenshots. If it comes back clean, we say so and there's nothing to buy.</p></li>
+      <li><b>You see the proof</b><p>Your worst leaks, in plain English, with the evidence attached. The fix list is the audit — nothing vague, nothing invented.</p></li>
+      <li><b>We fix it — 7 days</b><p>You add us as a manager on your Google profile (you stay the owner) and pay half to start. We correct the categories, services, photos and posts, match your citations across the top directories, and install your missed-call text-back with a booking link — then test it with a real call.</p></li>
+      <li><b>Before/after report</b><p>Day 7: one report in your inbox — your score before and after, every fix with screenshots, and your text-back test result. The balance is due when it lands. Everything we changed stays yours.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <h2 class="sec-title">One price. Printed, not quoted.</h2>
+    <p class="sec-sub">Flat one-time pricing — no setup fee, no contract, and no subscription required to start.</p>
+    <div class="trust-strip"><span>✓ $397 flat</span><span>✓ Half to start</span><span>✓ Done in 7 days</span><span>✓ Before/after report</span></div>
+    <div class="price-grid">
+      <div class="price hot">
+        <div class="tag">THE FIX-IT SPRINT</div>
+        <h3>Google &amp; Missed-Call Fix</h3>
+        <div class="amt">$397</div><div class="per">one-time · $199 to start, $198 on delivery</div>
+        <ul>
+          <li>Full audit of your Google listing + phone setup (100-point checklist)</li>
+          <li>Categories set correctly and your full services list built out</li>
+          <li>Photos organized, gaps flagged, first 2 Google posts published</li>
+          <li>Citation / NAP fixes across Google, Yelp, BBB, Angi, Apple Maps and Bing</li>
+          <li>Missed-call text-back with booking link installed — and tested live</li>
+          <li>Before/after report with screenshots of every fix</li>
+          <li>Every change checked by a person before it goes live</li>
+        </ul>
+        <!-- STRIPE LINK SWAP -->
+        <a class="btn" href="mailto:mitchell@msecomllc.com?subject=Fix-It%20Sprint%20%E2%80%94%20start%20my%20fix&amp;body=Business%20name%3A%0ACity%3A%0APhone%20on%20our%20Google%20listing%3A%0A" style="display:block;text-align:center">Start my Fix-It Sprint — $397</a>
+      </div>
+    </div>
+    <div class="guarantee" style="margin-top:34px"><strong>The honest part:</strong> listings drift — hours change, reviews land, competitors post. After your sprint, optional upkeep is <strong>$149/mo</strong> if you want us to keep it current. It's offered when we deliver your report — never before, and everything from your sprint stays yours either way.</div>
+  </div>
+</section>
+
+<section id="scope" style="background:var(--bg2)">
+  <div class="wrap">
+    <h2 class="sec-title">What the Sprint is — and isn't</h2>
+    <p class="sec-sub">Plain terms, up front, so there are no surprises after you start.</p>
+    <div class="scope">
+      <ul>
+        <li><strong>You stay the owner:</strong> we work through manager access on your Google Business Profile — access you grant and can remove at any time.</li>
+        <li><strong>Checked by a person:</strong> every change is drafted by our system and checked by a person before it goes live. Nothing posts automatically.</li>
+        <li><strong>No fake reviews, ever:</strong> we never write, buy, or trade reviews for your business.</li>
+        <li><strong>No #1 promises:</strong> nobody honest can promise you the top spot on Maps. We promise the fixes, the testing, and the proof — in writing, in your before/after report.</li>
+        <li><strong>A clean audit ends the pitch:</strong> if your listing scores clean, we'll tell you straight — the Sprint isn't for you.</li>
+      </ul>
+    </div>
+    <p style="text-align:center;margin-top:30px;color:var(--muted)">Want it handled every month instead? <a href="local-visibility.html" style="color:var(--accent);font-weight:700">See Local Visibility →</a> · Phones answered around the clock? <a href="voice.html" style="color:var(--accent);font-weight:700">See Vellops Voice →</a></p>
+  </div>
+</section>
+
+<section id="sprint-faq">
+  <div class="wrap">
+    <h2 class="sec-title">Fix-It Sprint questions, answered</h2>
+    <div class="faq">
+      <details><summary>Why a one-time fix instead of a monthly service?</summary><p>Because most listings don't need a subscription to stop leaking — they need someone to fix what's broken, once, properly. The Sprint corrects your categories, services, photos, citations and missed-call setup in 7 days for one flat $397, and proves it with a before/after report. If you later want it kept current month to month, upkeep is $149/mo — offered after your sprint is delivered, never before.</p></details>
+      <details><summary>What do you need from me?</summary><p>About ten minutes: add our Google account (mitchellstempowski@gmail.com) as a manager on your Google Business Profile — we email you the step-by-step — and confirm your services list looks right. You stay the owner of your profile, and you can remove our access at any time.</p></details>
+      <details><summary>How does the missed-call text-back work?</summary><p>When a call to your number goes unanswered, the caller immediately gets a text from your business number saying you missed them, with a link to book or request a callback — instead of silence and a dial tone while they call your competitor. We install it, then place a real test call and put the result in your before/after report.</p></details>
+      <details><summary>We already have a marketing company. Is this still useful?</summary><p>Yes — start with the free audit. If it finds leaks, you can hand it to your marketing company and ask why they're there, or have us fix them for the flat $397. Either way the audit costs you nothing and the findings are yours.</p></details>
+      <details><summary>What if my audit comes back clean?</summary><p>Then we tell you exactly that, and there's nothing to buy. A clean score means your listing and phone setup are already doing their job — we'd rather earn the referral than sell you a fix you don't need.</p></details>
+      <details><summary>How do I pay?</summary><p>By card, through a secure payment link: $199 to start, $198 when your before/after report is delivered. No contract, and no subscription starts unless you choose the optional upkeep after delivery.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>Your next customer is Googling "plumber near me" right now.</h2>
+    <p>Start with the free audit — see exactly what your listing is costing you, with screenshots. If there's nothing to fix, we'll tell you. If there is, it's $397 and 7 days to fixed.</p>
+    <!-- STRIPE LINK SWAP -->
+    <a class="btn" href="mailto:mitchell@msecomllc.com?subject=Fix-It%20Sprint%20%E2%80%94%20start%20my%20fix&amp;body=Business%20name%3A%0ACity%3A%0APhone%20on%20our%20Google%20listing%3A%0A" style="font-size:1.1rem;padding:16px 34px">Start my Fix-It Sprint — $397</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Vellops · MS ECOM LLC, Troy, Michigan · <a href="mailto:mitchell@msecomllc.com">mitchell@msecomllc.com</a></p>
+    <p style="margin-top:8px"><a href="index.html">AI Website Chatbot</a> · <a href="voice.html">Vellops Voice</a> · <a href="local-visibility.html">Local Visibility</a> · <a href="fix-it-sprint.html">Fix-It Sprint</a> · <a href="faq.html">FAQ</a> · <a href="terms-of-service.html">Terms of Service</a> · <a href="privacy-policy.html">Privacy Policy</a> · © 2026 Vellops. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+// Referral capture (same as index): remember ?ref=CODE so checkout can
+// apply the friend benefit from localStorage. The $100 referral discount
+// does not apply to the one-time Fix-It Sprint.
+(function(){
+  var q = new URLSearchParams(location.search);
+  var ref = (q.get('ref') || '').toUpperCase().trim();
+  if (/^[A-Z0-9]{2,8}-[A-Z0-9]{4}$/.test(ref)) {
+    try { localStorage.setItem('vellops_ref', ref); } catch(e){}
+    var bar = document.createElement('div');
+    bar.style.cssText = 'background:#3ddc84;color:#06130b;text-align:center;font-weight:700;padding:10px 16px;font-size:.92rem';
+    bar.textContent = '🎉 You were referred by a Vellops customer — welcome! (The $100 referral discount applies to chatbot and Voice plans; the Fix-It Sprint is already one flat price.)';
+    var ann = document.querySelector('.announce');
+    if (ann && ann.parentNode) ann.parentNode.insertBefore(bar, ann.nextSibling);
+  }
+})();
+</script>
+
+<link rel="stylesheet" href="/chat-widget.css?v=20261030a">
+<script src="/chat-widget.js?v=20261030a" defer></script>
+<img src="https://api.vellops.com/track.php?p=fix-it-sprint" alt="" width="1" height="1" style="position:absolute;width:1px;height:1px;" aria-hidden="true">
+<script src="/premium.js?v=20261027a" defer></script>
+<!-- RB2B-PIXEL v1: visitor identification (see /privacy-policy.html). Skipped when the browser sends a Global Privacy Control signal. -->
+<script>if (navigator.globalPrivacyControl !== true) {!function(key) {if (window.reb2b) return;window.reb2b = {loaded: true};var s = document.createElement("script");s.async = true;s.src = "https://ddwl4m2hdecbv.cloudfront.net/b/" + key + "/" + key + ".js.gz";document.getElementsByTagName("script")[0].parentNode.insertBefore(s, document.getElementsByTagName("script")[0]);}("XOE9GH3021OM");}</script>
+</body>
+</html>
