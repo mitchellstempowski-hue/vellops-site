@@ -75,6 +75,12 @@ ol.steps p{color:var(--muted);font-size:.95rem}
 .price ul{list-style:none;margin-bottom:24px;display:grid;gap:10px}
 .price ul li{font-size:.93rem;color:var(--muted);padding-left:26px;position:relative}
 .price ul li::before{content:"✓";color:var(--accent);font-weight:800;position:absolute;left:2px}
+.ladder{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:0 auto;align-items:stretch}
+@media(max-width:860px){.ladder{grid-template-columns:1fr;max-width:560px}}
+.ladder .price{display:flex;flex-direction:column}
+.ladder .step{font-size:.75rem;font-weight:800;letter-spacing:1px;color:var(--muted);text-transform:uppercase;margin-bottom:8px}
+.ladder .price.hot .step{color:var(--accent)}
+.ladder .note{font-size:.85rem;color:var(--muted);margin-top:auto;padding-top:16px;border-top:1px solid var(--line)}
 .trust-strip{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:center;color:var(--muted);font-size:.93rem;margin:0 auto 30px;max-width:840px}
 .scope{max-width:720px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
 .scope h3{font-size:1.15rem;margin-bottom:14px;text-align:center}
@@ -107,7 +113,8 @@ footer a{color:var(--muted)}
 {"@context":"https://schema.org","@graph":[
 {"@type":"Organization","@id":"https://vellops.com/#org","name":"Vellops","url":"https://vellops.com/","email":"mitchell@msecomllc.com","telephone":"+1-586-203-9434","logo":"https://vellops.com/favicon.svg","address":{"@type":"PostalAddress","addressLocality":"Troy","addressRegion":"MI","addressCountry":"US"}},
 {"@type":"Service","name":"Vellops Fix-It Sprint — Google & Missed-Call Fix","provider":{"@id":"https://vellops.com/#org"},"areaServed":"Metro Detroit, Michigan","serviceType":"Google Business Profile correction and missed-call text-back setup","description":"A one-time fix of a plumbing company's Google Business Profile and missed-call setup: categories, services, photos and posts corrected; citation and NAP fixes across top directories; missed-call text-back with a booking link installed and tested; and a before/after report. Delivered in 7 days for one flat price of $397. The audit comes first and is free; if the audit comes back clean, the sprint is not sold.","offers":[
-{"@type":"Offer","name":"Fix-It Sprint","price":"397","priceCurrency":"USD","description":"$397 one-time. 50% to start, 50% on delivery of the before/after report. Optional upkeep after delivery is $149/month, month-to-month."}]}]}
+{"@type":"Offer","name":"Fix-It Sprint","price":"397","priceCurrency":"USD","description":"$397 one-time. 50% to start, 50% on delivery of the before/after report. Optional upkeep after delivery is $149/month, month-to-month."},
+{"@type":"Offer","name":"Implementation Partner (by application, Fix-It Sprint clients only)","price":"2495","priceCurrency":"USD","description":"$2,500 setup — the $397 Sprint fee is credited toward it — plus $2,495/month, month-to-month. A managed lead generation system, around-the-clock call answering and lead follow-up within 60 seconds, a review engine, past-customer reactivation campaigns, and full Google Business Profile management. Offered by application only, after a Fix-It Sprint has been delivered."}]}]}
 </script>
 </head>
 <body>
@@ -120,6 +127,7 @@ footer a{color:var(--muted)}
     <div class="nav-links">
       <a class="nl" href="#how">How it works</a>
       <a class="nl" href="#pricing">Pricing</a>
+      <a class="nl" href="#after">After the Sprint</a>
       <a class="nl" href="local-visibility.html">Local Visibility</a>
       <a class="nl" href="index.html">Chatbot</a>
       <a class="nl" href="faq.html">FAQ</a>
@@ -216,7 +224,52 @@ footer a{color:var(--muted)}
   </div>
 </section>
 
-<section id="scope" style="background:var(--bg2)">
+<section id="after" style="background:var(--bg2)">
+  <div class="wrap">
+    <h2 class="sec-title">After the fix: the whole ladder, printed</h2>
+    <p class="sec-sub">The Sprint is a starting point, not a subscription in disguise. Here's every rung — what most clients do next, and the one option that's by application only.</p>
+    <div class="ladder">
+      <div class="price">
+        <div class="step">Step 1 — Start here</div>
+        <h3>Fix-It Sprint</h3>
+        <div class="amt">$397</div><div class="per">one-time · done in 7 days</div>
+        <ul>
+          <li>Your Google listing and missed-call setup, fixed and proven</li>
+          <li>Before/after report with screenshots of every fix</li>
+          <li>No subscription required — everything stays yours</li>
+        </ul>
+        <p class="note">Every client starts here. And if your audit comes back clean, this is also where it ends — there's nothing to buy.</p>
+      </div>
+      <div class="price">
+        <div class="step">Step 2 — Optional</div>
+        <h3>Upkeep</h3>
+        <div class="amt">$149<span style="font-size:1.1rem;color:var(--muted)">/mo</span></div><div class="per">month-to-month · offered at delivery</div>
+        <ul>
+          <li>Reviews answered, posts published, hours kept current</li>
+          <li>Citation drift and spam listings watched for you</li>
+          <li>A one-page report in your inbox every month</li>
+        </ul>
+        <p class="note">For owners who'd rather never think about the listing again. Offered when your Sprint is delivered — never before.</p>
+      </div>
+      <div class="price hot">
+        <div class="tag">BY APPLICATION</div>
+        <div class="step">Step 3 — Sprint clients only</div>
+        <h3>Implementation Partner</h3>
+        <div class="amt">$2,495<span style="font-size:1.1rem;color:var(--muted)">/mo</span></div><div class="per">$2,500 setup — your $397 Sprint fee counts toward it</div>
+        <ul>
+          <li>We fill your calendar: a lead flow built for your shop and managed every month</li>
+          <li>Every call answered or texted back, and every lead followed up within 60 seconds — around the clock</li>
+          <li>Review engine: every review answered, and new reviews requested at job completion</li>
+          <li>Reactivation campaigns into your past-customer list — people who already know your work, offered the next job</li>
+          <li>Your Google profile fully managed, with rank tracking against the shops you're up against</li>
+        </ul>
+        <p class="note">We take a handful of these at a time, and only for Sprint clients — it's offered after your fix is delivered and proven, never before. Month-to-month, and you keep every asset.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="scope">
   <div class="wrap">
     <h2 class="sec-title">What the Sprint is — and isn't</h2>
     <p class="sec-sub">Plain terms, up front, so there are no surprises after you start.</p>
@@ -242,6 +295,7 @@ footer a{color:var(--muted)}
       <details><summary>How does the missed-call text-back work?</summary><p>When a call to your number goes unanswered, the caller immediately gets a text from your business number saying you missed them, with a link to book or request a callback — instead of silence and a dial tone while they call your competitor. We install it, then place a real test call and put the result in your before/after report.</p></details>
       <details><summary>We already have a marketing company. Is this still useful?</summary><p>Yes — start with the free audit. If it finds leaks, you can hand it to your marketing company and ask why they're there, or have us fix them for the flat $397. Either way the audit costs you nothing and the findings are yours.</p></details>
       <details><summary>What if my audit comes back clean?</summary><p>Then we tell you exactly that, and there's nothing to buy. A clean score means your listing and phone setup are already doing their job — we'd rather earn the referral than sell you a fix you don't need.</p></details>
+      <details><summary>What happens after my Sprint is delivered?</summary><p>Two options, both offered only after your before/after report lands — never before. <strong>Upkeep</strong> ($149/mo, month-to-month) keeps the listing current: reviews answered, posts published, hours and citations checked. And Sprint clients can apply for <strong>Implementation Partner</strong> ($2,500 setup — your $397 Sprint fee counts toward it — plus $2,495/mo, month-to-month), where we run the whole lead system: lead flow into your calendar, every call answered or followed up within 60 seconds around the clock, a review engine, reactivation campaigns to your past customers, and your profile fully managed. We take a handful of those clients at a time, so it's by application — and plenty of clients take neither option. Everything from your Sprint stays yours either way.</p></details>
       <details><summary>How do I pay?</summary><p>By card, through a secure payment link: $199 to start, $198 when your before/after report is delivered. No contract, and no subscription starts unless you choose the optional upkeep after delivery.</p></details>
     </div>
   </div>
