@@ -100,6 +100,50 @@ ol.steps p{color:var(--muted);font-size:.95rem}
 .final p{color:var(--muted);max-width:560px;margin:0 auto 28px}
 footer{border-top:1px solid var(--line);padding:28px 20px;text-align:center;color:var(--muted);font-size:.85rem}
 footer a{color:var(--muted)}
+/* ===== Visual upgrade 2026-12-13: immersive hero scene, listing visual,
+   ascending ladder, guarantee centerpiece ===== */
+.hero{position:relative;overflow:hidden;padding:104px 0 84px}
+.hero::before{content:"";position:absolute;inset:0;background:url('/img/sprint-hero.jpg') center 68%/cover no-repeat;z-index:0}
+.hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(11,18,32,.88) 0%,rgba(11,18,32,.72) 34%,rgba(11,18,32,.55) 58%,var(--bg) 100%),radial-gradient(760px 420px at 50% 0,rgba(46,86,170,.35),rgba(46,86,170,0) 70%)}
+.hero .wrap{position:relative;z-index:2}
+.hero h1,.hero .lede{text-shadow:0 2px 22px rgba(3,6,14,.85),0 1px 3px rgba(3,6,14,.9)}
+.hero h1 .hl{background:none;-webkit-background-clip:initial;background-clip:initial;-webkit-text-fill-color:#3ddc84;color:#3ddc84}
+.hero .trust-item{background:rgba(10,17,34,.78);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.mock{padding:0;overflow:hidden}
+.mock-map{height:196px;background:url('/img/sprint-map.jpg') center 42%/cover no-repeat;border-bottom:1px solid var(--line);position:relative}
+.mock-map::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,18,32,0) 40%,rgba(19,31,56,.55) 100%)}
+.mock-body{padding:24px 28px 26px}
+.mock-head{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.ring{flex:none;width:86px;height:86px}
+.ring .ring-fg{stroke:#ff8f8f;stroke-linecap:round;transform:rotate(-90deg);transform-origin:center;animation:ringdraw 1.4s ease-out .3s both}
+@keyframes ringdraw{from{stroke-dashoffset:226.2}to{stroke-dashoffset:133.5}}
+.ring text{fill:#ffb3b3;font-weight:800;font-size:1.35rem;font-family:Manrope,Inter,sans-serif}
+.ring .ring-sub{fill:var(--muted);font-size:.5rem;font-weight:600;letter-spacing:.08em}
+.mock .blk{border-left:3px solid rgba(255,143,143,.65)}
+ol.steps{position:relative}
+ol.steps::before{content:"";position:absolute;left:33px;top:30px;bottom:30px;width:2px;background:linear-gradient(180deg,var(--accent),rgba(61,220,132,.06));z-index:0}
+ol.steps li{z-index:1}
+@media(min-width:861px){
+  .ladder{padding-top:36px}
+  .ladder .price:nth-child(2){transform:translateY(-18px)}
+  .ladder .price:nth-child(3){transform:translateY(-36px)}
+  .ladder .price:nth-child(3).hot{box-shadow:0 0 0 1px var(--accent),0 44px 80px -24px rgba(61,220,132,.45)}
+}
+.g-band{margin:64px auto 0;max-width:880px;border:1px solid var(--gold);border-radius:20px;padding:38px 40px;text-align:center;background:linear-gradient(180deg,rgba(255,194,75,.13),rgba(255,194,75,.04) 60%),var(--card);box-shadow:0 30px 70px -28px rgba(255,194,75,.35)}
+.g-band.card{border-color:rgba(255,194,75,.75)}
+.g-band .g-ico{width:54px;height:54px;margin:0 auto 14px;color:var(--gold)}
+.g-band .g-eyebrow{font-size:.75rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.g-band h3{font-size:clamp(1.45rem,3.4vw,2rem);line-height:1.25;font-weight:800;margin-bottom:14px}
+.g-band h3 .g-hl{color:var(--gold)}
+.g-band p{color:var(--muted);font-size:.97rem;max-width:680px;margin:0 auto}
+.g-band p strong{color:var(--ink)}
+.final{position:relative;overflow:hidden}
+.final::before{content:"";position:absolute;inset:0;background:url('/img/sprint-map.jpg') center 30%/cover no-repeat;opacity:.5;z-index:0}
+.final::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--bg2) 0%,rgba(13,23,48,.55) 45%,rgba(13,23,48,.88) 100%);z-index:1}
+.final .wrap{position:relative;z-index:2}
+.final h2,.final p{text-shadow:0 2px 18px rgba(3,6,14,.8)}
+@media(max-width:640px){.hero{padding:76px 0 64px}.hero::before{background-position:64% 70%}.mock-map{height:150px}.g-band{padding:30px 22px}}
+@media (prefers-reduced-motion: reduce){.ring .ring-fg{animation:none}}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -139,7 +183,7 @@ footer a{color:var(--muted)}
 
 <header class="hero">
   <div class="wrap">
-    <div class="badge">🔧 ONE-TIME FIX · NOW BOOKING METRO DETROIT PLUMBING COMPANIES</div>
+    <div class="badge">ONE-TIME FIX · NOW BOOKING METRO DETROIT PLUMBING COMPANIES</div>
     <h1>Your Google listing is leaking calls. <span class="hl">We fix it in 7 days.</span></h1>
     <p class="lede">Most plumbing listings we audit have the same leaks: the wrong categories, half their services missing, reviews sitting unanswered — and when a call goes to voicemail, the caller gets nothing and dials the next shop. The <strong>Fix-It Sprint</strong> finds every leak on your listing and your phone setup, fixes them all, and hands you a <strong>before/after report</strong> proving it. One flat price. No subscription, no sales call.</p>
     <div class="cta-row">
@@ -159,12 +203,19 @@ footer a{color:var(--muted)}
   <div class="wrap">
     <h2 class="sec-title">What an audit finds</h2>
     <p class="sec-sub">A sample audit on a fictional company — labeled a sample because we don't borrow results we haven't earned. Yours is built from your real listing, your real reviews, and a real test call to your number.</p>
-    <div class="mock" aria-label="Sample Fix-It Sprint audit">
-      <div style="display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap">
-        <div class="pin">📍</div>
+    <div class="mock card" aria-label="Sample Fix-It Sprint audit">
+      <div class="mock-map" role="img" aria-label="Stylized map of a service area with one listing pin standing out from the rest"></div>
+      <div class="mock-body">
+      <div class="mock-head">
+        <svg class="ring" viewBox="0 0 86 86" aria-label="Audit score: 41 out of 100">
+          <circle class="ring-bg" cx="43" cy="43" r="36" fill="none" stroke-width="7" stroke="#22304f"/>
+          <circle class="ring-fg" cx="43" cy="43" r="36" fill="none" stroke-width="7" stroke-dasharray="226.2" stroke-dashoffset="133.5"/>
+          <text x="43" y="46" text-anchor="middle">41</text>
+          <text class="ring-sub" x="43" y="60" text-anchor="middle">/ 100</text>
+        </svg>
         <div>
-          <div style="font-weight:800;font-size:1.15rem">River City Plumbing <span style="color:var(--muted);font-weight:400;font-size:.85rem">· Google &amp; Missed-Call Audit</span></div>
-          <div style="margin-top:6px"><span class="score">SCORE: 41 / 100</span></div>
+          <div style="font-weight:800;font-size:1.2rem">River City Plumbing</div>
+          <div style="color:var(--muted);font-size:.88rem;margin-top:2px">Google &amp; Missed-Call Audit · sample score</div>
         </div>
       </div>
       <div class="blk">
@@ -180,6 +231,7 @@ footer a{color:var(--muted)}
         <p style="font-size:.95rem"><span class="stars">★★★★☆</span> 4.1 rating, and the <strong>last 6 reviews have no reply</strong> — while the two shops ranked above them answer every one. Searchers read silence as "they don't care."</p>
       </div>
       <p class="mock cap">Sample — a fictional plumbing company (illustrative, not a client). Every real audit is scored on the same 100-point checklist.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -266,6 +318,12 @@ footer a{color:var(--muted)}
         </ul>
         <p class="note">We take a handful of these at a time, and only for Sprint clients — it's offered after your fix is delivered and proven, never before. Month-to-month, and you keep every asset.</p>
       </div>
+    </div>
+    <div class="g-band card">
+      <svg class="g-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg>
+      <div class="g-eyebrow">The Implementation Partner Guarantee</div>
+      <h3>10 qualified conversations in the first 60 days — <span class="g-hl">or month 3 is free.</span></h3>
+      <p>A <strong>qualified conversation</strong> is a real two-way exchange with a prospective customer of your business — a phone call, a text thread, or a booked estimate — generated by the systems we run. Raw leads, impressions, clicks, and unanswered one-way touches <strong>don't count</strong>. We count them from <strong>your own call and message records</strong>, review the count together at day 60, and if it's short of 10, the month 3 invoice is <strong>$0</strong>. One free month of service — never a cash refund — and it applies to Implementation Partner only.</p>
     </div>
   </div>
 </section>
