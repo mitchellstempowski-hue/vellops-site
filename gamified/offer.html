@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Slow-Day Fill Campaigns — Spin-to-Win Promos for Local Shops | Vellops</title>
+<meta name="description" content="Vellops builds and runs a branded spin-to-win promotion for your shop: QR cards on your counter, customers spin, win a coupon, and come back to redeem it. Done for you — $297 setup, $99/mo. Now booking Metro Detroit shops.">
+<meta property="og:title" content="Slow-Day Fill Campaigns — your customers spin, win, and come back">
+<meta property="og:description" content="A branded spin-to-win game on your counter. Customers scan, spin, win a coupon — and return to spend it. We build it, print it, and run it. $297 setup, $99/mo.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vellops.com/gamified/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<style>
+:root{
+  --bg:#0b1220; --bg2:#0f1a30; --card:#131f38; --line:#22304f;
+  --ink:#f2f6ff; --muted:#a7b4cf;
+  --accent:#3ddc84; --accent-d:#22b867; --gold:#ffc24b;
+  --radius:14px; --max:1080px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:50;background:rgba(11,18,32,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-inner{max-width:var(--max);margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.3px;text-decoration:none;color:var(--ink)}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:22px;align-items:center}
+.nav-links a.nl{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:600}
+.nav-links a.nl:hover{color:var(--ink)}
+@media(max-width:720px){.nav-links a.nl{display:none}}
+.btn{display:inline-block;background:var(--accent);color:#06130b;font-weight:700;text-decoration:none;padding:13px 26px;border-radius:10px;font-size:1rem;transition:.15s;border:none;cursor:pointer}
+.btn:hover{background:var(--accent-d);transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent);background:transparent;transform:none}
+.nav-cta{padding:10px 18px;font-size:.92rem;white-space:nowrap}
+.announce{background:var(--gold);color:#3a2a00;text-align:center;font-size:.9rem;font-weight:600;padding:10px 16px}
+.guarantee{max-width:780px;margin:0 auto 26px;background:rgba(255,194,75,.08);border:1px solid var(--gold);border-radius:var(--radius);padding:16px 20px;text-align:center;color:var(--muted);font-size:.95rem}
+.guarantee strong{color:var(--gold)}
+.hero{padding:72px 0 60px;text-align:center;background:radial-gradient(700px 380px at 50% -60px,#1a2c55 0%,var(--bg) 70%)}
+.badge{display:inline-block;font-size:.8rem;font-weight:600;color:var(--accent);border:1px solid var(--accent-d);border-radius:999px;padding:6px 16px;margin-bottom:22px;letter-spacing:.4px}
+h1{font-size:clamp(2.1rem,5.4vw,3.4rem);line-height:1.15;font-weight:800;margin-bottom:18px}
+h1 .hl{color:var(--accent)}
+.lede{font-size:1.13rem;color:var(--muted);max-width:660px;margin:0 auto 30px}
+.lede strong{color:var(--ink)}
+.cta-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:48px}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:780px;margin:0 auto;text-align:left}
+@media(max-width:640px){.trust{grid-template-columns:1fr;max-width:420px}}
+.trust-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;display:flex;gap:14px;align-items:flex-start}
+.trust-item .tick{color:var(--accent);font-weight:800;font-size:1.2rem;line-height:1.4}
+.trust-item b{display:block;font-size:.98rem}
+.trust-item span{font-size:.85rem;color:var(--muted)}
+section{padding:60px 0}
+.sec-title{text-align:center;font-size:clamp(1.5rem,3.6vw,2.1rem);font-weight:800;margin-bottom:12px}
+.sec-sub{text-align:center;color:var(--muted);max-width:640px;margin:0 auto 36px}
+ol.steps{list-style:none;counter-reset:s;display:grid;gap:18px;max-width:720px;margin:0 auto}
+ol.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px 18px 64px;position:relative}
+ol.steps li::before{content:counter(s);position:absolute;left:18px;top:16px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:#06130b;font-weight:800;display:flex;align-items:center;justify-content:center}
+ol.steps b{display:block;margin-bottom:4px}
+ol.steps p{color:var(--muted);font-size:.95rem}
+.price-grid{display:grid;grid-template-columns:1fr;gap:18px;max-width:560px;margin:0 auto}
+.price{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:32px 28px;position:relative}
+.price.hot{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent),0 18px 50px rgba(61,220,132,.12)}
+.price .tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--accent);color:#06130b;font-size:.75rem;font-weight:800;padding:4px 14px;border-radius:999px;letter-spacing:.5px;white-space:nowrap}
+.price h3{font-size:1.15rem;margin-bottom:6px}
+.price .amt{font-size:2.4rem;font-weight:800;margin:10px 0 2px}
+.price .per{color:var(--muted);font-size:.9rem;margin-bottom:18px}
+.price ul{list-style:none;margin-bottom:24px;display:grid;gap:10px}
+.price ul li{font-size:.93rem;color:var(--muted);padding-left:26px;position:relative}
+.price ul li::before{content:"✓";color:var(--accent);font-weight:800;position:absolute;left:2px}
+.ladder{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin:0 auto;align-items:stretch;max-width:860px}
+@media(max-width:860px){.ladder{grid-template-columns:1fr;max-width:560px}}
+.ladder .price{display:flex;flex-direction:column}
+.ladder .step{font-size:.75rem;font-weight:800;letter-spacing:1px;color:var(--muted);text-transform:uppercase;margin-bottom:8px}
+.ladder .price.hot .step{color:var(--accent)}
+.ladder .note{font-size:.85rem;color:var(--muted);margin-top:auto;padding-top:16px;border-top:1px solid var(--line)}
+.trust-strip{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:center;color:var(--muted);font-size:.93rem;margin:0 auto 30px;max-width:840px}
+.scope{max-width:720px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.scope h3{font-size:1.15rem;margin-bottom:14px;text-align:center}
+.scope ul{list-style:none;display:grid;gap:12px}
+.scope ul li{font-size:.95rem;color:var(--muted);padding-left:26px;position:relative}
+.scope ul li::before{content:"✓";color:var(--accent);font-weight:800;position:absolute;left:2px}
+.scope ul li strong{color:var(--ink)}
+.faq{max-width:720px;margin:0 auto;display:grid;gap:12px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px}
+.faq summary{font-weight:700;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:var(--accent);font-size:1.3rem;font-weight:800}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:var(--muted);font-size:.94rem;margin-top:10px}
+.final{background:radial-gradient(600px 320px at 50% 120%,#1a2c55 0%,var(--bg2) 75%);border-top:1px solid var(--line);text-align:center;padding:64px 20px}
+.final h2{font-size:clamp(1.6rem,4vw,2.4rem);font-weight:800;margin-bottom:14px}
+.final p{color:var(--muted);max-width:560px;margin:0 auto 28px}
+footer{border-top:1px solid var(--line);padding:28px 20px;text-align:center;color:var(--muted);font-size:.85rem}
+footer a{color:var(--muted)}
+/* ===== Gamified: CSS spin-wheel hero visual + demo phone ===== */
+.hero{position:relative;overflow:hidden}
+.wheel-stage{position:relative;width:300px;height:300px;margin:0 auto 40px}
+@media(max-width:640px){.wheel-stage{width:240px;height:240px}}
+.wheel{position:absolute;inset:0;border-radius:50%;border:10px solid #22304f;box-shadow:0 24px 60px rgba(0,0,0,.5),inset 0 0 0 4px rgba(255,255,255,.06);
+  background:conic-gradient(#3ddc84 0 45deg,#ffc24b 45deg 90deg,#4da3ff 90deg 135deg,#ff7a93 135deg 180deg,#3ddc84 180deg 225deg,#ffc24b 225deg 270deg,#4da3ff 270deg 315deg,#ff7a93 315deg 360deg);
+  animation:spin 14s cubic-bezier(.15,.6,.25,1) infinite}
+@keyframes spin{0%{transform:rotate(0)}55%{transform:rotate(720deg)}100%{transform:rotate(720deg)}}
+.wheel::after{content:"SPIN";position:absolute;inset:34%;border-radius:50%;background:#0b1220;border:3px solid var(--line);display:flex;align-items:center;justify-content:center;font-weight:800;letter-spacing:2px;font-size:1rem;color:var(--ink)}
+.wheel-pin{position:absolute;top:-14px;left:50%;transform:translateX(-50%);width:0;height:0;border-left:14px solid transparent;border-right:14px solid transparent;border-top:22px solid var(--gold);z-index:2;filter:drop-shadow(0 3px 4px rgba(0,0,0,.5))}
+.wheel-card{position:absolute;background:rgba(10,17,34,.85);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:.82rem;font-weight:700;text-align:left;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.wheel-card small{display:block;color:var(--muted);font-weight:600;font-size:.72rem}
+.wc1{left:-118px;top:38px}.wc2{right:-118px;top:110px}.wc3{left:-96px;bottom:26px}
+@media(max-width:860px){.wheel-card{display:none}}
+.demo-phone{max-width:340px;margin:0 auto;background:#0a0f1d;border:1px solid var(--line);border-radius:28px;padding:18px 18px 24px;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.demo-phone .bar{width:90px;height:5px;border-radius:99px;background:var(--line);margin:0 auto 16px}
+.demo-phone .wheel{position:relative;width:210px;height:210px;margin:0 auto;animation:none}
+.demo-phone .wheel::after{font-size:.8rem}
+.demo-note{text-align:center;color:var(--muted);font-size:.85rem;margin-top:16px}
+.g-band{margin:64px auto 0;max-width:880px;border:1px solid var(--gold);border-radius:20px;padding:38px 40px;text-align:center;background:linear-gradient(180deg,rgba(255,194,75,.13),rgba(255,194,75,.04) 60%),var(--card);box-shadow:0 30px 70px -28px rgba(255,194,75,.35)}
+.g-band .g-eyebrow{font-size:.75rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.g-band h3{font-size:clamp(1.45rem,3.4vw,2rem);line-height:1.25;font-weight:800;margin-bottom:14px}
+.g-band h3 .g-hl{color:var(--gold)}
+.g-band p{color:var(--muted);font-size:.97rem;max-width:680px;margin:0 auto}
+.g-band p strong{color:var(--ink)}
+@media(max-width:640px){.g-band{padding:30px 22px}}
+@media (prefers-reduced-motion: reduce){.wheel{animation:none}}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/premium.css?v=20261027a">
+<link rel="canonical" href="https://vellops.com/gamified/">
+<meta property="og:image" content="https://vellops.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://vellops.com/og-image.png">
+</head>
+<body>
+
+<div class="announce">New from Vellops: <strong>Slow-Day Fill Campaigns — a spin-to-win game on your counter that turns slow days into return visits. Metro Detroit shops can try it free for 2 weeks first — ask us about the pilot.</strong></div>
+
+<nav>
+  <div class="nav-inner">
+    <a class="logo" href="../index.html">Vell<span>ops</span></a>
+    <div class="nav-links">
+      <a class="nl" href="#how">How it works</a>
+      <a class="nl" href="#demo">Try the demo</a>
+      <a class="nl" href="#pricing">Pricing</a>
+      <a class="nl" href="#faq">FAQ</a>
+      <a class="btn nav-cta" href="#checkout">Start my campaign</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="badge">DONE-FOR-YOU IN-STORE PROMOTIONS · NOW BOOKING METRO DETROIT SHOPS</div>
+    <h1>Your slow days are empty. <span class="hl">Your counter can fix that.</span></h1>
+    <p class="lede">We put a <strong>branded spin-to-win game</strong> on your counter. Customers scan the QR card, spin, and win a coupon for their <strong>next visit</strong> — so today's customer has a reason to come back on the day you're usually dead. We build it, print the cards, show your staff how redemption works, and send you a monthly report. <strong>You just hand out prizes you'd happily give away anyway.</strong></p>
+    <div class="wheel-stage" aria-hidden="true">
+      <div class="wheel-pin"></div>
+      <div class="wheel"></div>
+      <div class="wheel-card wc1">Free appetizer<small>with any entrée</small></div>
+      <div class="wheel-card wc2">15% off<small>your next visit</small></div>
+      <div class="wheel-card wc3">Free upgrade<small>this week only</small></div>
+    </div>
+    <div class="cta-row">
+      <a class="btn" href="https://games.vellops.com/play/?campaign=dXIPS0" target="_blank" rel="noopener">Spin the live demo ↗</a>
+      <a class="btn btn-ghost" href="#pricing">See pricing</a>
+    </div>
+    <div class="trust">
+      <div class="trust-item"><span class="tick">✓</span><div><b>Coupons, never cash</b><span>every prize is a discount or freebie at your shop — set by you, capped by you</span></div></div>
+      <div class="trust-item"><span class="tick">✓</span><div><b>Live in days, not months</b><span>game branded to your shop, QR counter cards printed and delivered, staff shown the ropes</span></div></div>
+      <div class="trust-item"><span class="tick">✓</span><div><b>Proof every month</b><span>plays, coupons claimed, coupons redeemed — a one-page report in your inbox</span></div></div>
+    </div>
+  </div>
+</header>
+
+<section id="demo" style="background:var(--bg2)">
+  <div class="wrap">
+    <h2 class="sec-title">This is the whole pitch. Try it.</h2>
+    <p class="sec-sub">No slideshow, no brochure. This is what your customers see when they scan the card on your counter — your logo, your prizes, your colors.</p>
+    <!-- Live demo: Sample Pizzeria campaign on games.vellops.com (published Dec 17, 2026). -->
+    <div class="demo-phone">
+      <div class="bar"></div>
+      <div style="text-align:center;font-weight:800;margin-bottom:4px">SAMPLE PIZZERIA — DEMO</div>
+      <div style="text-align:center;color:var(--muted);font-size:.85rem;margin-bottom:14px">Spin to win a treat on us</div>
+      <div class="wheel" role="img" aria-label="Preview of a branded spin-to-win game on a customer's phone"></div>
+      <a class="btn" href="https://games.vellops.com/play/?campaign=dXIPS0" target="_blank" rel="noopener" style="display:block;text-align:center;margin-top:18px">Tap to spin the live demo ↗</a>
+      <p class="demo-note">That's the real game, playable right now — yours carries your branding, your prizes, your colors.</p>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <h2 class="sec-title">How it works</h2>
+    <p class="sec-sub">Four steps between you and a counter that sells your next visit for you.</p>
+    <ol class="steps">
+      <li><b>We build your game</b><p>Your logo, your colors, your prizes. You pick what customers can win — a free side, 15% off a return visit, a free upgrade — and how often each prize hits. You approve everything before it goes live.</p></li>
+      <li><b>QR cards go on your counter</b><p>We print and deliver counter cards for the register, the tables, and the pickup shelf. No app to download, no hardware to buy — a customer's own phone does all the work.</p></li>
+      <li><b>Customers spin and win</b><p>They scan, spin, and win a coupon that lives on their phone with an expiry date you set. A prize they can only use by coming back is a return visit already sold.</p></li>
+      <li><b>They come back to redeem</b><p>Your staff looks up the coupon and taps redeem — ten seconds at the register. Every month you get the count: plays, claims, and redemptions, in plain numbers.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="included" style="background:var(--bg2)">
+  <div class="wrap">
+    <h2 class="sec-title">What your shop gets</h2>
+    <p class="sec-sub">Everything is done for you. Your only job is approving the prizes.</p>
+    <div class="scope">
+      <ul>
+        <li><strong>Your own game, your own brand:</strong> a spin-to-win game (plus seasonal games through the year) built around your shop — never a generic wheel with someone else's name on it.</li>
+        <li><strong>Printed QR counter cards:</strong> designed, printed, and delivered — register, tables, and to-go bags.</li>
+        <li><strong>Staff redemption, handled:</strong> we show your team the ten-second lookup-and-redeem flow and leave a one-page cheat sheet at the register.</li>
+        <li><strong>A fresh campaign every month:</strong> new game, new prizes, a reason for regulars to scan again — a slow-weekday special in January, a holiday spin in December.</li>
+        <li><strong>A monthly report that fits on one page:</strong> how many people played, claimed, and came back to redeem. No dashboards to learn, no logins to forget.</li>
+        <li><strong>You control the prizes:</strong> every prize, odds setting, and expiry is approved by you in writing before a campaign runs. Nothing goes live without your sign-off.</li>
+      </ul>
+    </div>
+    <div class="g-band">
+      <div class="g-eyebrow">The Slow-Day Promise</div>
+      <h3>If your first campaign doesn't bring back paying customers, <span class="g-hl">we work the next month free.</span></h3>
+      <p>Run your first campaign for a full month. If the redemption report shows it didn't move anyone to come back, <strong>month two of management is on us</strong> — we rebuild the prizes and the placement and run it again at no charge. One free month of service, never a cash refund — and if it still doesn't move, you cancel and keep the game, the cards, and the customer list it built.</p>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <h2 class="sec-title">Two sizes. Printed, not quoted.</h2>
+    <p class="sec-sub">Flat setup, flat monthly, month-to-month after setup. No contract, no per-spin fees, no surprises. For a typical pizzeria, Starter pays for itself at about eight return visits a month — two a week. And you don't have to take our word for any of it: ask about a free 2-week pilot and read your own numbers first.</p>
+    <div class="trust-strip"><span>✓ Printed prices</span><span>✓ Month-to-month</span><span>✓ You approve every prize</span><span>✓ Cancel anytime</span></div>
+    <div class="ladder">
+      <div class="price">
+        <div class="step">Start here</div>
+        <h3>Starter Campaign</h3>
+        <div class="amt">$297<span style="font-size:1.1rem;color:var(--muted)"> setup</span></div>
+        <div class="per">then $99/mo management · month-to-month</div>
+        <ul>
+          <li>One branded spin-to-win game, built for your shop</li>
+          <li>QR counter cards printed and delivered</li>
+          <li>Staff redemption walkthrough + register cheat sheet</li>
+          <li>One campaign refresh per month (new prizes/game)</li>
+          <li>Monthly plays / claims / redemptions report</li>
+        </ul>
+        <!-- LIVE (Dec 17, 2026): Starter setup $297 link. Starter management $99/mo (send after setup): https://buy.stripe.com/3cI7sM2yX3qy16S4WB9bO07 -->
+        <a class="btn" id="checkout" href="https://buy.stripe.com/4gMcN6ehF5yG9Do0Gl9bO06" style="display:block;text-align:center">Start with Starter — $297</a>
+        <p class="note">Right for cafés, bakeries, barbers, salons, and single-location shops that want their slow weekdays filled.</p>
+      </div>
+      <div class="price hot">
+        <div class="tag">MOST POPULAR</div>
+        <div class="step">For bigger tickets</div>
+        <h3>Growth Campaign</h3>
+        <div class="amt">$497<span style="font-size:1.1rem;color:var(--muted)"> setup</span></div>
+        <div class="per">then $149/mo management · month-to-month</div>
+        <ul>
+          <li>Everything in Starter</li>
+          <li>Two games live at once (counter + to-go bag / receipt card)</li>
+          <li>Seasonal campaigns planned a quarter ahead with you</li>
+          <li>Prize strategy tuned to your ticket size and slow days</li>
+          <li>Priority refreshes — new campaign live within 5 days of your ask</li>
+        </ul>
+        <!-- LIVE (Dec 17, 2026): Growth setup $497 link. Growth management $149/mo (send after setup): https://buy.stripe.com/cNi28sddBd18bLw60F9bO09 -->
+        <a class="btn" href="https://buy.stripe.com/aFa3cw5L91iqcPA88N9bO08" style="display:block;text-align:center">Start with Growth — $497</a>
+        <p class="note">Right for restaurants and higher-ticket shops where one extra table a week pays for the whole program.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="background:var(--bg2)">
+  <div class="wrap">
+    <h2 class="sec-title">Straight answers</h2>
+    <div class="faq">
+      <details><summary>Is this gambling?</summary><p>No. There is no entry fee, no wager, and nothing of value is staked — a customer scans a free QR code and plays a free promotional game. It's a promotion, the same family as a scratch-off coupon in a mailer, just on a phone instead of paper.</p></details>
+      <details><summary>Can customers win cash?</summary><p>Never. Every prize is a coupon for your own shop — a free item, a percentage off, an upgrade. Prizes cost you only what you'd happily spend to bring a customer back, and you set and approve every one of them in writing before a campaign runs.</p></details>
+      <details><summary>Does a customer have to buy something to play?</summary><p>No purchase is necessary to play or win. That's built into how we set every campaign up: the game is free to play, and the coupon is redeemed on a later visit. We publish the campaign terms and prize odds with the game, and you sign off on them before launch.</p></details>
+      <details><summary>What stops people from gaming the system?</summary><p>One play per customer per campaign window, coupons carry unique codes with expiry dates you choose, and redemption happens through a staff lookup — a screenshot of someone else's coupon doesn't work. You see every claim and redemption in your monthly report.</p></details>
+      <details><summary>What do you need from me?</summary><p>About twenty minutes: your logo (or we work from your signage), the prizes you want to offer, and where the slow days hurt most. We handle the build, the printing, the staff walkthrough, and the monthly refresh.</p></details>
+      <details><summary>What if it doesn't work for my shop?</summary><p>You don't have to guess: start with a free 2-week pilot and read your own redemption report before you pay anything. If you do become a client, the Slow-Day Promise applies: if your first month's redemption report shows the campaign didn't bring customers back, month two of management is free while we rebuild it. After that, management is month-to-month — cancel anytime and keep the game, the cards, and the customer list.</p></details>
+      <details><summary>How do I pay?</summary><p>By card through a secure payment link: setup to start, then the monthly management fee while your campaign runs. No contract, and nothing renews if you cancel.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>Your next slow Tuesday is already on the calendar.</h2>
+    <p>It will be slow whether we talk or not — the only question is whether the shop down the street fills theirs first. Start with the demo — spin it yourself, the way your customers will. If it feels like something your regulars would play, we'll build yours this week — and your first two weeks are free.</p>
+    <!-- LIVE (Dec 17, 2026): Starter setup $297 link. Starter management $99/mo (send after setup): https://buy.stripe.com/3cI7sM2yX3qy16S4WB9bO07 -->
+    <a class="btn" href="https://buy.stripe.com/4gMcN6ehF5yG9Do0Gl9bO06" style="font-size:1.1rem;padding:16px 34px">Start my campaign — $297 setup</a>
+    <p style="margin-top:18px;font-size:.92rem">Questions first? Call Vellops at <a href="tel:+15862039434" style="color:var(--accent);font-weight:700">(586) 203-9434</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Vellops · MS ECOM LLC, Troy, Michigan · <a href="mailto:mitchell@msecomllc.com">mitchell@msecomllc.com</a> · <a href="tel:+15862039434">(586) 203-9434</a></p>
+    <p style="margin-top:8px"><a href="../index.html">AI Website Chatbot</a> · <a href="../voice.html">Vellops Voice</a> · <a href="../local-visibility.html">Local Visibility</a> · <a href="../fix-it-sprint.html">Fix-It Sprint</a> · <a href="../faq.html">FAQ</a> · <a href="../terms-of-service.html">Terms of Service</a> · <a href="../privacy-policy.html">Privacy Policy</a> · © 2026 Vellops. All rights reserved.</p>
+  </div>
+</footer>
+
+<link rel="stylesheet" href="/chat-widget.css?v=20261030a">
+<script src="/chat-widget.js?v=20261030a" defer></script>
+<script src="/premium.js?v=20261027a" defer></script>
+</body>
+</html>
