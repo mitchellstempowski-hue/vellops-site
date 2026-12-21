@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vellops for Shopify — A Managed Support Agent for Your Store</title>
+<meta name="description" content="Vellops sets up and manages an AI support agent on your Shopify store: order lookups, returns and exchanges, product and shipping answers, and human handoff by email. Free 14-day pilot; founding price $499/mo for the first 3 stores, then $899/mo.">
+<meta property="og:title" content="Vellops for Shopify — your support inbox, answered in seconds">
+<meta property="og:description" content="A managed support agent trained on your store's products, policies, and orders. Free 14-day pilot. Founding $499/mo for the first 3 stores — then $899/mo.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vellops.com/shopify-support-agent/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<style>
+:root{
+  --bg:#0b1220; --bg2:#0f1a30; --card:#131f38; --line:#22304f;
+  --ink:#f2f6ff; --muted:#a7b4cf;
+  --accent:#3ddc84; --accent-d:#22b867; --gold:#ffc24b;
+  --radius:14px; --max:1080px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:50;background:rgba(11,18,32,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-inner{max-width:var(--max);margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.3px;text-decoration:none;color:var(--ink)}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:22px;align-items:center}
+.nav-links a.nl{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:600}
+.nav-links a.nl:hover{color:var(--ink)}
+@media(max-width:720px){.nav-links a.nl{display:none}}
+.btn{display:inline-block;background:var(--accent);color:#06130b;font-weight:700;text-decoration:none;padding:13px 26px;border-radius:10px;font-size:1rem;transition:.15s;border:none;cursor:pointer}
+.btn:hover{background:var(--accent-d);transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent);background:transparent;transform:none}
+.nav-cta{padding:10px 18px;font-size:.92rem;white-space:nowrap}
+.announce{background:var(--gold);color:#3a2a00;text-align:center;font-size:.9rem;font-weight:600;padding:10px 16px}
+.announce a{color:#3a2a00;font-weight:800}
+.hero{padding:72px 0 60px;text-align:center;background:radial-gradient(700px 380px at 50% -60px,#1a2c55 0%,var(--bg) 70%)}
+.badge{display:inline-block;font-size:.8rem;font-weight:600;color:var(--accent);border:1px solid var(--accent-d);border-radius:999px;padding:6px 16px;margin-bottom:22px;letter-spacing:.4px}
+h1{font-size:clamp(2.1rem,5.4vw,3.4rem);line-height:1.15;font-weight:800;margin-bottom:18px}
+h1 .hl{color:var(--accent)}
+.lede{font-size:1.13rem;color:var(--muted);max-width:680px;margin:0 auto 30px}
+.lede strong{color:var(--ink)}
+.cta-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:48px}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:820px;margin:0 auto;text-align:left}
+@media(max-width:640px){.trust{grid-template-columns:1fr;max-width:420px}}
+.trust-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;display:flex;gap:14px;align-items:flex-start}
+.trust-item .tick{color:var(--accent);font-weight:800;font-size:1.2rem;line-height:1.4}
+.trust-item b{display:block;font-size:.98rem}
+.trust-item span{font-size:.85rem;color:var(--muted)}
+section{padding:60px 0}
+.sec-title{text-align:center;font-size:clamp(1.5rem,3.6vw,2.1rem);font-weight:800;margin-bottom:12px}
+.sec-sub{text-align:center;color:var(--muted);max-width:660px;margin:0 auto 36px}
+.handles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:860px){.handles{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.handles{grid-template-columns:1fr}}
+.handle{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.handle .ic{font-size:1.5rem;margin-bottom:10px}
+.handle h3{font-size:1.05rem;margin-bottom:7px}
+.handle p{font-size:.92rem;color:var(--muted)}
+.handle p em{color:var(--ink);font-style:normal;font-weight:600}
+ol.steps{list-style:none;counter-reset:s;display:grid;gap:18px;max-width:720px;margin:0 auto}
+ol.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px 18px 64px;position:relative}
+ol.steps li::before{content:counter(s);position:absolute;left:18px;top:16px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:#06130b;font-weight:800;display:flex;align-items:center;justify-content:center}
+ol.steps b{display:block;margin-bottom:4px}
+ol.steps p{color:var(--muted);font-size:.95rem}
+.demo-band{background:radial-gradient(600px 300px at 50% 0%,#1a2c55 0%,var(--bg2) 78%);border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center}
+.demo-band .qs{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:20px auto 26px;max-width:760px}
+.demo-band .q{background:var(--card);border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:8px 16px;font-size:.9rem;font-weight:600}
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:960px;margin:0 auto;align-items:stretch}
+@media(max-width:860px){.price-grid{grid-template-columns:1fr;max-width:480px}}
+.price{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:32px 28px;position:relative;display:flex;flex-direction:column}
+.price.hot{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent),0 18px 50px rgba(61,220,132,.12)}
+.price .tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--accent);color:#06130b;font-size:.75rem;font-weight:800;padding:4px 14px;border-radius:999px;letter-spacing:.5px;white-space:nowrap}
+.price .tag.gold{background:var(--gold);color:#3a2a00}
+.price h3{font-size:1.12rem;margin-bottom:6px}
+.price .amt{font-size:2.3rem;font-weight:800;margin:10px 0 2px}
+.price .per{color:var(--muted);font-size:.9rem;margin-bottom:18px}
+.price ul{list-style:none;margin-bottom:24px;display:grid;gap:10px;flex:1}
+.price ul li{font-size:.93rem;color:var(--muted);padding-left:26px;position:relative}
+.price ul li::before{content:"✓";color:var(--accent);font-weight:800;position:absolute;left:2px}
+.price .btn{text-align:center}
+.honest{max-width:780px;margin:0 auto;background:rgba(255,194,75,.07);border:1px solid var(--gold);border-radius:var(--radius);padding:22px 26px;color:var(--muted);font-size:.97rem}
+.honest strong{color:var(--gold)}
+.faq{max-width:760px;margin:0 auto;display:grid;gap:14px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 22px}
+.faq summary{font-weight:700;cursor:pointer;font-size:1rem}
+.faq p{color:var(--muted);font-size:.94rem;margin-top:10px}
+.panel{max-width:680px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:34px 32px}
+.panel h2{text-align:center;font-size:1.5rem;font-weight:800;margin-bottom:8px}
+.panel .psub{text-align:center;color:var(--muted);font-size:.95rem;margin-bottom:24px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:560px){.frow{grid-template-columns:1fr}}
+label.f{display:block;font-size:.88rem;font-weight:600;margin-bottom:14px}
+label.f input,label.f select,label.f textarea{width:100%;margin-top:6px;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--ink);font-size:.95rem;font-family:inherit}
+label.f textarea{resize:vertical;min-height:84px}
+.form-note{font-size:.82rem;color:var(--muted);text-align:center;margin-top:14px}
+.err{display:none;background:rgba(255,90,90,.12);border:1px solid #ff5a5a;color:#ffb3b3;border-radius:10px;padding:12px 16px;font-size:.9rem;margin-bottom:16px}
+.okbox{display:none;background:rgba(61,220,132,.1);border:1px solid var(--accent-d);color:var(--ink);border-radius:10px;padding:16px 18px;font-size:.95rem;margin-bottom:16px}
+.final{background:radial-gradient(600px 320px at 50% 120%,#1a2c55 0%,var(--bg2) 75%);border-top:1px solid var(--line);text-align:center;padding:64px 20px}
+.final h2{font-size:clamp(1.6rem,4vw,2.4rem);font-weight:800;margin-bottom:14px}
+.final p{color:var(--muted);max-width:560px;margin:0 auto 28px}
+footer{border-top:1px solid var(--line);padding:28px 20px;text-align:center;color:var(--muted);font-size:.85rem}
+footer a{color:var(--muted)}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/premium.css?v=20261027a">
+<link rel="canonical" href="https://vellops.com/shopify-support-agent/">
+<meta property="og:image" content="https://vellops.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://vellops.com/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://vellops.com/#org","name":"Vellops","url":"https://vellops.com/","email":"mitchell@msecomllc.com","telephone":"+1-586-203-9434","logo":"https://vellops.com/favicon.svg","address":{"@type":"PostalAddress","addressLocality":"Troy","addressRegion":"MI","addressCountry":"US"}},
+{"@type":"Service","name":"Vellops for Shopify — Managed Store Support Agent","provider":{"@id":"https://vellops.com/#org"},"areaServed":"US","serviceType":"Managed AI customer support agent for Shopify stores","description":"A managed AI support agent for Shopify stores: order status lookups, returns and exchanges, product and shipping answers, and human handoff by email with the full transcript. Free 14-day pilot.","offers":[
+{"@type":"Offer","name":"Free 14-day pilot","price":"0","priceCurrency":"USD","description":"14-day pilot, live on the store, no charge during the pilot."},
+{"@type":"Offer","name":"Founding","price":"499","priceCurrency":"USD","description":"$499/month for the first 3 stores. Month-to-month."},
+{"@type":"Offer","name":"Standard","price":"899","priceCurrency":"USD","description":"$899/month standard price after the founding stores are filled. Month-to-month."}]}]}
+</script>
+</head>
+<body>
+
+<div class="announce">New from Vellops: <strong>a managed support agent for Shopify stores — free 14-day pilot, live on your store.</strong> <a href="#interest">Claim a pilot →</a></div>
+
+<nav>
+  <div class="nav-inner">
+    <a class="logo" href="/">Vell<span>ops</span></a>
+    <div class="nav-links">
+      <a class="nl" href="/shopify-demo/">Live demo</a>
+      <a class="nl" href="#handles">What it handles</a>
+      <a class="nl" href="#how">How it works</a>
+      <a class="nl" href="#pricing">Pricing</a>
+      <a class="nl" href="#faq">FAQ</a>
+      <a class="btn nav-cta" href="#interest">Start the free pilot</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="badge">FOR SHOPIFY STORES · MANAGED BY VELLOPS</span>
+    <h1>Your support inbox, answered in <span class="hl">seconds</span> — day and night.</h1>
+    <p class="lede">Vellops builds and manages an AI support agent for your Shopify store. It answers <strong>"where is my order?"</strong>, starts <strong>returns and exchanges</strong>, and handles <strong>product and shipping questions</strong> from your store's own data — and when a human should take over, it hands off by email with the full conversation attached. You approve every word before it goes live.</p>
+    <div class="cta-row">
+      <a class="btn" href="/shopify-demo/">Try the live demo →</a>
+      <a class="btn btn-ghost" href="#interest">Claim the free 14-day pilot</a>
+    </div>
+    <div class="trust">
+      <div class="trust-item"><span class="tick">✓</span><div><b>Answers from your store's data</b><span>Your products, your policies, your real order statuses — never guesses, never invented tracking numbers.</span></div></div>
+      <div class="trust-item"><span class="tick">✓</span><div><b>You approve every word</b><span>Nothing goes live until you've read and approved what it can say. Change a policy, it learns the change.</span></div></div>
+      <div class="trust-item"><span class="tick">✓</span><div><b>Humans stay in the loop</b><span>Anything it shouldn't handle is emailed to your team with the full transcript — no customer ever hits a dead end.</span></div></div>
+    </div>
+  </div>
+</header>
+
+<section id="handles">
+  <div class="wrap">
+    <h2 class="sec-title">The questions that eat your day, handled</h2>
+    <p class="sec-sub">Most store support is the same handful of questions, asked at all hours. The agent takes those off your plate — completely, not with a "we'll get back to you."</p>
+    <div class="handles">
+      <div class="handle"><div class="ic">📦</div><h3>Order status lookups</h3><p>A customer types an order number, the agent pulls the <em>real</em> status — processing, in transit with tracking, out for delivery, delivered — and answers on the spot.</p></div>
+      <div class="handle"><div class="ic">↩️</div><h3>Returns, started in chat</h3><p>Your return policy, explained plainly — then the agent starts the return right there: order verified, label on its way to the customer's email.</p></div>
+      <div class="handle"><div class="ic">🔁</div><h3>Exchanges without the email chain</h3><p>Wrong size is the most common support thread there is. The agent confirms the order, captures the swap, and starts the exchange in one short conversation.</p></div>
+      <div class="handle"><div class="ic">🛍️</div><h3>Product questions that sell</h3><p>Sizing, materials, stock, compatibility, care — answered from your catalog, including the honest "that one runs small" notes that prevent returns.</p></div>
+      <div class="handle"><div class="ic">🚚</div><h3>Shipping answers</h3><p>Rates, thresholds, delivery windows, international — your exact shipping policy, every time, at 2 PM or 2 AM.</p></div>
+      <div class="handle"><div class="ic">✉️</div><h3>Human handoff by email</h3><p>When a person should step in, the agent captures the customer's email and sends your team the full conversation. You pick it up already knowing the whole story.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="demo-band">
+  <div class="wrap">
+    <h2 class="sec-title">Don't take our word for it — interrogate it</h2>
+    <p class="sec-sub" style="margin-bottom:0">We built a sample store, Trail &amp; Timber Supply Co., and put the agent on it with real sample orders. Ask it the awkward questions:</p>
+    <div class="qs">
+      <span class="q">“Where is my order #1042?”</span>
+      <span class="q">“I need to return the boots”</span>
+      <span class="q">“Do the Meridian boots run true to size?”</span>
+      <span class="q">“I want to talk to a person”</span>
+    </div>
+    <a class="btn" href="/shopify-demo/">Open the live demo →</a>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <h2 class="sec-title">Managed means we do the work</h2>
+    <p class="sec-sub">This isn't another app to configure. Vellops trains the agent, you approve it, we keep it sharp.</p>
+    <ol class="steps">
+      <li><b>We train it on your store</b><p>Your products, policies, FAQs, and — with your permission — your order data, so it can answer order questions with real statuses.</p></li>
+      <li><b>You approve every word</b><p>You read the full answer set before anything goes live. Flag anything, we rewrite it. It never freelances beyond what you approved.</p></li>
+      <li><b>It goes live for a free 14-day pilot</b><p>On your real store, answering real customers. Our target is live within 5 business days of your approval. You watch every conversation.</p></li>
+      <li><b>We keep it sharp</b><p>You get a regular report of what customers asked and anything the agent couldn't answer — and we train those answers in. Unanswered questions become next week's coverage, not lost customers.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <h2 class="sec-title">Pricing</h2>
+    <p class="sec-sub">Start free. The first three stores get founding pricing; after that, the standard rate. Month-to-month either way — cancel by email.</p>
+    <div class="price-grid">
+      <div class="price">
+        <h3>14-Day Pilot</h3>
+        <div class="amt">$0</div>
+        <div class="per">free for 14 days, live on your store</div>
+        <ul>
+          <li>Agent trained on your products, policies &amp; FAQs</li>
+          <li>Order status lookups for your customers</li>
+          <li>Returns &amp; exchanges started in chat</li>
+          <li>Human handoff to your team by email</li>
+          <li>Full conversation visibility for you</li>
+          <li>No charge during the pilot — decide with real conversations in hand</li>
+        </ul>
+        <a class="btn btn-ghost" href="#interest">Claim the pilot</a>
+      </div>
+      <div class="price hot">
+        <span class="tag">FIRST 3 STORES ONLY</span>
+        <h3>Founding</h3>
+        <div class="amt">$499<small style="font-size:1rem;color:var(--muted)">/mo</small></div>
+        <div class="per">founding price for the first 3 stores</div>
+        <ul>
+          <li>Everything in the pilot, ongoing</li>
+          <li>We monitor conversations and keep training the agent</li>
+          <li>Regular report: what customers asked, what got answered, what we added</li>
+          <li>Policy or catalog changes trained in as you make them</li>
+          <li>Month-to-month — cancel by email</li>
+        </ul>
+        <a class="btn" href="#interest">Claim a founding spot</a>
+      </div>
+      <div class="price">
+        <h3>Standard</h3>
+        <div class="amt">$899<small style="font-size:1rem;color:var(--muted)">/mo</small></div>
+        <div class="per">standard price once founding spots are filled</div>
+        <ul>
+          <li>Everything in Founding</li>
+          <li>Same managed service: training, monitoring, reporting</li>
+          <li>Month-to-month — cancel by email</li>
+        </ul>
+        <a class="btn btn-ghost" href="#interest">Join after founding</a>
+      </div>
+    </div>
+    <div class="honest" style="margin-top:34px">
+      <strong>Straight talk:</strong> this Shopify edition of Vellops is new — no store is running it yet, and we won't pretend otherwise. That's exactly why the pilot is free and the first three stores get founding pricing: you risk nothing but a look, and the first stores get our full attention while we prove it on real support traffic. The demo above is the actual product behavior — go try to stump it.
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2 class="sec-title">Questions store owners ask</h2>
+    <p class="sec-sub">Straight answers. Anything else, the interest form below reaches a person.</p>
+    <div class="faq">
+      <details><summary>How does the order lookup actually work?</summary><p>With your permission, the agent is connected to your store's order data. When a customer gives an order number, the agent reads that order's real status and tracking and answers from it — the same lookup you saw in the demo, on your real orders. It never invents a status or a tracking number; if it can't find the order, it says so and offers the human handoff.</p></details>
+      <details><summary>What happens when it can't answer something?</summary><p>It doesn't guess. It offers to hand the conversation to your team: it captures the customer's email and sends you the full transcript, so a person replies with the whole story in front of them. Every unanswered question also lands in your regular report, and we train the answer in for next time.</p></details>
+      <details><summary>Who writes what it says?</summary><p>We do, from your store's own products, policies, and FAQs — and you approve the full answer set before it goes live. If your policies change, tell us and the agent's answers change with them.</p></details>
+      <details><summary>Will it sound like a robot reading a script?</summary><p>It's an AI agent and it doesn't hide that — if a customer asks, it says so. Within that, it's trained to answer the way your best support person would: directly, in your store's voice, with the actual answer instead of a ticket number.</p></details>
+      <details><summary>Does it replace my helpdesk or support person?</summary><p>No. It takes the repetitive front line — order status, returns, exchanges, shipping and product questions — so your human help goes to the conversations that actually need a human. Everything else is handed off with the full context attached.</p></details>
+      <details><summary>How do we start, and how do I cancel?</summary><p>Fill in the interest form below. We reply by email — no sales calls, no calendar links — and if it's a fit, we start training your pilot agent. After the pilot, it's month-to-month at your price (founding or standard), and cancelling is one email.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="interest">
+  <div class="wrap">
+    <div class="panel">
+      <h2>Claim your free 14-day pilot</h2>
+      <p class="psub">Tell us about your store. We reply by email with next steps — no calls, no calendar links, no pressure. Founding pricing ($499/mo) goes to the first 3 stores that start a pilot.</p>
+      <div class="err" id="form-err"></div>
+      <div class="okbox" id="form-ok">Thank you — your store is in the queue. We'll reply by email with the next steps for your free 14-day pilot. Keep an eye on your inbox (and the spam folder, just in case).</div>
+      <form id="interest-form" action="https://api.vellops.com/contact.php" method="post">
+        <div class="frow">
+          <label class="f">Your name
+            <input type="text" name="name" required placeholder="Jane Smith" autocomplete="name">
+          </label>
+          <label class="f">Email
+            <input type="email" name="email" required placeholder="jane@yourstore.com" autocomplete="email">
+          </label>
+        </div>
+        <div class="frow">
+          <label class="f">Store name
+            <input type="text" name="business" required placeholder="Your Store Co." autocomplete="organization">
+          </label>
+          <label class="f">Approx. orders per month
+            <select name="type">
+              <option value="">Select…</option>
+              <option>Under 100</option>
+              <option>100 – 500</option>
+              <option>500 – 2,000</option>
+              <option>Over 2,000</option>
+            </select>
+          </label>
+        </div>
+        <label class="f">Your Shopify store URL
+          <input type="url" name="site_url" required placeholder="https://yourstore.com">
+        </label>
+        <label class="f">What support question eats most of your time? (optional)
+          <textarea name="message" placeholder="e.g. “Where is my order?” — fifty times a week, mostly at night."></textarea>
+        </label>
+        <label style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true" tabindex="-1">Website
+          <input type="text" name="website" autocomplete="off">
+        </label>
+        <input type="hidden" name="source" value="shopify-support-agent">
+        <input type="hidden" name="form_started" id="form-started" value="">
+        <button class="btn" type="submit" id="interest-btn" style="width:100%;font-size:1.05rem;padding:15px">Request my free pilot</button>
+        <p class="form-note">Interest capture only — nothing is charged today, and no payment details are asked for. We reply by email; if we're not a fit for your store, we'll say so plainly.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<div class="final">
+  <h2>Your customers are asking at 2 AM.<br>Somebody should answer.</h2>
+  <p>Run the free pilot on your store and judge it on real conversations — not on this page.</p>
+  <a class="btn" href="#interest">Start the free 14-day pilot</a>
+  <p style="margin-top:16px"><a href="/shopify-demo/" style="color:var(--accent)">Or try the live demo first →</a></p>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p>Vellops · MS ECOM LLC, Troy, Michigan · <a href="mailto:mitchell@msecomllc.com">mitchell@msecomllc.com</a></p>
+    <p style="margin-top:8px"><a href="/">Home</a> · <a href="/shopify-demo/">Live demo</a> · <a href="/faq.html">FAQ</a> · <a href="/terms-of-service.html">Terms of Service</a> · <a href="/privacy-policy.html">Privacy Policy</a> · © 2026 Vellops. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var form = document.getElementById('interest-form');
+  var err = document.getElementById('form-err');
+  var ok = document.getElementById('form-ok');
+  var btn = document.getElementById('interest-btn');
+  document.getElementById('form-started').value = Date.now();
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    err.style.display = 'none';
+    btn.disabled = true;
+    btn.textContent = 'Sending…';
+    fetch('https://api.vellops.com/contact.php', {method:'POST', body:new FormData(form), headers:{'X-Requested-With':'fetch'}})
+      .then(function(r){ return r.json(); })
+      .then(function(j){
+        if (j && j.ok) {
+          form.style.display = 'none';
+          ok.style.display = 'block';
+        } else {
+          btn.disabled = false;
+          btn.textContent = 'Request my free pilot';
+          err.style.display = 'block';
+          err.textContent = (j && j.error) ? j.error : 'Something went wrong — please try again, or email mitchell@msecomllc.com.';
+        }
+      })
+      .catch(function(){
+        btn.disabled = false;
+        btn.textContent = 'Request my free pilot';
+        err.style.display = 'block';
+        err.textContent = 'We could not reach the form service — please try again in a moment, or email mitchell@msecomllc.com.';
+      });
+  });
+})();
+</script>
+<img src="https://api.vellops.com/track.php?p=shopify-support-agent" alt="" width="1" height="1" style="position:absolute;width:1px;height:1px" aria-hidden="true">
+</body>
+</html>

@@ -22,6 +22,8 @@
 - Home / pricing / live demo chat: https://vellops.com/
 - Vellops Voice: https://vellops.com/voice.html
 - Vellops Local Visibility: https://vellops.com/local-visibility.html
+- Vellops for Shopify (managed support agent for Shopify stores — free 14-day pilot; founding $499/mo for the first 3 stores, then $899/mo): https://vellops.com/shopify-support-agent/
+- Shopify support agent live demo (sample store): https://vellops.com/shopify-demo/
 - Fix-It Sprint (one-time Google & Missed-Call Fix, $397): https://vellops.com/fix-it-sprint.html
 - Build Night (free monthly live build event): https://vellops.com/buildnight.html
 - FAQ: https://vellops.com/faq.html

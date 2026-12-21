@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trail &amp; Timber Supply Co. — Live Shopify Support Agent Demo by Vellops</title>
+<meta name="description" content="A working demo of the Vellops managed support agent for Shopify stores, running on a sample storefront. Ask it where an order is (try order #1042), how returns work, or about any product.">
+<meta property="og:title" content="Trail & Timber Supply Co. — a Vellops support agent, live">
+<meta property="og:description" content="This sample Shopify store's chat agent actually answers: order status lookups, returns, product questions, shipping — and hands off to a human by email when it should.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vellops.com/shopify-demo/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<style>
+:root{
+  --pine:#1d3b2a; --pine2:#26503a; --moss:#3e6b4f;
+  --cream:#faf7f1; --paper:#fffdf8; --sand:#efe7d8;
+  --ink:#21302a; --muted:#68766e;
+  --amber:#e8a33d; --amber-d:#cf8a22;
+  --line:#e3dccb; --radius:16px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:var(--pine2)}
+/* VELLOPS DEMO BAR */
+.demo-bar{background:#0b1220;color:#dbe6ff;font-size:.86rem;padding:10px 16px;display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;text-align:center}
+.demo-bar strong{color:#3ddc84}
+.demo-bar a{color:#ffc24b;font-weight:700;text-decoration:none}
+.demo-bar a:hover{text-decoration:underline}
+.demo-bar .pill{border:1px solid #3ddc84;color:#3ddc84;border-radius:999px;padding:1px 10px;font-size:.72rem;font-weight:700;letter-spacing:.6px}
+/* STORE CHROME */
+.ship-bar{background:var(--pine);color:#f3eede;text-align:center;font-size:.85rem;font-weight:600;padding:9px 16px;letter-spacing:.2px}
+.ship-bar b{color:var(--amber)}
+header.store{position:sticky;top:0;z-index:40;background:rgba(250,247,241,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.store-in{max-width:1180px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--pine)}
+.brand svg{flex-shrink:0}
+.brand .bn{font-size:1.28rem;font-weight:800;letter-spacing:.2px;line-height:1.1}
+.brand .bs{font-size:.72rem;letter-spacing:2.2px;color:var(--muted);font-weight:700}
+.snav{display:flex;gap:24px;align-items:center}
+.snav a{color:var(--ink);text-decoration:none;font-size:.93rem;font-weight:600}
+.snav a:hover{color:var(--moss)}
+@media(max-width:760px){.snav a{display:none}}
+.cart-btn{background:var(--pine);color:#fff;border:none;border-radius:999px;padding:9px 18px;font-weight:700;font-size:.9rem;cursor:pointer}
+.cart-btn:hover{background:var(--pine2)}
+/* HERO */
+.hero{max-width:1180px;margin:0 auto;padding:56px 20px 30px;display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center}
+@media(max-width:860px){.hero{grid-template-columns:1fr;padding-top:38px}}
+.hero h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.08;font-weight:800;color:var(--pine);letter-spacing:-.5px}
+.hero h1 .hl{color:var(--amber-d)}
+.hero p{color:var(--muted);font-size:1.08rem;margin:16px 0 24px;max-width:520px}
+.hero-art{border-radius:22px;min-height:320px;background:
+  radial-gradient(420px 220px at 78% 12%,rgba(232,163,61,.5),transparent 60%),
+  linear-gradient(160deg,#2c5a41 0%,#1d3b2a 55%,#122a1d 100%);
+  position:relative;overflow:hidden;box-shadow:0 24px 60px rgba(29,59,42,.28)}
+.hero-art svg{position:absolute;inset:auto 0 0 0;width:100%}
+.hero-art .stamp{position:absolute;top:18px;left:18px;background:rgba(255,253,248,.94);border-radius:12px;padding:10px 14px;font-size:.82rem;font-weight:700;color:var(--pine);box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.hero-art .stamp span{display:block;font-weight:600;color:var(--muted);font-size:.74rem}
+/* TRY-IT STRIP */
+.tryit{max-width:1180px;margin:8px auto 0;padding:0 20px}
+.tryit-in{background:var(--paper);border:1.5px dashed var(--amber);border-radius:var(--radius);padding:18px 22px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.tryit-in .t{font-weight:800;color:var(--pine)}
+.tryit-in .q{background:var(--sand);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.88rem;font-weight:600;cursor:pointer}
+.tryit-in .q:hover{border-color:var(--amber);background:#f7ecd4}
+.tryit-in .note{font-size:.82rem;color:var(--muted)}
+/* PRODUCTS */
+.shop{max-width:1180px;margin:0 auto;padding:44px 20px 10px}
+.shop h2{font-size:1.6rem;font-weight:800;color:var(--pine);margin-bottom:4px}
+.shop .sub{color:var(--muted);margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.15s}
+.card:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(29,59,42,.12)}
+.card .art{height:150px;display:flex;align-items:center;justify-content:center;position:relative}
+.card .art svg{width:74px;height:74px}
+.card .tag{position:absolute;top:10px;left:10px;background:var(--amber);color:#3a2703;font-size:.68rem;font-weight:800;letter-spacing:.5px;padding:3px 9px;border-radius:999px}
+.card .bd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:1rem;font-weight:700}
+.card .d{font-size:.86rem;color:var(--muted);flex:1}
+.card .row{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+.price{font-weight:800;font-size:1.05rem}
+.ask{background:none;border:1.5px solid var(--pine);color:var(--pine);border-radius:999px;padding:7px 14px;font-weight:700;font-size:.82rem;cursor:pointer}
+.ask:hover{background:var(--pine);color:#fff}
+.stock{font-size:.76rem;font-weight:700;color:var(--moss)}
+.stock.low{color:var(--amber-d)}
+/* SERVICE PROMISES */
+.promises{max-width:1180px;margin:0 auto;padding:36px 20px}
+.prom-in{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:760px){.prom-in{grid-template-columns:1fr}}
+.prom{background:var(--pine);color:#eef3ea;border-radius:var(--radius);padding:22px}
+.prom b{display:block;font-size:1rem;margin-bottom:5px;color:#fff}
+.prom p{font-size:.9rem;color:#c9d8cc}
+/* VELLOPS CLOSE BLOCK */
+.closeblock{max-width:1180px;margin:0 auto;padding:10px 20px 60px}
+.close-in{background:#0b1220;color:#dbe6ff;border-radius:20px;padding:36px 34px;display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}
+@media(max-width:760px){.close-in{grid-template-columns:1fr}}
+.close-in h2{color:#fff;font-size:1.5rem;font-weight:800;line-height:1.25;margin-bottom:10px}
+.close-in h2 .g{color:#3ddc84}
+.close-in p{color:#a7b4cf;font-size:.97rem}
+.close-in ul{list-style:none;margin-top:14px;display:grid;gap:8px}
+.close-in li{font-size:.93rem;color:#dbe6ff;padding-left:24px;position:relative}
+.close-in li::before{content:"✓";color:#3ddc84;font-weight:800;position:absolute;left:2px}
+.close-cta{text-align:center}
+.close-cta .btn{display:inline-block;background:#3ddc84;color:#06130b;font-weight:800;text-decoration:none;padding:15px 30px;border-radius:12px;font-size:1.02rem}
+.close-cta .btn:hover{background:#22b867}
+.close-cta .small{font-size:.8rem;color:#8b98b8;margin-top:12px}
+footer.store-f{border-top:1px solid var(--line);padding:26px 20px 110px;text-align:center;color:var(--muted);font-size:.85rem}
+</style>
+</head>
+<body>
+
+<div class="demo-bar">
+  <span class="pill">LIVE DEMO</span>
+  <span><strong>Vellops:</strong> Trail &amp; Timber is a sample store. The support agent in the corner is the real product — a managed AI support agent for Shopify stores, answering from this store's products, policies, and order data.</span>
+  <a href="/shopify-support-agent/">See it for your store →</a>
+</div>
+
+<div class="ship-bar">Free US shipping over $75 · 60-day returns, always · Code <b>TRAIL10</b> = 10% off your first order</div>
+
+<header class="store">
+  <div class="store-in">
+    <a class="brand" href="#">
+      <svg width="38" height="38" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M6 40 L20 14 L27 26 L33 17 L43 40 Z" fill="#1d3b2a"/><path d="M20 14 L24 21 L16 21 Z" fill="#faf7f1"/><circle cx="37" cy="10" r="4.5" fill="#e8a33d"/></svg>
+      <span><span class="bn">Trail &amp; Timber</span><br><span class="bs">SUPPLY CO. · EST. 2016</span></span>
+    </a>
+    <nav class="snav">
+      <a href="#shop">Shop</a><a href="#shop">Packs</a><a href="#shop">Tents</a><a href="#shop">Footwear</a><a href="#promises">Our promises</a>
+      <button class="cart-btn" type="button">Cart (0)</button>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>Gear that gets you <span class="hl">out there</span> — and back.</h1>
+    <p>Packs, tents, boots and layers built for the Pacific Northwest and tested on its worst weekends. Questions about an order, a return, or which boot fits? The chat in the corner answers in seconds — it's run by our support agent, Timber.</p>
+    <p style="font-size:.9rem;color:var(--muted)">Demo order numbers to try: <strong style="color:var(--pine)">#1042</strong> (in transit) · <strong style="color:var(--pine)">#1037</strong> (delivered) · <strong style="color:var(--pine)">#1051</strong> (processing) · <strong style="color:var(--pine)">#1029</strong> (out for delivery)</p>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <div class="stamp">Ridgeline 65L<span>Our best-selling pack — $148</span></div>
+    <svg viewBox="0 0 600 260" preserveAspectRatio="none"><path d="M0 210 L110 120 L190 175 L300 80 L390 160 L470 105 L600 195 L600 260 L0 260 Z" fill="#16301f"/><path d="M300 80 L322 102 L278 102 Z" fill="#e9f2e6"/><path d="M110 120 L126 136 L94 136 Z" fill="#dfeadb"/><path d="M0 235 Q150 215 300 232 T600 228 L600 260 L0 260 Z" fill="#0e2417"/></svg>
+  </div>
+</section>
+
+<div class="tryit">
+  <div class="tryit-in">
+    <span class="t">Try the agent →</span>
+    <button class="q" data-ask="Where is my order #1042?">“Where is my order #1042?”</button>
+    <button class="q" data-ask="How do returns work?">“How do returns work?”</button>
+    <button class="q" data-ask="Do the Meridian boots run true to size?">“Do the Meridian boots run true to size?”</button>
+    <button class="q" data-ask="I need to talk to a person">“I need to talk to a person”</button>
+    <span class="note">Every answer comes from this store's own data — the same way it would work on yours.</span>
+  </div>
+</div>
+
+<section class="shop" id="shop">
+  <h2>Best sellers</h2>
+  <p class="sub">Ask Timber about any of these — sizing, stock, materials, warranty. Use the “Ask about this” button and watch it answer.</p>
+  <div class="grid" id="product-grid"></div>
+</section>
+
+<section class="promises" id="promises">
+  <div class="prom-in">
+    <div class="prom"><b>Free shipping over $75</b><p>US standard shipping is free on orders over $75 (otherwise $6.95 flat). Orders placed by 2 PM PT ship the same business day from Portland, Oregon.</p></div>
+    <div class="prom"><b>60-day returns</b><p>Take it outside. If it's not right within 60 days, returns are free in the US and refunds land 5–7 business days after your return arrives.</p></div>
+    <div class="prom"><b>Trail-tested warranty</b><p>Every pack, tent, and boot is covered against defects in materials and workmanship for a full year — and we'll always try to repair before we replace.</p></div>
+  </div>
+</section>
+
+<div class="closeblock">
+  <div class="close-in">
+    <div>
+      <h2>This agent is <span class="g">Vellops</span> — and it can run your store's support, too.</h2>
+      <p>Everything Timber just did — order lookups, returns, product answers, handing off to a human with the full conversation attached — is what Vellops sets up, trains, and manages on your Shopify store. You approve every word before it goes live.</p>
+      <ul>
+        <li>Free 14-day pilot, live on your store</li>
+        <li>Founding price $499/mo for the first 3 stores — then $899/mo</li>
+        <li>No calls, no calendar links: everything handled by email</li>
+      </ul>
+    </div>
+    <div class="close-cta">
+      <a class="btn" href="/shopify-support-agent/">Get the offer →</a>
+      <p class="small">Interest capture only — we reply by email with next steps. Nothing is charged today.</p>
+    </div>
+  </div>
+</div>
+
+<footer class="store-f">
+  <p>Trail &amp; Timber Supply Co. is a fictional sample storefront built by <a href="/">Vellops</a> to demonstrate its managed Shopify support agent. Orders, products, and tracking numbers on this page are sample data. · <a href="/shopify-support-agent/">Vellops for Shopify stores</a></p>
+</footer>
+
+<script src="products.js?v=20261221"></script>
+<script src="agent.js?v=20261221"></script>
+<script>
+  // Render the product grid from the same catalog the agent answers from.
+  (function () {
+    var grid = document.getElementById('product-grid');
+    var icons = {
+      pack: '<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 14 q10 -8 20 0 v6 H22 Z"/><rect x="18" y="20" width="28" height="34" rx="7"/><path d="M26 34 h12 M32 20 v34" opacity=".55"/></svg>',
+      tent: '<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 52 L32 14 L58 52 Z"/><path d="M32 30 L22 52 h20 Z"/></svg>',
+      boot: '<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M14 10 v26 L10 44 q-1 6 5 6 h35 v-8 H30 L24 30 V10 Z"/><path d="M10 52 h44" opacity=".55"/></svg>',
+      jacket: '<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M24 8 h16 l12 10 -6 10 -4 -3 v29 H22 V25 l-4 3 -6 -10 Z"/><path d="M32 12 v42" opacity=".55"/></svg>',
+      shell: '<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M24 8 h16 l12 10 -6 10 -4 -3 v29 H22 V25 l-4 3 -6 -10 Z"/><path d="M14 44 q6 -4 12 0 t12 0 t12 0" opacity=".6"/></svg>',
+      stove: '<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="34" width="40" height="16" rx="3"/><path d="M20 34 v-6 M44 34 v-6 M18 26 h28"/><path d="M32 8 q5 6 0 10 q-5 -4 0 -10" fill="currentColor" stroke="none"/></svg>',
+      socks: '<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M24 8 h14 v20 l10 10 q6 6 0 11 q-5 5 -12 1 L24 38 Z"/><path d="M24 18 h14" opacity=".55"/></svg>',
+      lamp: '<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="30" r="9"/><path d="M14 22 q18 -14 36 0 M18 46 l-4 8 M46 46 l4 8 M32 12 v-4"/></svg>'
+    };
+    var tints = ['#dcead9','#f3e3c3','#dbe4ee','#eee0d5','#d9e8e4','#f0dfdf','#e6e0f0','#e2ecd9'];
+    window.TT_PRODUCTS.forEach(function (p, i) {
+      var card = document.createElement('article');
+      card.className = 'card';
+      card.innerHTML =
+        '<div class="art" style="background:' + tints[i % tints.length] + ';color:#1d3b2a">' +
+          (p.tag ? '<span class="tag">' + p.tag + '</span>' : '') + icons[p.icon] + '</div>' +
+        '<div class="bd"><h3>' + p.name + '</h3><p class="d">' + p.blurb + '</p>' +
+        '<span class="stock' + (p.stock <= 5 ? ' low' : '') + '">' + (p.stock <= 5 ? 'Low stock — ' + p.stock + ' left' : 'In stock') + '</span>' +
+        '<div class="row"><span class="price">$' + p.price + '</span>' +
+        '<button class="ask" type="button" data-ask="Tell me about the ' + p.name + '">Ask about this</button></div></div>';
+      grid.appendChild(card);
+    });
+    document.querySelectorAll('[data-ask]').forEach(function (b) {
+      b.addEventListener('click', function () { if (window.TimberChat) window.TimberChat.say(b.getAttribute('data-ask')); });
+    });
+  })();
+</script>
+<!-- RB2B-PIXEL v1: visitor identification (see /privacy-policy.html). Skipped when the browser sends a Global Privacy Control signal. -->
+<script>if (navigator.globalPrivacyControl !== true) {!function(key) {if (window.reb2b) return;window.reb2b = {loaded: true};var s = document.createElement("script");s.async = true;s.src = "https://ddwl4m2hdecbv.cloudfront.net/b/" + key + "/" + key + ".js.gz";document.getElementsByTagName("script")[0].parentNode.insertBefore(s, document.getElementsByTagName("script")[0]);}("XOE9GH3021OM");}</script>
+<img src="https://api.vellops.com/track.php?p=shopify-demo" alt="" width="1" height="1" style="position:absolute;width:1px;height:1px" aria-hidden="true">
+</body>
+</html>
