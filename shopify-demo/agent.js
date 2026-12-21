@@ -87,7 +87,7 @@
 
   // ---------- the brain ----------
   function findOrder(text) {
-    var m = String(text).match(/#?\b(10\d{2})\b/);
+    var m = String(text).match(/#?\b(\d{4})\b/);
     return m ? m[1] : null;
   }
   function findEmail(text) {
