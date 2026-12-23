@@ -87,7 +87,7 @@
       if (d.reply) addMsg('ai', d.reply);
     }).catch(function () {
       started = true;
-      addMsg('ai', "Hey! I'm Vella, the Vellops assistant. Ask me about the AI chatbot we build for your website, pricing, or how it'd work for your business.");
+      addMsg('ai', "Hey! I'm Vella, the Vellops AI assistant — I'm an AI, not a person, but I answer fast. Ask me about the AI chatbot we build for your website, pricing, or how it'd work for your business.");
     });
     return startPromise;
   }

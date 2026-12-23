@@ -252,7 +252,7 @@
       typing(true);
       setTimeout(function () {
         typing(false);
-        addMsg('bot', "Hi there! I'm Timber, the support agent for " + S.name + ". I can look up your order, start a return or exchange, and answer product and shipping questions — right here, in seconds. What can I do for you?");
+        addMsg('bot', "Hi there! I'm Timber, the AI support agent for " + S.name + " — I'm an AI assistant, not a person. I can look up your order, start a return or exchange, and answer product and shipping questions — right here, in seconds. What can I do for you?");
         setChips(HOME_CHIPS);
       }, 500);
       input.focus();
