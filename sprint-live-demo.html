@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Talk Live to Our AI — The Fix-It Sprint Demo | Vellops</title>
+<meta name="description" content="A 3-minute live conversation with Mira, Vellops' AI assistant — she's an AI, not a person. Hear how the $397 Fix-It Sprint fixes your Google listing and missed calls.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<style>
+:root{
+  --bg:#0b1220; --bg2:#0f1a30; --card:#131f38; --line:#22304f;
+  --ink:#f2f6ff; --muted:#a7b4cf;
+  --accent:#3ddc84; --accent-d:#22b867; --gold:#ffc24b;
+  --radius:14px; --max:1080px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:50;background:rgba(11,18,32,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-inner{max-width:var(--max);margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.3px;text-decoration:none;color:var(--ink)}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:22px;align-items:center}
+.nav-links a.nl{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:600}
+.nav-links a.nl:hover{color:var(--ink)}
+@media(max-width:720px){.nav-links a.nl{display:none}}
+.btn{display:inline-block;background:var(--accent);color:#06130b;font-weight:700;text-decoration:none;padding:13px 26px;border-radius:10px;font-size:1rem;transition:.15s;border:none;cursor:pointer}
+.btn:hover{background:var(--accent-d);transform:translateY(-1px)}
+.btn:disabled{opacity:.45;cursor:not-allowed;transform:none;background:var(--accent)}
+.btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent);background:transparent;transform:none}
+.btn-danger{background:#3a1420;color:#ff8f8f;border:1px solid #a33}
+.btn-danger:hover{background:#4a1a28;color:#ffb3b3;transform:none}
+.nav-cta{padding:10px 18px;font-size:.92rem;white-space:nowrap}
+.announce{background:var(--gold);color:#3a2a00;text-align:center;font-size:.9rem;font-weight:600;padding:10px 16px}
+.hero{padding:64px 0 26px;text-align:center;background:radial-gradient(700px 380px at 50% -60px,#1a2c55 0%,var(--bg) 70%)}
+.badge{display:inline-block;font-size:.8rem;font-weight:600;color:var(--accent);border:1px solid var(--accent-d);border-radius:999px;padding:6px 16px;margin-bottom:22px;letter-spacing:.4px}
+h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.15;font-weight:800;margin-bottom:18px}
+h1 .hl{color:var(--accent)}
+.lede{font-size:1.13rem;color:var(--muted);max-width:680px;margin:0 auto 14px}
+.lede strong{color:var(--ink)}
+.ai-note{max-width:680px;margin:0 auto;font-size:.95rem;color:var(--gold)}
+section{padding:48px 0}
+.sec-title{text-align:center;font-size:clamp(1.5rem,3.6vw,2.1rem);font-weight:800;margin-bottom:12px}
+.sec-sub{text-align:center;color:var(--muted);max-width:640px;margin:0 auto 36px}
+.stage{max-width:760px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 20px 60px rgba(0,0,0,.45);overflow:hidden}
+.stage-screen{position:relative;background:#05080f;aspect-ratio:16/10;display:flex;align-items:center;justify-content:center}
+.stage-screen video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#05080f}
+.stage-idle{position:relative;z-index:2;text-align:center;padding:30px 24px;color:var(--muted)}
+.stage-idle .face{width:92px;height:92px;margin:0 auto 14px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#2a4a86,#131f38 70%);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:2rem;font-weight:800;color:var(--accent)}
+.stage-status{position:absolute;left:14px;bottom:12px;z-index:3;background:rgba(5,8,15,.78);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.82rem;color:var(--ink)}
+.stage-timer{position:absolute;right:14px;bottom:12px;z-index:3;background:rgba(5,8,15,.78);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.82rem;color:var(--gold);display:none}
+.stage-body{padding:24px 26px 26px}
+.consent h3{font-size:1.05rem;margin-bottom:8px}
+.consent p{font-size:.9rem;color:var(--muted);margin-bottom:14px}
+.consent label{display:flex;gap:10px;align-items:flex-start;font-size:.92rem;margin-bottom:12px;cursor:pointer}
+.consent input[type=checkbox]{margin-top:5px;width:17px;height:17px;flex:none;accent-color:var(--accent-d)}
+.consent select{width:100%;margin:4px 0 16px;background:#0a0f1d;border:1px solid var(--line);border-radius:10px;color:var(--ink);padding:12px 14px;font-size:1rem;font-family:inherit}
+.consent select:focus{outline:none;border-color:var(--accent)}
+.consent .region-label{font-size:.9rem;font-weight:600;display:block}
+.gate-msg{font-size:.9rem;color:#ff8f8f;min-height:1.2em;margin-bottom:10px}
+.controls{display:none;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.controls .btn{padding:11px 20px;font-size:.95rem}
+.caption{background:#0a0f1d;border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:.92rem;color:var(--muted);max-height:150px;overflow-y:auto;display:none}
+.caption b{color:var(--ink)}
+.caption .you{color:var(--accent)}
+.typed{display:none;gap:10px;margin-top:14px}
+.typed input{flex:1;background:#0a0f1d;border:1px solid var(--line);border-radius:10px;color:var(--ink);padding:12px 14px;font-size:1rem;font-family:inherit}
+.typed input:focus{outline:none;border-color:var(--accent)}
+.fallback-note{display:none;background:rgba(255,194,75,.08);border:1px solid var(--gold);border-radius:12px;padding:16px 18px;font-size:.94rem;color:var(--muted);margin-bottom:18px}
+.fallback-note strong{color:var(--gold)}
+.ask-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:820px;margin:0 auto;text-align:left}
+@media(max-width:640px){.ask-grid{grid-template-columns:1fr}}
+.ask-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;display:flex;gap:14px;align-items:flex-start}
+.ask-item .n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#06130b;font-weight:800;display:flex;align-items:center;justify-content:center}
+.ask-item b{display:block;font-size:.98rem}
+.ask-item span{font-size:.87rem;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:980px;margin:0 auto;align-items:start}
+@media(max-width:820px){.split{grid-template-columns:1fr}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px}
+.panel h3{font-size:1.1rem;margin-bottom:8px}
+.panel p{font-size:.93rem;color:var(--muted);margin-bottom:16px}
+.panel video{width:100%;border-radius:12px;background:#05080f}
+.contact-form{text-align:left}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:560px){.form-grid{grid-template-columns:1fr}}
+.contact-form label{display:block;font-size:.9rem;font-weight:600;margin-bottom:14px}
+.contact-form input{width:100%;margin-top:6px;background:#0a0f1d;border:1px solid var(--line);border-radius:10px;color:var(--ink);padding:13px 14px;font-size:1rem;font-family:inherit}
+.contact-form input:focus{outline:none;border-color:var(--accent)}
+.form-note{font-size:.85rem;color:var(--muted);margin-top:14px;text-align:center}
+footer{border-top:1px solid var(--line);padding:28px 20px;text-align:center;color:var(--muted);font-size:.85rem}
+footer a{color:var(--muted)}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/premium.css?v=20261223b">
+<script type="importmap">
+{ "imports": { "@nuancelabs/js-sdk": "https://esm.sh/@nuancelabs/js-sdk@0.44.0" } }
+</script>
+</head>
+<body>
+
+<div class="announce">Live demo: <strong>talk with our AI assistant about the Fix-It Sprint — 3 minutes, no sales call.</strong></div>
+
+<nav>
+  <div class="nav-inner">
+    <a class="logo" href="index.html">Vell<span>ops</span></a>
+    <div class="nav-links">
+      <a class="nl" href="fix-it-sprint.html">The Fix-It Sprint</a>
+      <a class="nl" href="fix-it-sprint.html#pricing">Pricing</a>
+      <a class="nl" href="faq.html">FAQ</a>
+      <a class="btn nav-cta" href="https://buy.stripe.com/eVq8wQb5tf9gbLwbkZ9bO00">Start my fix — $397</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="badge">LIVE AI DEMO · ABOUT 3 MINUTES</div>
+    <h1>Talk live to our AI assistant about <span class="hl">your missed calls.</span></h1>
+    <p class="lede">This is <strong>Mira, Vellops' AI assistant</strong>. She'll explain the <strong>Fix-It Sprint</strong> — the one-time $397 fix for your Google Business Profile and your missed-call setup — and ask you four quick questions about your business. Talk out loud, or type if you'd rather.</p>
+    <p class="ai-note"><strong>Straight up:</strong> Mira is an artificial intelligence, not a person. With your permission below, the conversation is recorded and transcribed so we can follow up and improve the demo.</p>
+  </div>
+</header>
+
+<section id="demo" style="padding-top:26px">
+  <div class="wrap">
+    <div class="stage card">
+      <div class="stage-screen">
+        <video id="mira-video" autoplay playsinline></video>
+        <audio id="mira-audio" autoplay></audio>
+        <div class="stage-idle" id="stage-idle">
+          <div class="face">M</div>
+          <p><strong style="color:var(--ink)">Mira is ready when you are.</strong><br>Your camera stays off. Only your microphone is used, and only after you press Start.</p>
+        </div>
+        <div class="stage-status" id="stage-status">Not started</div>
+        <div class="stage-timer" id="stage-timer"></div>
+      </div>
+      <div class="stage-body">
+        <div class="fallback-note" id="fallback-note" role="alert"></div>
+
+        <div class="consent" id="consent-box">
+          <h3>Before you start — the honest part</h3>
+          <p>You're about to have a live conversation with an AI. It is recorded and processed by Vellops and by Nuance Labs, the company behind the AI, as described in our <a href="privacy-policy.html" style="color:var(--accent)">Privacy Policy</a>. We keep a record of this consent. Your camera is off by default — you can turn it on during the call if you want to.</p>
+          <label><input type="checkbox" id="consent-ai"> I understand I'm talking with an AI assistant, not a human being.</label>
+          <label><input type="checkbox" id="consent-rec"> I agree to this conversation being recorded, transcribed, logged and processed by Vellops and Nuance Labs as described in the Privacy Policy.</label>
+          <label><input type="checkbox" id="consent-age"> I confirm I'm 18 or older.</label>
+          <label class="region-label" for="region">Where are you located?
+            <select id="region">
+              <option value="">Select your state or province…</option>
+            </select>
+          </label>
+          <p class="gate-msg" id="gate-msg" role="status"></p>
+          <button class="btn" id="start-btn" type="button" disabled style="width:100%;font-size:1.05rem;padding:15px">Start the conversation</button>
+          <p class="form-note">One conversation at a time — if Mira is with someone else, she'll ask you to wait a moment or you can use the options below. No mic? You can type to her once the call starts, or use the recorded demo and form below instead.</p>
+        </div>
+
+        <div class="controls" id="controls">
+          <button class="btn btn-danger" id="hangup-btn" type="button">Hang up</button>
+          <button class="btn btn-ghost" id="camera-btn" type="button">Turn my camera on</button>
+        </div>
+
+        <div class="caption" id="caption" aria-live="polite"></div>
+
+        <form class="typed" id="typed-form">
+          <input type="text" id="typed-input" placeholder="Type instead of talking — Mira answers out loud" autocomplete="off">
+          <button class="btn" type="submit" style="padding:12px 20px">Send</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--bg2)">
+  <div class="wrap">
+    <h2 class="sec-title">What Mira will ask you</h2>
+    <p class="sec-sub">Four questions, one at a time. If you'd like Vellops to follow up, she'll save your answers and your best number at the end — only with what you tell her.</p>
+    <div class="ask-grid">
+      <div class="ask-item"><span class="n">1</span><div><b>What kind of business do you run?</b><span>Plumbing, HVAC, roofing, electrical — whoever you are, the leaks look a little different.</span></div></div>
+      <div class="ask-item"><span class="n">2</span><div><b>How many calls do you miss in a normal week?</b><span>A rough guess is fine. Even two or three missed calls can be real jobs walking away.</span></div></div>
+      <div class="ask-item"><span class="n">3</span><div><b>Who answers the phone when you're on a job?</b><span>An office line, your cell, voicemail, nobody — that's where the fix starts.</span></div></div>
+      <div class="ask-item"><span class="n">4</span><div><b>What's the best number to reach you?</b><span>Only if you want the follow-up: the Sprint details and your next step, by email and phone.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="fallback">
+  <div class="wrap">
+    <h2 class="sec-title">Rather not talk? Same material, two other ways.</h2>
+    <p class="sec-sub">Watch the recorded demo, or send your details and our AI will reply by email — usually within minutes.</p>
+    <div class="split">
+      <div class="panel card">
+        <h3>Watch the 60-second demo</h3>
+        <p>What Vellops puts on your website and what the Sprint fixes, in one short video.</p>
+        <video controls preload="none" playsinline>
+          <source src="/vellops-demo.webm" type="video/webm">
+          <source src="/vellops-demo.mp4" type="video/mp4">
+          Your browser can't play this video — the form on this page covers the same ground.
+        </video>
+      </div>
+      <div class="panel card">
+        <h3>Send your details instead</h3>
+        <p>Tell us where to send the Sprint breakdown for your business. No call, no pressure — a reply by email.</p>
+        <form id="contact-form" class="contact-form" action="https://api.vellops.com/contact.php" method="post">
+          <div class="form-grid">
+            <label>Full name
+              <input type="text" name="name" required placeholder="Jane Smith" autocomplete="name">
+            </label>
+            <label>Email
+              <input type="email" name="email" required placeholder="jane@yourbusiness.com" autocomplete="email">
+            </label>
+            <label>Phone
+              <input type="tel" name="phone" placeholder="(555) 123-4567" autocomplete="tel">
+            </label>
+            <label>Business name
+              <input type="text" name="business" required placeholder="Smith Plumbing Co." autocomplete="organization">
+            </label>
+          </div>
+          <label style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true" tabindex="-1">Website
+            <input type="text" name="website" autocomplete="off">
+            <input type="hidden" name="form_started" id="form-started" value="">
+          </label>
+          <button class="btn" type="submit" style="width:100%;font-size:1.05rem;padding:15px">Send my details — reply by email</button>
+          <p class="form-note" id="form-status" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Vellops · MS ECOM LLC, Troy, Michigan · <a href="mailto:mitchell@msecomllc.com">mitchell@msecomllc.com</a></p>
+    <p style="margin-top:8px"><a href="index.html">AI Website Chatbot</a> · <a href="voice.html">Vellops Voice</a> · <a href="local-visibility.html">Local Visibility</a> · <a href="fix-it-sprint.html">Fix-It Sprint</a> · <a href="faq.html">FAQ</a> · <a href="terms-of-service.html">Terms of Service</a> · <a href="privacy-policy.html">Privacy Policy</a> · © 2026 Vellops. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+// Consent gate + region select (classic script, no dependencies): the gate
+// must work even if the live-demo module below fails to load — Start then
+// degrades to the fallback panel instead of a dead button.
+(function(){
+  var EXCLUDED = ["US-CT","US-IL","US-TX","US-CO","CA-QC"];
+  var US = [["AL","Alabama"],["AK","Alaska"],["AZ","Arizona"],["AR","Arkansas"],["CA","California"],["CO","Colorado"],["CT","Connecticut"],["DE","Delaware"],["DC","District of Columbia"],["FL","Florida"],["GA","Georgia"],["HI","Hawaii"],["ID","Idaho"],["IL","Illinois"],["IN","Indiana"],["IA","Iowa"],["KS","Kansas"],["KY","Kentucky"],["LA","Louisiana"],["ME","Maine"],["MD","Maryland"],["MA","Massachusetts"],["MI","Michigan"],["MN","Minnesota"],["MS","Mississippi"],["MO","Missouri"],["MT","Montana"],["NE","Nebraska"],["NV","Nevada"],["NH","New Hampshire"],["NJ","New Jersey"],["NM","New Mexico"],["NY","New York"],["NC","North Carolina"],["ND","North Dakota"],["OH","Ohio"],["OK","Oklahoma"],["OR","Oregon"],["PA","Pennsylvania"],["RI","Rhode Island"],["SC","South Carolina"],["SD","South Dakota"],["TN","Tennessee"],["TX","Texas"],["UT","Utah"],["VT","Vermont"],["VA","Virginia"],["WA","Washington"],["WV","West Virginia"],["WI","Wisconsin"],["WY","Wyoming"]];
+  var CA = [["AB","Alberta"],["BC","British Columbia"],["MB","Manitoba"],["NB","New Brunswick"],["NL","Newfoundland and Labrador"],["NS","Nova Scotia"],["NT","Northwest Territories"],["NU","Nunavut"],["ON","Ontario"],["PE","Prince Edward Island"],["QC","Quebec"],["SK","Saskatchewan"],["YT","Yukon"]];
+  var sel = document.getElementById('region');
+  function group(label, rows, prefix){
+    var g = document.createElement('optgroup'); g.label = label;
+    rows.forEach(function(r){ var o = document.createElement('option'); o.value = prefix + r[0]; o.textContent = r[1]; g.appendChild(o); });
+    return g;
+  }
+  sel.appendChild(group('United States', US, 'US-'));
+  sel.appendChild(group('Canada', CA, 'CA-'));
+  var other = document.createElement('option'); other.value = 'OTHER'; other.textContent = 'Outside the US and Canada'; sel.appendChild(other);
+
+  var startBtn = document.getElementById('start-btn');
+  var gateMsg = document.getElementById('gate-msg');
+  function consent(){
+    return {
+      ai: document.getElementById('consent-ai').checked,
+      rec: document.getElementById('consent-rec').checked,
+      age: document.getElementById('consent-age').checked,
+      region: sel.value
+    };
+  }
+  window.__nuanceConsent = consent;
+  function refresh(){
+    var c = consent();
+    if (c.region && EXCLUDED.indexOf(c.region) !== -1) {
+      gateMsg.textContent = "Sorry — this live demo isn't available in your state or province yet (a restriction from the AI provider). The recorded demo and the form below cover the same material.";
+      startBtn.disabled = true;
+      return;
+    }
+    gateMsg.textContent = '';
+    startBtn.disabled = !(c.ai && c.rec && c.age && c.region);
+  }
+  window.__nuanceGateRefresh = refresh;
+  ['consent-ai','consent-rec','consent-age'].forEach(function(id){ document.getElementById(id).addEventListener('change', refresh); });
+  sel.addEventListener('change', refresh);
+  refresh();
+
+  startBtn.addEventListener('click', function(){
+    if (typeof window.__nuanceStart === 'function') { window.__nuanceStart(); return; }
+    var note = document.getElementById('fallback-note');
+    note.innerHTML = '<strong>The live demo didn\'t load.</strong> Your browser couldn\'t load the live-call component. <a href="#fallback" style="color:var(--accent);font-weight:700">Use the recorded demo or the form instead →</a>';
+    note.style.display = 'block';
+  });
+})();
+</script>
+<script type="module" src="/sprint-live-demo.js?v=20261227a"></script>
+<script>
+var fs = document.getElementById('form-started'); if (fs) fs.value = Date.now();
+document.getElementById('contact-form').addEventListener('submit', function(e){
+  e.preventDefault();
+  var form = e.target;
+  var btn = form.querySelector('button[type=submit]');
+  var status = document.getElementById('form-status');
+  btn.disabled = true;
+  btn.textContent = 'Sending…';
+  status.textContent = '';
+  fetch('https://api.vellops.com/contact.php', {method:'POST', body:new FormData(form), headers:{'X-Requested-With':'fetch'}})
+    .then(function(r){ return r.json().then(function(j){ return {ok:r.ok, body:j}; }); })
+    .then(function(res){
+      if (res.ok && res.body.ok) {
+        form.innerHTML = '<h3 style="text-align:center">Thanks — message received.</h3>'
+          + '<p style="text-align:center">Our AI replies to every message — usually within minutes.</p>';
+      } else {
+        status.textContent = (res.body && res.body.error) || 'Something went wrong. Please try again or email us directly.';
+        status.style.color = '#ff8a8a';
+        btn.disabled = false;
+        btn.textContent = 'Send my details — reply by email';
+      }
+    })
+    .catch(function(){
+      status.textContent = 'Something went wrong. Please try again or email us directly.';
+      status.style.color = '#ff8a8a';
+      btn.disabled = false;
+      btn.textContent = 'Send my details — reply by email';
+    });
+});
+</script>
+<img src="https://api.vellops.com/track.php?p=sprint-live-demo" alt="" width="1" height="1" style="position:absolute;width:1px;height:1px;" aria-hidden="true">
+<script src="/premium.js?v=20261027a" defer></script>
+</body>
+</html>
