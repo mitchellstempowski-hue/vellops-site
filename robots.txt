@@ -1,43 +1,39 @@
 # Search engines and AI search crawlers are explicitly welcome on this site.
 User-agent: GPTBot
 Allow: /
-Disallow: /demo/
 
 User-agent: ChatGPT-User
 Allow: /
-Disallow: /demo/
+
+User-agent: OAI-SearchBot
+Allow: /
 
 User-agent: ClaudeBot
 Allow: /
-Disallow: /demo/
 
 User-agent: Claude-Web
 Allow: /
-Disallow: /demo/
+
+User-agent: Claude-SearchBot
+Allow: /
 
 User-agent: PerplexityBot
 Allow: /
-Disallow: /demo/
 
 User-agent: Perplexity-User
 Allow: /
-Disallow: /demo/
 
 User-agent: Google-Extended
 Allow: /
-Disallow: /demo/
 
 User-agent: Applebot-Extended
 Allow: /
-Disallow: /demo/
 
 User-agent: Meta-ExternalAgent
 Allow: /
-Disallow: /demo/
 
 User-agent: CCBot
 Allow: /
-Disallow: /demo/
 
 User-agent: *
 Allow: /
