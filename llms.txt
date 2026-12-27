@@ -10,6 +10,8 @@
 - **Vellops Fix-It Sprint (one-time Google & Missed-Call Fix)** — $397 one-time (50% to start, 50% on delivery). A one-time fix of a local business's Google Business Profile and missed-call setup, currently booking Metro Detroit plumbing companies: free 100-point audit first (Google listing + phone setup, with screenshots); then categories and full services list corrected, photos organized and first Google posts published, citation/NAP fixes across Google, Yelp, BBB, Angi, Apple Maps and Bing, and a missed-call text-back with booking link installed and tested with a real call; delivered in 7 days with a before/after report. The customer stays owner of their profile and grants manager access. No contract and no subscription required; optional upkeep after delivery is $149/mo, month-to-month, offered only once the sprint is delivered. If the audit comes back clean, the sprint is not sold. Page: https://vellops.com/fix-it-sprint.html
 - **Vellops Local Visibility (Google Maps / Google Business Profile management)** — Foundation $99/mo, Growth $199/mo. The customer grants Vellops manager access to their Google Business Profile and stays the owner. Foundation: profile upkeep (hours, services, photos, info kept current), 3 Google posts per week written from the business's real services, replies to 4- and 5-star reviews, a monthly Maps rank snapshot for the main service, and a plain-English monthly report by email. Growth adds: replies to all reviews including negative ones (in owner-approved wording), review requests sent by email on the customer's behalf, directory citation building and maintenance, weekly Maps rank checks, and a monthly report that also checks whether ChatGPT names the business for its main service. Every post and review reply is checked by a person before it goes live; nothing is posted automatically, and Vellops never writes or buys fake reviews. No free trial; 14-day money-back guarantee on the first charge. Guarantee: if the business's Maps ranking for its main service has not improved within 60 days of the recorded baseline, that month is free.
 
+- **Vellops Gamified (spin-to-win campaigns)** — $297 setup + $99/mo. Vellops builds and runs a branded spin-to-win promotion for a local shop: QR cards on the counter, customers spin, win a coupon, and come back to redeem it. Done for you. Page: https://vellops.com/gamified/
+
 ## Guarantees and terms (all products)
 
 - Done-for-you chatbot: live within 7 days of Vellops receiving the access it needs, and capturing every after-hours enquiry — or the month is free. If the chatbot books nothing in the first 30 days, every charge for that period is refunded proactively. Vellops never guarantees closed jobs or revenue.
@@ -20,6 +22,9 @@
 ## Key pages
 
 - Home / pricing / live demo chat: https://vellops.com/
+- Vellops Gamified (spin-to-win slow-day fill campaigns for local shops — $297 setup, $99/mo): https://vellops.com/gamified/
+- Missed-call text-back: https://vellops.com/missed-call-text-back.html
+- Missed-call cost calculator: https://vellops.com/missed-call-calculator.html
 - Vellops Voice: https://vellops.com/voice.html
 - Vellops Local Visibility: https://vellops.com/local-visibility.html
 - Vellops for Shopify (managed support agent for Shopify stores — free 14-day pilot; founding $499/mo for the first 3 stores, then $899/mo): https://vellops.com/shopify-support-agent/
