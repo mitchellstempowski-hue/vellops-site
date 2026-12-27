@@ -49,8 +49,8 @@ section{padding:48px 0}
 .stage-screen video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#05080f}
 .stage-idle{position:relative;z-index:2;text-align:center;padding:30px 24px;color:var(--muted)}
 .stage-idle .face{width:92px;height:92px;margin:0 auto 14px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#2a4a86,#131f38 70%);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:2rem;font-weight:800;color:var(--accent)}
-.stage-status{position:absolute;left:14px;bottom:12px;z-index:3;background:rgba(5,8,15,.78);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.82rem;color:var(--ink)}
-.stage-timer{position:absolute;right:14px;bottom:12px;z-index:3;background:rgba(5,8,15,.78);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.82rem;color:var(--gold);display:none}
+.stage-status{position:absolute;left:14px;top:12px;z-index:3;background:rgba(5,8,15,.78);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.82rem;color:var(--ink)}
+.stage-timer{position:absolute;right:14px;top:12px;z-index:3;background:rgba(5,8,15,.78);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.82rem;color:var(--gold);display:none}
 .stage-body{padding:24px 26px 26px}
 .consent h3{font-size:1.05rem;margin-bottom:8px}
 .consent p{font-size:.9rem;color:var(--muted);margin-bottom:14px}
@@ -60,8 +60,11 @@ section{padding:48px 0}
 .consent select:focus{outline:none;border-color:var(--accent)}
 .consent .region-label{font-size:.9rem;font-weight:600;display:block}
 .gate-msg{font-size:.9rem;color:#ff8f8f;min-height:1.2em;margin-bottom:10px}
-.controls{display:none;gap:10px;flex-wrap:wrap;margin-bottom:6px}
-.controls .btn{padding:11px 20px;font-size:.95rem}
+.controls{display:none;position:absolute;left:50%;transform:translateX(-50%);bottom:16px;z-index:5;gap:12px;align-items:center;justify-content:center;width:max-content;max-width:96%}
+.btn-end{background:#d92d20;color:#fff;border:none;border-radius:999px;padding:15px 34px;font-size:1.08rem;font-weight:800;box-shadow:0 8px 28px rgba(217,45,32,.5);cursor:pointer;min-height:54px}
+.btn-end:hover{background:#b42318;color:#fff}
+.controls .btn-ghost{background:rgba(5,8,15,.78);border-radius:999px;padding:12px 18px;font-size:.9rem;min-height:48px}
+@media(max-width:560px){.stage-status{max-width:calc(100% - 118px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.controls{gap:8px;bottom:12px}.btn-end{padding:14px 22px;font-size:1rem;white-space:nowrap}.controls .btn-ghost{padding:10px 12px;font-size:.82rem}}
 .caption{background:#0a0f1d;border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:.92rem;color:var(--muted);max-height:150px;overflow-y:auto;display:none}
 .caption b{color:var(--ink)}
 .caption .you{color:var(--accent)}
@@ -137,6 +140,10 @@ footer a{color:var(--muted)}
         </div>
         <div class="stage-status" id="stage-status">Not started</div>
         <div class="stage-timer" id="stage-timer"></div>
+        <div class="controls" id="controls">
+          <button class="btn-end" id="hangup-btn" type="button" aria-label="End the conversation">End conversation</button>
+          <button class="btn btn-ghost" id="camera-btn" type="button">Turn my camera on</button>
+        </div>
       </div>
       <div class="stage-body">
         <div class="fallback-note" id="fallback-note" role="alert"></div>
@@ -155,11 +162,6 @@ footer a{color:var(--muted)}
           <p class="gate-msg" id="gate-msg" role="status"></p>
           <button class="btn" id="start-btn" type="button" disabled style="width:100%;font-size:1.05rem;padding:15px">Start the conversation</button>
           <p class="form-note">One conversation at a time — if Mira is with someone else, she'll ask you to wait a moment or you can use the options below. No mic? You can type to her once the call starts, or use the recorded demo and form below instead.</p>
-        </div>
-
-        <div class="controls" id="controls">
-          <button class="btn btn-danger" id="hangup-btn" type="button">Hang up</button>
-          <button class="btn btn-ghost" id="camera-btn" type="button">Turn my camera on</button>
         </div>
 
         <div class="caption" id="caption" aria-live="polite"></div>

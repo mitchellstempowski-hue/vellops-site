@@ -18,6 +18,31 @@ const startBtn = $("start-btn"), gateMsg = $("gate-msg"), fallbackNote = $("fall
 let live = false;
 let connecting = false;
 let noteShown = false;
+
+// ---- Countdown ------------------------------------------------------------
+// The SDK's time-remaining event does not tick reliably (founder test,
+// Dec 27, 2026: display froze at 2:59), so the visible countdown runs on a
+// local 1-second interval from the session cap; SDK events only re-sync it.
+const SESSION_CAP_SECONDS = 180;
+let remainSeconds = SESSION_CAP_SECONDS;
+let timerInt = null;
+function renderTimer() {
+  const s = Math.max(0, remainSeconds);
+  timerEl.style.display = "block";
+  timerEl.textContent = Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0") + " left";
+}
+function startTimer() {
+  if (timerInt) return;
+  remainSeconds = SESSION_CAP_SECONDS;
+  renderTimer();
+  timerInt = setInterval(() => {
+    if (remainSeconds > 0) { remainSeconds--; renderTimer(); }
+  }, 1000);
+}
+function stopTimer() {
+  if (timerInt) { clearInterval(timerInt); timerInt = null; }
+  timerEl.style.display = "none";
+}
 function setStatus(t) { statusEl.textContent = t; }
 function showFallbackNote(title, msg) {
   noteShown = true;
@@ -66,7 +91,7 @@ async function fetchToken() {
 const conversation = createNuanceConversation({
   token: fetchToken,
   mediaDevices: { cameraEnabled: false },
-  maxSessionSeconds: 180,
+  maxSessionSeconds: SESSION_CAP_SECONDS,
 });
 window.__nuanceModuleLoaded = true;
 
@@ -78,7 +103,7 @@ conversation.onChange((event) => {
   if (event.type === "state-changed") {
     if (event.state === "connecting") setStatus("Connecting…");
     if (event.state === "queued") setStatus("Mira is with another visitor — holding your place…");
-    if (event.state === "connected") setStatus("Live — you're talking with Mira, our AI assistant");
+    if (event.state === "connected") { setStatus("Live — you're talking with Mira, our AI assistant"); startTimer(); }
     if (event.state === "failed" && !noteShown) {
       showFallbackNote("The live demo couldn't connect.", "That happens with this preview technology from time to time.");
     }
@@ -94,9 +119,9 @@ conversation.onChange((event) => {
   if (event.type === "join-slow") setStatus("Still connecting — a VPN or privacy setting can slow this down…");
   if (event.type === "time-remaining") {
     const s = event.secondsRemaining ?? event.remainingSeconds ?? event.seconds;
-    if (typeof s === "number") {
-      timerEl.style.display = "block";
-      timerEl.textContent = Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0") + " left";
+    if (typeof s === "number" && timerInt && Math.abs(Math.floor(s) - remainSeconds) > 2) {
+      remainSeconds = Math.max(0, Math.floor(s));
+      renderTimer();
     }
   }
   if (event.type === "media-failed") {
@@ -109,7 +134,7 @@ conversation.onChange((event) => {
     live = false;
     connecting = false;
     setStatus("Conversation ended");
-    timerEl.style.display = "none";
+    stopTimer();
     controlsEl.style.display = "none";
     typedForm.style.display = "none";
     startBtn.textContent = "Start again";
@@ -183,6 +208,7 @@ window.__nuanceStart = async function () {
     await conversation.connect();
     live = true;
     connecting = false;
+    startTimer();
     idleEl.style.display = "none";
     controlsEl.style.display = "flex";
     typedForm.style.display = "flex";
@@ -197,7 +223,7 @@ window.__nuanceStart = async function () {
   }
 };
 
-$("hangup-btn").addEventListener("click", () => { void conversation.disconnect(); });
+$("hangup-btn").addEventListener("click", () => { stopTimer(); void conversation.disconnect(); });
 
 $("camera-btn").addEventListener("click", async (e) => {
   try {
