@@ -663,7 +663,7 @@ document.getElementById('contact-form').addEventListener('submit', function(e){
     .then(function(res){
       if (res.ok && res.body.ok) {
         form.innerHTML = '<h3 style="text-align:center">Thanks — message received.</h3>'
-          + '<p style="text-align:center">Our AI replies to every message — usually within minutes.</p>';
+          + '<p style="text-align:center">Our AI replies to every message — usually within minutes, and always within 24 hours.</p>';
       } else {
         status.textContent = (res.body && res.body.error) || 'Something went wrong. Please try again or email us directly.';
         status.style.color = '#ff8a8a';

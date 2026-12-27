@@ -191,7 +191,7 @@ footer a{color:var(--muted)}
 <section id="fallback">
   <div class="wrap">
     <h2 class="sec-title">Rather not talk? Same material, two other ways.</h2>
-    <p class="sec-sub">Watch the recorded demo, or send your details and our AI will reply by email — usually within minutes.</p>
+    <p class="sec-sub">Watch the recorded demo, or send your details and our AI will reply by email — usually within minutes, and always within 24 hours.</p>
     <div class="split">
       <div class="panel card">
         <h3>Watch the 60-second demo</h3>
@@ -307,7 +307,7 @@ document.getElementById('contact-form').addEventListener('submit', function(e){
     .then(function(res){
       if (res.ok && res.body.ok) {
         form.innerHTML = '<h3 style="text-align:center">Thanks — message received.</h3>'
-          + '<p style="text-align:center">Our AI replies to every message — usually within minutes.</p>';
+          + '<p style="text-align:center">Our AI replies to every message — usually within minutes, and always within 24 hours.</p>';
       } else {
         status.textContent = (res.body && res.body.error) || 'Something went wrong. Please try again or email us directly.';
         status.style.color = '#ff8a8a';
