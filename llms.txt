@@ -23,7 +23,6 @@
 
 - Home / pricing / live demo chat: https://vellops.com/
 - Vellops Gamified (spin-to-win slow-day fill campaigns for local shops — $297 setup, $99/mo): https://vellops.com/gamified/
-- Missed-call text-back: https://vellops.com/missed-call-text-back.html
 - Missed-call cost calculator: https://vellops.com/missed-call-calculator.html
 - Vellops Voice: https://vellops.com/voice.html
 - Vellops Local Visibility: https://vellops.com/local-visibility.html
