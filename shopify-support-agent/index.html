@@ -311,6 +311,39 @@ footer a{color:var(--muted)}
   </div>
 </section>
 
+<section id="guide">
+  <div class="wrap">
+    <div class="panel" style="margin-bottom:56px">
+      <h2>Free guide: The Questions Costing You Sales</h2>
+      <p class="psub">The twelve support questions nearly every Shopify store gets right before a purchase — which ones to answer instantly, which ones deserve a human, and what a good answer looks like. Free PDF; the price is an email address.</p>
+      <form class="lm-form" action="https://formspree.io/f/xbgybdez" method="POST" data-pdf="/guides/the-questions-costing-you-sales.pdf">
+        <input type="hidden" name="guide" value="The Questions Costing You Sales (Shopify)">
+        <input type="hidden" name="_subject" value="Lead magnet download: Shopify guide">
+        <label class="f">Email address
+          <input type="email" name="email" required placeholder="you@yourstore.com">
+        </label>
+        <button class="btn" type="submit" style="width:100%;font-size:1.05rem;padding:15px">Get the free guide</button>
+        <p class="form-note">Free PDF — the download starts right here. Write back and we reply within 24 hours. No payment, no spam.</p>
+        <div class="okbox lm-ok" style="display:none">Done — your download is starting. <a href="/guides/the-questions-costing-you-sales.pdf" download style="color:var(--accent);font-weight:700">If it does not start, tap here.</a></div>
+        <div class="err lm-err" style="display:none">That did not go through. Email <a href="mailto:mitchell@msecomllc.com" style="color:#ffb3b3">mitchell@msecomllc.com</a> and we will send it over.</div>
+      </form>
+    </div>
+  </div>
+</section>
+<script>
+document.querySelectorAll('.lm-form').forEach(function(f){
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    var ok=f.querySelector('.lm-ok'), err=f.querySelector('.lm-err');
+    ok.style.display='none'; err.style.display='none';
+    fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}}).then(function(r){
+      if(r.ok){ ok.style.display='block'; var a=document.createElement('a'); a.href=f.getAttribute('data-pdf'); a.setAttribute('download',''); document.body.appendChild(a); a.click(); a.remove(); f.reset(); }
+      else { err.style.display='block'; }
+    }).catch(function(){ err.style.display='block'; });
+  });
+});
+</script>
+
 <div class="final">
   <h2>Your customers are asking at 2 AM.<br>Somebody should answer.</h2>
   <p>Run the free pilot on your store and judge it on real conversations — not on this page.</p>
