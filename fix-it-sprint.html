@@ -370,6 +370,37 @@ ol.steps li{z-index:1}
   </div>
 </section>
 
+<section id="guide">
+  <div class="wrap">
+    <div style="max-width:680px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:32px">
+      <h2 style="text-align:center;font-size:1.4rem;margin-bottom:8px">Free guide: The Calls You're Not Getting</h2>
+      <p style="text-align:center;color:var(--muted);font-size:.95rem;margin-bottom:22px">The two silent leaks — missed calls and AI recommendations your competitors get instead — measured with real Metro Detroit numbers, including the AI Answer Index. Free PDF; the price is an email address.</p>
+      <form class="lm-form" action="https://formspree.io/f/xbgybdez" method="POST" data-pdf="/guides/the-calls-youre-not-getting.pdf" style="display:flex;flex-direction:column;gap:10px">
+        <input type="hidden" name="guide" value="The Calls You're Not Getting (Local Services)">
+        <input type="hidden" name="_subject" value="Lead magnet download: local services guide">
+        <input type="email" name="email" required placeholder="you@yourshop.com" aria-label="Email address" style="background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:13px 14px;color:var(--ink);font-size:1rem;width:100%">
+        <button class="btn" type="submit" style="width:100%;font-size:1.05rem;padding:15px">Get the free guide</button>
+        <p style="font-size:.82rem;color:var(--muted);text-align:center">Free PDF — the download starts right here. Write back and we reply within 24 hours. No payment, no spam.</p>
+        <p class="lm-ok" hidden style="color:var(--accent);font-size:.95rem;text-align:center">Done — your download is starting. <a href="/guides/the-calls-youre-not-getting.pdf" download style="color:var(--accent);font-weight:700">If it does not start, tap here.</a></p>
+        <p class="lm-err" hidden style="color:#ff9c9c;font-size:.95rem;text-align:center">That did not go through. Email <a href="mailto:mitchell@msecomllc.com" style="color:#ff9c9c">mitchell@msecomllc.com</a> and we will send it over.</p>
+      </form>
+    </div>
+  </div>
+</section>
+<script>
+document.querySelectorAll('.lm-form').forEach(function(f){
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    var ok=f.querySelector('.lm-ok'), err=f.querySelector('.lm-err');
+    if(ok) ok.hidden=true; if(err) err.hidden=true;
+    fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}}).then(function(r){
+      if(r.ok){ if(ok) ok.hidden=false; var a=document.createElement('a'); a.href=f.getAttribute('data-pdf'); a.setAttribute('download',''); document.body.appendChild(a); a.click(); a.remove(); f.reset(); }
+      else if(err){ err.hidden=false; }
+    }).catch(function(){ if(err) err.hidden=false; });
+  });
+});
+</script>
+
 <section class="final">
   <div class="wrap">
     <h2>Your next customer is Googling "plumber near me" right now.</h2>

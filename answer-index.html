@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Metro Detroit Plumbers AI Answer Index — Who ChatGPT & Perplexity Recommend | Vellops</title>
+<meta name="description" content="We asked ChatGPT and Perplexity the 8 questions plumbing customers ask, in 6 Metro Detroit service areas — 96 answers. See which shops the AI names, and which it never mentions. December 2026.">
+<meta property="og:title" content="The Metro Detroit Plumbers AI Answer Index">
+<meta property="og:description" content="96 AI answers, 6 service areas: which plumbers ChatGPT and Perplexity recommend — and which shops are invisible.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vellops.com/answer-index.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<style>
+:root{
+  --bg:#0b1220; --bg2:#0f1a30; --card:#131f38; --line:#22304f;
+  --ink:#f2f6ff; --muted:#a7b4cf;
+  --accent:#3ddc84; --accent-d:#22b867; --gold:#ffc24b; --red:#ff8585;
+  --radius:14px; --max:1080px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:50;background:rgba(11,18,32,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-inner{max-width:var(--max);margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.3px;text-decoration:none;color:var(--ink)}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:22px;align-items:center}
+.nav-links a.nl{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:600}
+.nav-links a.nl:hover{color:var(--ink)}
+@media(max-width:720px){.nav-links a.nl{display:none}}
+.btn{display:inline-block;background:var(--accent);color:#06130b;font-weight:700;text-decoration:none;padding:13px 26px;border-radius:10px;font-size:1rem;transition:.15s;border:none;cursor:pointer}
+.btn:hover{background:var(--accent-d);transform:translateY(-1px)}
+.nav-cta{padding:10px 18px;font-size:.92rem;white-space:nowrap}
+.hero{padding:64px 0 26px;text-align:center}
+.badge{display:inline-block;background:rgba(61,220,132,.12);color:var(--accent);border:1px solid var(--accent-d);font-size:.78rem;font-weight:800;letter-spacing:1.5px;padding:6px 14px;border-radius:999px;margin-bottom:20px}
+.hero h1{font-size:clamp(2rem,5vw,3rem);line-height:1.12;margin-bottom:16px}
+.hero h1 .hl{color:var(--accent)}
+.hero p{color:var(--muted);font-size:1.12rem;max-width:760px;margin:0 auto}
+.method{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px 26px;margin:30px 0 8px}
+.method h3{font-size:1rem;margin-bottom:8px}
+.method p{color:var(--muted);font-size:.94rem}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:22px 0 6px}
+@media(max-width:720px){.stats{grid-template-columns:1fr 1fr}}
+.stat{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:18px;text-align:center}
+.stat .n{font-size:1.7rem;font-weight:800;color:var(--accent)}
+.stat .l{color:var(--muted);font-size:.84rem}
+section.area{padding:34px 0 6px}
+section.area h2{font-size:1.55rem;margin-bottom:4px}
+section.area .sub{color:var(--muted);font-size:.95rem;margin-bottom:16px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+th,td{padding:11px 16px;text-align:left;font-size:.96rem}
+th{background:var(--bg2);color:var(--muted);font-size:.8rem;letter-spacing:1px;text-transform:uppercase}
+tr+tr td{border-top:1px solid var(--line)}
+td.score{font-weight:800;white-space:nowrap;width:110px}
+.bar{height:8px;background:var(--bg);border-radius:99px;overflow:hidden;min-width:120px}
+.bar i{display:block;height:100%;background:var(--accent);border-radius:99px}
+td.barcell{width:34%}
+.once{color:var(--muted);font-size:.88rem;margin-top:10px}
+.zero{background:rgba(255,133,133,.08);border:1px solid rgba(255,133,133,.4);border-radius:var(--radius);padding:16px 20px;margin-top:14px}
+.zero strong{color:var(--red)}
+.zero p{color:var(--muted);font-size:.94rem}
+.findings{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:14px 0}
+@media(max-width:720px){.findings{grid-template-columns:1fr}}
+.finding{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.finding h3{font-size:1.05rem;margin-bottom:8px}
+.finding p{color:var(--muted);font-size:.95rem}
+.sec-title{font-size:1.8rem;text-align:center;margin-bottom:10px}
+.sec-sub{color:var(--muted);text-align:center;max-width:680px;margin:0 auto 8px}
+.qbox{background:linear-gradient(180deg,#16263f,#101c33);border:1px solid var(--accent-d);border-radius:18px;padding:34px 30px;text-align:center;margin:26px 0}
+.qbox h2{font-size:1.6rem;margin-bottom:12px}
+.qbox p{color:var(--muted);max-width:640px;margin:0 auto 20px}
+.panel{max-width:680px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:32px}
+.panel h2{text-align:center;font-size:1.4rem;margin-bottom:8px}
+.panel .psub{text-align:center;color:var(--muted);font-size:.95rem;margin-bottom:22px}
+.lm-form{display:flex;flex-direction:column;gap:10px}
+.lm-form input[type=email]{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:13px 14px;color:var(--ink);font-size:1rem;width:100%}
+.lm-note{font-size:.82rem;color:var(--muted);text-align:center}
+.lm-ok{color:var(--accent);font-size:.97rem;text-align:center}
+.lm-ok a{color:var(--accent);font-weight:700}
+.lm-err{color:#ff9c9c;font-size:.95rem;text-align:center}
+.lm-err a{color:#ff9c9c}
+section{padding:44px 0}
+footer{border-top:1px solid var(--line);padding:28px 20px;text-align:center;color:var(--muted);font-size:.85rem}
+footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <a class="logo" href="index.html">Vell<span>ops</span></a>
+    <div class="nav-links">
+      <a class="nl" href="fix-it-sprint.html">Fix-It Sprint</a>
+      <a class="nl" href="missed-call-calculator.html">Missed-Call Calculator</a>
+      <a class="nl" href="guides.html">Free Guides</a>
+      <a class="nl" href="faq.html">FAQ</a>
+      <a class="btn nav-cta" href="fix-it-sprint.html">Get my audit</a>
+    </div>
+  </div>
+</nav>
+
+<div class="wrap">
+  <div class="hero">
+    <div class="badge">DECEMBER 2026 · FIRST EDITION</div>
+    <h1>When customers ask AI for a plumber,<br><span class="hl">who gets named?</span></h1>
+    <p>The Metro Detroit Plumbers AI Answer Index. We asked ChatGPT and Perplexity the eight questions your customers ask — in six service areas — and counted every shop they named. Some shops own the answers. Most were never mentioned at all.</p>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">96</div><div class="l">AI answers collected</div></div>
+    <div class="stat"><div class="n">8</div><div class="l">customer questions per area</div></div>
+    <div class="stat"><div class="n">6</div><div class="l">Metro Detroit service areas</div></div>
+    <div class="stat"><div class="n">2</div><div class="l">AI engines: ChatGPT + Perplexity</div></div>
+  </div>
+
+  <div class="method">
+    <h3>How we ran it</h3>
+    <p>On December 30, 2026, logged out and in a fresh conversation each time, we asked both engines the questions customers actually type: the best plumber in town, an emergency plumber, what it costs to hire one, a water heater that stopped working, drain cleaning, a burst pipe, sewer line repair, and who is reliable and well-reviewed. A shop scores one point for every answer that names it — 16 is a perfect score in an area. Name variants of the same shop are counted once. Directory sites (Angi, Thumbtack and the like) are not counted as shops. Run it yourself and you will get similar — not identical — answers; AI recommendations shift, which is exactly why being structurally visible matters more than one good week.</p>
+  </div>
+
+  <section class="area" style="padding-top:26px">
+    <h2>Troy</h2>
+    <p class="sub">Triton owns Troy. Two well-reviewed local shops never appeared at all.</p>
+    <table>
+      <tr><th>Shop</th><th></th><th style="text-align:right">Named</th></tr>
+      <tr><td>Triton Plumbing</td><td class="barcell"><div class="bar"><i style="width:63%"></i></div></td><td class="score" style="text-align:right">10 / 16</td></tr>
+      <tr><td>Z Plumberz of Oakland County</td><td class="barcell"><div class="bar"><i style="width:44%"></i></div></td><td class="score" style="text-align:right">7 / 16</td></tr>
+      <tr><td>Five Guys Plumbing</td><td class="barcell"><div class="bar"><i style="width:38%"></i></div></td><td class="score" style="text-align:right">6 / 16</td></tr>
+      <tr><td>Mitten State Plumbing Co.</td><td class="barcell"><div class="bar"><i style="width:25%"></i></div></td><td class="score" style="text-align:right">4 / 16</td></tr>
+      <tr><td>Roto-Rooter</td><td class="barcell"><div class="bar"><i style="width:19%"></i></div></td><td class="score" style="text-align:right">3 / 16</td></tr>
+      <tr><td>Emergency Drain and Plumbing</td><td class="barcell"><div class="bar"><i style="width:19%"></i></div></td><td class="score" style="text-align:right">3 / 16</td></tr>
+      <tr><td>Precision Plumbing</td><td class="barcell"><div class="bar"><i style="width:19%"></i></div></td><td class="score" style="text-align:right">3 / 16</td></tr>
+      <tr><td>2nd Gen Plumbing</td><td class="barcell"><div class="bar"><i style="width:19%"></i></div></td><td class="score" style="text-align:right">3 / 16</td></tr>
+      <tr><td>Frost &amp; Kretsch</td><td class="barcell"><div class="bar"><i style="width:13%"></i></div></td><td class="score" style="text-align:right">2 / 16</td></tr>
+      <tr><td>Mr. Rooter</td><td class="barcell"><div class="bar"><i style="width:13%"></i></div></td><td class="score" style="text-align:right">2 / 16</td></tr>
+      <tr><td>Hoover Electric</td><td class="barcell"><div class="bar"><i style="width:13%"></i></div></td><td class="score" style="text-align:right">2 / 16</td></tr>
+    </table>
+    <p class="once">Named once: Cregger Plumbing · DNA Honest Plumbing · Certified Plumbing · Drain Detectives · Davison Home Services · Edwards Plumbing &amp; Heating · Steve's Waterworks Plumbing.</p>
+    <div class="zero"><p><strong>Checked and never named in Troy:</strong> Birmingham Plumbing Heating &amp; Cooling and Paul C. Scott &amp; Sons Plumbing — established Troy shops — scored <strong>0 / 16</strong> in their home area. (Scott was named once in Royal Oak's answers.) If either is your shop, the AI is sending your customers to the names above.</p></div>
+  </section>
+
+  <section class="area">
+    <h2>Royal Oak</h2>
+    <p class="sub">One shop appears in nearly every answer. Everyone else splits what is left.</p>
+    <table>
+      <tr><th>Shop</th><th></th><th style="text-align:right">Named</th></tr>
+      <tr><td>Nelson Bros. Sewer &amp; Plumbing</td><td class="barcell"><div class="bar"><i style="width:81%"></i></div></td><td class="score" style="text-align:right">13 / 16</td></tr>
+      <tr><td>Lakeside Pro Plumbing</td><td class="barcell"><div class="bar"><i style="width:38%"></i></div></td><td class="score" style="text-align:right">6 / 16</td></tr>
+      <tr><td>Clog Heroes</td><td class="barcell"><div class="bar"><i style="width:31%"></i></div></td><td class="score" style="text-align:right">5 / 16</td></tr>
+      <tr><td>Certified Plumbing</td><td class="barcell"><div class="bar"><i style="width:19%"></i></div></td><td class="score" style="text-align:right">3 / 16</td></tr>
+      <tr><td>Roto-Rooter</td><td class="barcell"><div class="bar"><i style="width:19%"></i></div></td><td class="score" style="text-align:right">3 / 16</td></tr>
+      <tr><td>Northwest Drain Station</td><td class="barcell"><div class="bar"><i style="width:19%"></i></div></td><td class="score" style="text-align:right">3 / 16</td></tr>
+      <tr><td>Cregger Plumbing</td><td class="barcell"><div class="bar"><i style="width:13%"></i></div></td><td class="score" style="text-align:right">2 / 16</td></tr>
+      <tr><td>Paradigm Plumbing &amp; Mechanical</td><td class="barcell"><div class="bar"><i style="width:13%"></i></div></td><td class="score" style="text-align:right">2 / 16</td></tr>
+      <tr><td>Metro Mechanical</td><td class="barcell"><div class="bar"><i style="width:13%"></i></div></td><td class="score" style="text-align:right">2 / 16</td></tr>
+      <tr><td>DJ Murray Plumbing</td><td class="barcell"><div class="bar"><i style="width:13%"></i></div></td><td class="score" style="text-align:right">2 / 16</td></tr>
+      <tr><td>Mr. Pipey Plumbing</td><td class="barcell"><div class="bar"><i style="width:13%"></i></div></td><td class="score" style="text-align:right">2 / 16</td></tr>
+    </table>
+    <p class="once">Named once: Mitten State Plumbing Co. · Paul Scott Plumbing · Plumbing Techs of Michigan · NSP Plumbing of Royal Oak · WaterWork Plumbing · Ready Jetter Plumbing · Main Drain Sewer &amp; Repair.</p>
+  </section>
+
+  <section class="area">
+    <h2>Farmington Hills</h2>
+    <p class="sub">The most split area — and the two engines barely agree on anyone.</p>
+    <table>
+      <tr><th>Shop</th><th></th><th style="text-align:right">Named</th></tr>
+      <tr><td>1-Tom-Plumber Tri-County</td><td class="barcell"><div class="bar"><i style="width:44%"></i></div></td><td class="score" style="text-align:right">7 / 16</td></tr>
+      <tr><td>Roto-Rooter</td><td class="barcell"><div class="bar"><i style="width:38%"></i></div></td><td class="score" style="text-align:right">6 / 16</td></tr>
+      <tr><td>AJ Danboise</td><td class="barcell"><div class="bar"><i style="width:31%"></i></div></td><td class="score" style="text-align:right">5 / 16</td></tr>
+      <tr><td>Great Dane Heating &amp; Cooling</td><td class="barcell"><div class="bar"><i style="width:31%"></i></div></td><td class="score" style="text-align:right">5 / 16</td></tr>
+      <tr><td>Thornton &amp; Grooms</td><td class="barcell"><div class="bar"><i style="width:25%"></i></div></td><td class="score" style="text-align:right">4 / 16</td></tr>
+      <tr><td>Mrs. Michael Plumbers</td><td class="barcell"><div class="bar"><i style="width:25%"></i></div></td><td class="score" style="text-align:right">4 / 16</td></tr>
+      <tr><td>Horton Plumbing</td><td class="barcell"><div class="bar"><i style="width:19%"></i></div></td><td class="score" style="text-align:right">3 / 16</td></tr>
+      <tr><td>WaterWork Plumbing</td><td class="barcell"><div class="bar"><i style="width:13%"></i></div></td><td class="score" style="text-align:right">2 / 16</td></tr>
+      <tr><td>Frost &amp; Kretsch</td><td class="barcell"><div class="bar"><i style="width:13%"></i></div></td><td class="score" style="text-align:right">2 / 16</td></tr>
+      <tr><td>Carter's Plumbing</td><td class="barcell"><div class="bar"><i style="width:13%"></i></div></td><td class="score" style="text-align:right">2 / 16</td></tr>
+      <tr><td>Cregger Plumbing</td><td class="barcell"><div class="bar"><i style="width:13%"></i></div></td><td class="score" style="text-align:right">2 / 16</td></tr>
+    </table>
+    <p class="once">Named once: Diversified Heating &amp; Cooling · Five Guys Plumbing · Viking Plumbing · Sewer23 · The Honest Plumbers &amp; Drain Services · D'Angelo Brothers Utilities · West Water &amp; Sewer Specialists.</p>
+  </section>
+
+  <section class="area">
+    <h2>Clinton Township</h2>
+    <p class="sub">ChatGPT and Perplexity tell two different stories here — one shop is in every ChatGPT answer and almost no Perplexity answer.</p>
+    <table>
+      <tr><th>Shop</th><th></th><th style="text-align:right">Named</th></tr>
+      <tr><td>Universal Plumbing &amp; Sewer</td><td class="barcell"><div class="bar"><i style="width:56%"></i></div></td><td class="score" style="text-align:right">9 / 16</td></tr>
+      <tr><td>Hoover Electric</td><td class="barcell"><div class="bar"><i style="width:38%"></i></div></td><td class="score" style="text-align:right">6 / 16</td></tr>
+      <tr><td>Cicotte Plumbing &amp; Drain</td><td class="barcell"><div class="bar"><i style="width:38%"></i></div></td><td class="score" style="text-align:right">6 / 16</td></tr>
+      <tr><td>Certified Plumbing</td><td class="barcell"><div class="bar"><i style="width:31%"></i></div></td><td class="score" style="text-align:right">5 / 16</td></tr>
+      <tr><td>CSI Plumbing</td><td class="barcell"><div class="bar"><i style="width:25%"></i></div></td><td class="score" style="text-align:right">4 / 16</td></tr>
+      <tr><td>Roto-Rooter</td><td class="barcell"><div class="bar"><i style="width:19%"></i></div></td><td class="score" style="text-align:right">3 / 16</td></tr>
+      <tr><td>Mr. Rooter</td><td class="barcell"><div class="bar"><i style="width:19%"></i></div></td><td class="score" style="text-align:right">3 / 16</td></tr>
+      <tr><td>Bob Downey Plumbing</td><td class="barcell"><div class="bar"><i style="width:13%"></i></div></td><td class="score" style="text-align:right">2 / 16</td></tr>
+      <tr><td>Young's Plumbing</td><td class="barcell"><div class="bar"><i style="width:13%"></i></div></td><td class="score" style="text-align:right">2 / 16</td></tr>
+      <tr><td>Frost &amp; Kretsch</td><td class="barcell"><div class="bar"><i style="width:13%"></i></div></td><td class="score" style="text-align:right">2 / 16</td></tr>
+      <tr><td>DNA Honest Plumbing</td><td class="barcell"><div class="bar"><i style="width:13%"></i></div></td><td class="score" style="text-align:right">2 / 16</td></tr>
+    </table>
+    <p class="once">Named once: Great Dane Heating &amp; Cooling · Parker Brothers Plumbing · Mansour's Innovations · Bison Plumbing · A Absolute Plumbing &amp; Sewer Service · Ready Jetter Plumbing · Five Guys Plumbing · H2O Plumbing and Sewer · JH Plumbing Inc. · The Toilet Guys.</p>
+  </section>
+
+  <section class="area">
+    <h2>Ferndale</h2>
+    <p class="sub">A two-shop race at the top — and daylight behind them.</p>
+    <table>
+      <tr><th>Shop</th><th></th><th style="text-align:right">Named</th></tr>
+      <tr><td>Cregger Plumbing</td><td class="barcell"><div class="bar"><i style="width:75%"></i></div></td><td class="score" style="text-align:right">12 / 16</td></tr>
+      <tr><td>WaterWork Plumbing</td><td class="barcell"><div class="bar"><i style="width:56%"></i></div></td><td class="score" style="text-align:right">9 / 16</td></tr>
+      <tr><td>Paradigm Plumbing &amp; Mechanical</td><td class="barcell"><div class="bar"><i style="width:44%"></i></div></td><td class="score" style="text-align:right">7 / 16</td></tr>
+      <tr><td>Certified Plumbing</td><td class="barcell"><div class="bar"><i style="width:31%"></i></div></td><td class="score" style="text-align:right">5 / 16</td></tr>
+      <tr><td>Markdowns Plumbing and Drains</td><td class="barcell"><div class="bar"><i style="width:13%"></i></div></td><td class="score" style="text-align:right">2 / 16</td></tr>
+    </table>
+    <p class="once">Named once: PRO Plumbers of Ferndale · Clog Heroes · Great Lake Plumbing Service · Bison Plumbing · Sewer23 · Mega Man Drain Cleaning · Roto-Rooter · Drain Station · Main Drain Sewer &amp; Repair.</p>
+  </section>
+
+  <section class="area">
+    <h2>Waterford</h2>
+    <p class="sub">The most one-sided area in the Index: one shop is named in 14 of 16 answers.</p>
+    <table>
+      <tr><th>Shop</th><th></th><th style="text-align:right">Named</th></tr>
+      <tr><td>Steve's Waterworks Plumbing</td><td class="barcell"><div class="bar"><i style="width:88%"></i></div></td><td class="score" style="text-align:right">14 / 16</td></tr>
+      <tr><td>Universal Plumbing &amp; Sewer</td><td class="barcell"><div class="bar"><i style="width:44%"></i></div></td><td class="score" style="text-align:right">7 / 16</td></tr>
+      <tr><td>Advanced Plumbing</td><td class="barcell"><div class="bar"><i style="width:25%"></i></div></td><td class="score" style="text-align:right">4 / 16</td></tr>
+      <tr><td>O' Plumbing</td><td class="barcell"><div class="bar"><i style="width:19%"></i></div></td><td class="score" style="text-align:right">3 / 16</td></tr>
+      <tr><td>Carter's Plumbing</td><td class="barcell"><div class="bar"><i style="width:13%"></i></div></td><td class="score" style="text-align:right">2 / 16</td></tr>
+      <tr><td>Tri-County Power Rodding</td><td class="barcell"><div class="bar"><i style="width:13%"></i></div></td><td class="score" style="text-align:right">2 / 16</td></tr>
+    </table>
+    <p class="once">Named once: Kotz Heating, Cooling &amp; Plumbing · Roto-Rooter · Frost &amp; Kretsch · Mr. Rooter · Hydrostatic Plumbing Services · Nelson Plumbing Heating &amp; Cooling · Mansour's Innovations · Sewer Surgeons of Michigan · WaterWork Plumbing · Shelby Mechanical · Superior Plumbing · R&amp;P Drain Cleaning · Gold Star Plumbing and Drain Cleaning · Aaron's Excavating · All Grit Plumbing.</p>
+    <div class="zero"><p><strong>Checked and never named in Waterford:</strong> Oak Heating, Cooling &amp; Plumbing scored <strong>0 / 16</strong> in its home area — while one competitor took 14 of 16 answers. If that is your shop, the AI is not ignoring your work; it cannot find enough to recommend you.</p></div>
+  </section>
+
+  <section>
+    <h2 class="sec-title">Three things the Index proves</h2>
+    <p class="sec-sub">Patterns no single search would have shown you.</p>
+    <div class="findings">
+      <div class="finding"><h3>The cost question names nobody</h3><p>Ask Perplexity what it costs to hire a plumber and it answers with prices — and zero shop names, in all six areas. Shops fighting over that question on Google are invisible where the answer is one name long.</p></div>
+      <div class="finding"><h3>The two engines disagree — a lot</h3><p>Universal Plumbing &amp; Sewer appears in 8 of 8 ChatGPT answers for Clinton Township and 1 of 8 Perplexity answers. Troy's #2 and Farmington Hills' #1 were named by ChatGPT only. Ranking on one engine says little about the other.</p></div>
+      <div class="finding"><h3>Visibility concentrates fast</h3><p>In four of six areas, one shop takes at least 9 of 16 answers. AI does not rotate recommendations fairly — it repeats the names it can verify. Everyone else splits the leftovers, or gets nothing.</p></div>
+      <div class="finding"><h3>Good shops score zero</h3><p>Two established, well-reviewed shops in our audit queue were named 0 times in their home area. Reviews alone do not make a shop recommendable to an AI — findability and consistency do.</p></div>
+    </div>
+  </section>
+
+  <div class="qbox">
+    <h2>Why does the AI name them — and not you?</h2>
+    <p>That is the one question this page cannot answer for your shop. The answer is specific: which sources the AI trusts in your area, what it finds when it checks your shop, and what your competitors have that you do not. It is exactly what a Vellops Sprint audit measures — your Index position with screenshots, your missed-call test, and your Google profile, leak by leak.</p>
+    <a class="btn" href="fix-it-sprint.html" style="font-size:1.05rem;padding:15px 32px">Get my shop's audit — the $397 Fix-It Sprint</a>
+    <p style="margin-top:16px;font-size:.92rem">Or start free: <a href="missed-call-calculator.html" style="color:var(--accent)">run your missed-call numbers</a> — 30 seconds, your own figures.</p>
+  </div>
+
+  <section>
+    <div class="panel">
+      <h2>Get your shop's full breakdown</h2>
+      <p class="psub">Your Index position by engine and question, the sources the AI cited for your competitors, and where your shop's information breaks down. Free, by email, within 24 hours.</p>
+      <form class="lm-form" action="https://formspree.io/f/xbgybdez" method="POST" data-bridge="idx-bridge">
+        <input type="hidden" name="guide" value="Answer Index Breakdown Request">
+        <input type="hidden" name="_subject" value="Lead magnet: Answer Index breakdown request">
+        <input type="email" name="email" required placeholder="you@yourshop.com" aria-label="Email address">
+        <button class="btn" type="submit">Email my free breakdown</button>
+        <p class="lm-note">Free. No payment, no spam. Write back and we reply within 24 hours.</p>
+        <p class="lm-err" hidden>That did not go through. Email <a href="mailto:mitchell@msecomllc.com">mitchell@msecomllc.com</a> and we will send it over.</p>
+      </form>
+      <div id="idx-bridge" hidden>
+        <p class="lm-ok">Done — your breakdown is on its way within 24 hours.<br><br><strong>Want the full picture sooner?</strong> The free Sprint audit adds your missed-call test and Google profile to the AI findings, and we walk you through all of it on a 15-minute call.</p>
+        <a class="btn" href="fix-it-sprint.html" style="display:block;text-align:center;margin-top:14px">Book my free 15-min audit call</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p>Vellops · MS ECOM LLC, Troy, Michigan · <a href="mailto:mitchell@msecomllc.com">mitchell@msecomllc.com</a></p>
+    <p style="margin-top:8px"><a href="index.html">AI Website Chatbot</a> · <a href="voice.html">Vellops Voice</a> · <a href="local-visibility.html">Local Visibility</a> · <a href="fix-it-sprint.html">Fix-It Sprint</a> · <a href="guides.html">Free Guides</a> · <a href="faq.html">FAQ</a> · <a href="terms-of-service.html">Terms of Service</a> · <a href="privacy-policy.html">Privacy Policy</a> · © 2026 Vellops. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.lm-form').forEach(function(f){
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    var err=f.querySelector('.lm-err'); if(err) err.hidden=true;
+    fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}}).then(function(r){
+      if(r.ok){ var b=document.getElementById(f.getAttribute('data-bridge')); f.style.display='none'; if(b) b.hidden=false; }
+      else if(err){ err.hidden=false; }
+    }).catch(function(){ if(err) err.hidden=false; });
+  });
+});
+</script>
+</body>
+</html>
