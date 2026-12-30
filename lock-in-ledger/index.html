@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Lock-In Ledger — Free Fan Guide | Mitchell Makes Vids</title>
+<meta name="description" content="The free fan guide from Mitchell Makes Vids: how the channel grades every lock-in pick in public, the full 7-for-11 record, how to read a scoreboard like a handicapper, and a printable tracker to run your own ledger.">
+<meta property="og:title" content="The Lock-In Ledger — every pick, graded in public">
+<meta property="og:description" content="One pick a night, graded the next day — wins and losses on the record. Get the free guide: the grading system, the first 11 picks, and a printable tracker.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vellops.com/lock-in-ledger/">
+<link rel="canonical" href="https://vellops.com/lock-in-ledger/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<style>
+:root{
+  --ink:#0b1220; --panel:#111c30; --line:#2a3659;
+  --yellow:#ffd500; --yellow-d:#b98a00;
+  --paper:#faf8f2; --body:#2a3242; --muted:#68766e;
+  --green:#178a4c; --radius:16px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--paper);color:var(--body);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:#8a6800}
+/* HERO */
+.hero{background:var(--ink);color:#f4f6fb;padding:64px 20px 56px}
+.hero-in{max-width:880px;margin:0 auto}
+.kicker{font-size:.8rem;font-weight:800;letter-spacing:3.5px;color:var(--yellow);text-transform:uppercase}
+.hero h1{font-size:clamp(2.6rem,7vw,4.4rem);line-height:.98;font-weight:800;text-transform:uppercase;letter-spacing:-1px;margin-top:14px}
+.hero h1 .y{color:var(--yellow)}
+.hero .sub{font-size:1.13rem;line-height:1.55;color:#c9d3e6;margin-top:20px;max-width:640px}
+.badge{display:flex;align-items:center;gap:22px;border:3px solid var(--yellow);border-radius:14px;padding:18px 24px;margin-top:34px;max-width:640px}
+.badge .num{font-size:2.6rem;font-weight:800;color:var(--yellow);line-height:1;white-space:nowrap}
+.badge .lbl{font-size:.95rem;line-height:1.5;color:#e8edf7}
+/* SECTIONS */
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+section{padding:52px 0 8px}
+h2{font-size:1.7rem;text-transform:uppercase;color:var(--ink);line-height:1.1;margin-bottom:8px}
+h2::before{content:"";display:block;width:56px;border-top:5px solid var(--yellow);margin-bottom:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+@media(max-width:700px){.grid{grid-template-columns:1fr}}
+.card{background:#fff;border:1.5px solid #e3ddcb;border-left:8px solid var(--yellow);border-radius:10px;padding:20px 22px}
+.card h3{font-size:1.05rem;color:var(--ink);margin-bottom:5px}
+.card p{font-size:.96rem}
+.hook{background:var(--ink);color:#e8edf7;border-radius:var(--radius);padding:28px 30px;margin-top:26px}
+.hook h3{color:var(--yellow);font-size:1.2rem;text-transform:uppercase;margin-bottom:8px}
+.hook p{color:#c9d3e6}
+.hook b{color:#fff}
+/* FORM */
+.form-card{background:#fff;border:1.5px solid #e3ddcb;border-radius:var(--radius);padding:30px;margin-top:22px;box-shadow:0 10px 34px rgba(11,18,32,.08)}
+.form-card h3{font-size:1.3rem;color:var(--ink);margin-bottom:6px}
+.form-card p{font-size:.97rem;margin-bottom:18px}
+label.f{display:block;font-size:.86rem;font-weight:700;color:var(--ink);margin-bottom:14px}
+label.f input{width:100%;margin-top:6px;padding:13px 14px;border:1.5px solid #cfc9b4;border-radius:10px;font-size:1rem;font-family:inherit;background:#fffdf8}
+label.f input:focus{outline:2px solid var(--yellow);border-color:var(--yellow-d)}
+.btn{display:inline-block;background:var(--yellow);color:var(--ink);border:none;border-radius:999px;padding:14px 30px;font-weight:800;font-size:1rem;cursor:pointer;text-decoration:none}
+.btn:hover{background:#e6c200}
+.btn[disabled]{opacity:.6;cursor:wait}
+.fineprint{font-size:.83rem;color:var(--muted);margin-top:14px;line-height:1.55}
+#form-ok{display:none;background:#eef7f2;border:2px solid var(--green);border-radius:12px;padding:22px 24px;margin-top:6px;color:#1c2430}
+#form-ok h3{color:var(--green);margin-bottom:8px}
+#form-ok .btn{margin:12px 0 6px}
+.promise{margin-top:22px;background:#fff8db;border:1.5px solid var(--yellow);border-radius:12px;padding:16px 20px;font-size:.95rem;color:var(--ink)}
+footer{background:var(--ink);color:#8fa0bd;margin-top:60px;padding:30px 20px;font-size:.88rem}
+footer .wrap{padding:0}
+footer a{color:#c9d3e6}
+.disclaimer{font-size:.83rem;color:var(--muted);margin-top:26px;line-height:1.6}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-in">
+    <div class="kicker">Mitchell Makes Vids &middot; A Free Fan Guide</div>
+    <h1>The<br>Lock-In <span class="y">Ledger</span></h1>
+    <p class="sub">One pick a night. Posted before the game. Graded in public the next day &mdash; wins <i>and</i> losses, all of it on the record. This free guide gives you the grading system, the full record so far, and a tracker to run your own ledger next to ours.</p>
+    <div class="badge">
+      <div class="num">7&ndash;FOR&ndash;11</div>
+      <div class="lbl">The channel&rsquo;s first 11 graded lock-in picks, Dec 14&ndash;26, 2026 &mdash; every result inside, exactly as graded on the channel.</div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section>
+    <h2>What&rsquo;s Inside</h2>
+    <div class="grid">
+      <div class="card"><h3>The grading system</h3><p>Four rules, no exceptions: one pick before the game, graded against the final score, wins and losses stay up forever, and the record travels in every video description where anyone can check it.</p></div>
+      <div class="card"><h3>The full record</h3><p>All 11 graded picks &mdash; Jacksonville&rsquo;s 27&ndash;9 cash, the 3-point Kansas City miss, Boston&rsquo;s 46-point statement &mdash; with called dates, final scores, and grades. The losses are in there too. That&rsquo;s the point.</p></div>
+      <div class="card"><h3>Read a scoreboard like a handicapper</h3><p>The order the channel walks every board: the hard number first, closest games first, watch who finished, and grade yourself the next morning.</p></div>
+      <div class="card"><h3>Your own printable Ledger</h3><p>A fill-in tracker page &mdash; date, pick, line, final score, grade &mdash; so you can run your own record next to the channel&rsquo;s and see how your reads stack up over a month.</p></div>
+    </div>
+    <div class="hook">
+      <h3>The one thing the guide can&rsquo;t tell you</h3>
+      <p>A grading system can&rsquo;t make <b>tonight&rsquo;s pick</b>. That posts fresh every day on <b>Mitchell Makes Vids</b> &mdash; the Short at <b>8:00 AM ET</b> and the full board in the longform at <b>3:00 PM ET</b>, graded in the open the next morning. The guide teaches you how the record is kept. The channel is where the record is made.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Get the Free PDF</h2>
+    <!-- ============================================================
+         FORMSPREE WIRING — ONE STEP REMAINING:
+         Create a form named "Lock-In Ledger (Mitchell Makes Vids)"
+         in the Formspree dashboard (notify: mitchell@msecomllc.com),
+         then replace the token LOCKIN-LEDGER-FORM-ID in the form
+         action below with the real form ID (e.g. formspree.io/f/abcdwxyz).
+         The AJAX handler + on-site confirmation + POST fallback are
+         already wired and follow the rank-and-rent network pattern.
+         ============================================================ -->
+    <div class="form-card">
+      <h3>Send me The Lock-In Ledger</h3>
+      <p>Drop your email and the download unlocks right here &mdash; no cost, no catch. We&rsquo;ll also send the occasional channel update; unsubscribe any time.</p>
+      <form id="ledger-form" action="https://formspree.io/f/LOCKIN-LEDGER-FORM-ID" method="post">
+        <label class="f">Email address
+          <input type="email" name="email" required placeholder="you@example.com" autocomplete="email">
+        </label>
+        <label class="f">First name (optional)
+          <input type="text" name="name" placeholder="So we can say thanks properly" autocomplete="given-name">
+        </label>
+        <input type="hidden" name="_subject" value="Lock-In Ledger download — Mitchell Makes Vids">
+        <input type="hidden" name="source" value="lock-in-ledger-landing">
+        <button class="btn" id="ledger-btn" type="submit">Get the free guide</button>
+        <p class="fineprint">We use your email only to deliver the guide and send occasional Mitchell Makes Vids updates. We never sell your information. See our <a href="/privacy-policy.html">Privacy Policy</a> and <a href="/terms-of-service.html">Terms of Service</a>.</p>
+      </form>
+      <div id="form-ok" role="status">
+        <h3>You&rsquo;re in &mdash; here&rsquo;s your copy.</h3>
+        <p>Your download should start automatically. If it doesn&rsquo;t, use the button:</p>
+        <a class="btn" id="dl-btn" href="/lock-in-ledger/lock-in-ledger.pdf" download>Download The Lock-In Ledger (PDF)</a>
+        <p style="margin-top:10px">Then run your ledger next to ours &mdash; <strong>tonight&rsquo;s lock-in posts at 8:00 AM ET on Mitchell Makes Vids</strong>, graded in the open tomorrow morning.</p>
+      </div>
+      <div class="promise"><strong>Our 24-hour promise:</strong> questions about the guide or the channel? Reply to any email we send or reach us through this page &mdash; every message gets a response within 24 hours, weekends included.</div>
+    </div>
+    <p class="disclaimer">The Lock-In Ledger is a free fan guide from Mitchell Makes Vids. Picks are opinion and sports commentary published for entertainment &mdash; not betting or financial advice. Never wager more than you can afford to lose. No payment is taken on this page.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Mitchell Makes Vids &middot; MS ECOM LLC, Troy, Michigan</p>
+    <p style="margin-top:8px"><a href="/">Vellops Home</a> &middot; <a href="/terms-of-service.html">Terms of Service</a> &middot; <a href="/privacy-policy.html">Privacy Policy</a> &middot; &copy; 2026 MS ECOM LLC. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var f=document.getElementById('ledger-form');
+  var ok=document.getElementById('form-ok');
+  var btn=document.getElementById('ledger-btn');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    btn.disabled=true; btn.textContent='Sending\u2026';
+    var done=function(){
+      f.style.display='none';
+      ok.style.display='block';
+      ok.scrollIntoView({behavior:'smooth',block:'center'});
+      var a=document.getElementById('dl-btn');
+      var tmp=document.createElement('a');
+      tmp.href=a.href; tmp.setAttribute('download','');
+      document.body.appendChild(tmp); tmp.click(); tmp.remove();
+    };
+    fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
+      .then(function(r){ if(r.ok){done();} else { f.submit(); } })
+      .catch(function(){ f.submit(); });
+  });
+})();
+</script>
+</body>
+</html>
