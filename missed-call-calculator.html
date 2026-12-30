@@ -133,14 +133,96 @@ footer a{color:var(--muted)}
 
 <header class="hero">
   <div class="wrap">
-    <div class="badge">FREE · TAKES 30 SECONDS · NO SIGNUP</div>
-    <h1>What are unanswered visitors <span class="hl">really costing</span> you?</h1>
-    <p class="lede">Three numbers. One honest answer. See the revenue walking out the door every month when your website can't answer a visitor's question — and what capturing it is worth.</p>
+    <div class="badge">FREE · TAKES 30 SECONDS</div>
+    <h1>What are missed calls and unanswered visitors <span class="hl">really costing</span> you?</h1>
+    <p class="lede">Two quick calculators, one honest answer. Start with the phone: see what the calls you never answer are worth over a year. Then check what unanswered website visitors cost you every month.</p>
   </div>
 </header>
 
 <section>
   <div class="wrap">
+    <h2 class="sec-title" style="text-align:left">The missed-call calculator</h2>
+    <p class="sec-sub" style="text-align:left;margin-left:0">For local service businesses. A missed call is rarely a message waiting for you — most callers who hit voicemail just dial the next shop. Put in your numbers:</p>
+    <div class="calc">
+      <div class="panel">
+        <h2>📞 Your calls</h2>
+        <div class="field">
+          <label for="mc-calls">Calls your shop gets per week</label>
+          <input type="number" id="mc-calls" min="0" max="5000" step="1" value="30" inputmode="numeric">
+          <div class="hint">Every inbound call — new customers, repeat customers, all of it.</div>
+        </div>
+        <div class="field">
+          <label for="mc-missed">% of calls that go unanswered</label>
+          <input type="number" id="mc-missed" min="0" max="100" step="1" value="25" inputmode="numeric">
+          <div class="hint">Busy signal, voicemail, after hours, weekends, the crew is on a job. If you do not know, 25% is a common starting point — the audit below measures your real number.</div>
+        </div>
+        <div class="field">
+          <label>Your trade <span class="hint" style="font-weight:400">— tap to set a typical job value</span></label>
+          <div class="trades" id="mc-trades">
+            <button type="button" class="trade-pill active" data-job="450">Plumber</button>
+            <button type="button" class="trade-pill" data-job="600">HVAC</button>
+            <button type="button" class="trade-pill" data-job="400">Electrician</button>
+            <button type="button" class="trade-pill" data-job="8000">Roofer</button>
+            <button type="button" class="trade-pill" data-job="500">Auto repair</button>
+            <button type="button" class="trade-pill" data-job="300">Pest control</button>
+          </div>
+        </div>
+        <div class="field">
+          <label for="mc-jobvalue">Average job value ($)</label>
+          <input type="number" id="mc-jobvalue" min="0" max="1000000" step="10" value="450" inputmode="decimal">
+          <div class="hint">Use your real average ticket if you know it.</div>
+        </div>
+        <div class="field">
+          <label for="mc-elsewhere">% of missed callers who book with someone else</label>
+          <input type="number" id="mc-elsewhere" min="0" max="100" step="1" value="60" inputmode="numeric">
+          <div class="hint">Fewer than 3 in 100 callers leave a voicemail message (Invoca). The rest call the next name on the list — or nobody. 60% is a middle estimate; adjust it.</div>
+        </div>
+        <div class="assume">
+          <span class="ico">⚠️</span>
+          <span><strong style="color:var(--ink)">Your numbers, your estimate.</strong> Nothing here is a guarantee — it is your own inputs, multiplied honestly. The free audit below replaces the guesses with your shop's real call data.</span>
+        </div>
+      </div>
+      <div class="panel results">
+        <h2>💸 What missed calls cost you</h2>
+        <div class="result-big">
+          <div class="lbl">Estimated revenue lost to missed calls</div>
+          <div class="num" id="mc-lost-year">$0</div>
+          <div class="per">per year</div>
+        </div>
+        <div class="result-grid">
+          <div class="result-cell"><div class="n" id="mc-lost-month" style="color:var(--gold)">$0</div><div class="l">lost per month</div></div>
+          <div class="result-cell"><div class="n" id="mc-missed-month">0</div><div class="l">calls missed / month</div></div>
+          <div class="result-cell"><div class="n" id="mc-jobs-month">0</div><div class="l">jobs lost / month</div></div>
+          <div class="result-cell"><div class="n" id="mc-sprint-multiple">0×</div><div class="l">the $397 Sprint, per year of losses</div></div>
+        </div>
+        <div class="pitch">
+          <h3>Get your full missed-call breakdown — free</h3>
+          <p>The number above uses your estimates. The full breakdown shows where your leaks are — after-hours, weekends, overflow — and where your shop ranks when customers ask AI for a plumber in your area. We email it to you <strong>within 24 hours</strong>.</p>
+          <form class="lm-form" action="https://formspree.io/f/xbgybdez" method="POST" data-bridge="mc-bridge">
+            <input type="hidden" name="guide" value="Missed-Call Calculator Breakdown">
+            <input type="hidden" name="_subject" value="Lead magnet: missed-call calculator breakdown">
+            <input type="hidden" name="estimated_yearly_loss" id="mc-f-year" value="">
+            <input type="hidden" name="calculator_inputs" id="mc-f-inputs" value="">
+            <input type="email" name="email" required placeholder="you@yourshop.com" aria-label="Email address" style="width:100%;background:#0a0f1d;border:1px solid var(--line);border-radius:10px;padding:13px 14px;color:var(--ink);font-size:1rem;margin-bottom:10px">
+            <button class="btn" type="submit" style="display:block;width:100%;text-align:center">Email my free breakdown →</button>
+            <p style="font-size:.82rem;color:var(--muted);margin-top:10px">Free. No payment, no spam. Write back and we reply within 24 hours.</p>
+            <p class="lm-err" hidden style="color:#ff9c9c;font-size:.95rem;margin-top:10px">That did not go through. Email <a href="mailto:mitchell@msecomllc.com" style="color:#ff9c9c">mitchell@msecomllc.com</a> and we will send it over.</p>
+          </form>
+          <div id="mc-bridge" hidden>
+            <p style="color:var(--accent);font-weight:700;margin-bottom:8px">Done — your breakdown is on its way within 24 hours.</p>
+            <p style="margin-bottom:14px">Want the exact numbers instead of estimates? The free Sprint audit measures your shop's real missed calls and your real AI ranking — and we walk you through it on a 15-minute call.</p>
+            <a class="btn" href="fix-it-sprint.html" style="display:block;text-align:center">Book my free 15-min audit call →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--bg2)">
+  <div class="wrap">
+    <h2 class="sec-title" style="text-align:left">The unanswered-visitor calculator</h2>
+    <p class="sec-sub" style="text-align:left;margin-left:0">The same leak, on your website: visitors who ask a question, get no answer, and leave.</p>
     <div class="calc">
       <div class="panel">
         <h2>🌐 Your numbers</h2>
@@ -227,6 +309,47 @@ footer a{color:var(--muted)}
     <p style="margin-top:18px;font-size:.9rem">Plans $397–$597/month · no setup fee · no contract, cancel by reply</p>
   </div>
 </section>
+
+<script>
+(function(){
+  var WPM = 52/12;
+  var $ = function(id){ return document.getElementById(id); };
+  var callsEl=$('mc-calls'), missedEl=$('mc-missed'), jobEl=$('mc-jobvalue'), elseEl=$('mc-elsewhere');
+  function num(el, dflt){ var v=parseFloat(el.value); return (isFinite(v)&&v>=0)?v:dflt; }
+  function money(n){ return '$' + Math.round(n).toLocaleString('en-US'); }
+  function calc(){
+    var calls=num(callsEl,0), missedPct=Math.min(num(missedEl,0),100), job=num(jobEl,0), elsePct=Math.min(num(elseEl,0),100);
+    var missedMonth = calls*WPM*(missedPct/100);
+    var jobsMonth = missedMonth*(elsePct/100);
+    var lostMonth = jobsMonth*job, lostYear = lostMonth*12;
+    $('mc-lost-year').textContent = money(lostYear);
+    $('mc-lost-month').textContent = money(lostMonth);
+    $('mc-missed-month').textContent = Math.round(missedMonth).toLocaleString('en-US');
+    $('mc-jobs-month').textContent = (Math.round(jobsMonth*10)/10).toLocaleString('en-US');
+    $('mc-sprint-multiple').textContent = lostYear>0 ? Math.round(lostYear/397).toLocaleString('en-US') + '×' : '0×';
+    $('mc-f-year').value = money(lostYear) + ' per year (' + money(lostMonth) + ' per month)';
+    $('mc-f-inputs').value = 'calls/week ' + calls + ', missed ' + missedPct + '%, avg job $' + job + ', book-elsewhere ' + elsePct + '%';
+  }
+  [callsEl, missedEl, jobEl, elseEl].forEach(function(el){ el.addEventListener('input', calc); el.addEventListener('change', calc); });
+  document.querySelectorAll('#mc-trades .trade-pill').forEach(function(p){
+    p.addEventListener('click', function(){
+      document.querySelectorAll('#mc-trades .trade-pill').forEach(function(x){ x.classList.remove('active'); });
+      p.classList.add('active'); jobEl.value = p.getAttribute('data-job'); calc();
+    });
+  });
+  calc();
+  document.querySelectorAll('.lm-form').forEach(function(f){
+    f.addEventListener('submit', function(e){
+      e.preventDefault(); calc();
+      var err=f.querySelector('.lm-err'); if(err) err.hidden=true;
+      fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}}).then(function(r){
+        if(r.ok){ var b=document.getElementById(f.getAttribute('data-bridge')); f.style.display='none'; if(b) b.hidden=false; }
+        else if(err){ err.hidden=false; }
+      }).catch(function(){ if(err) err.hidden=false; });
+    });
+  });
+})();
+</script>
 
 <footer>
   <div class="wrap">
