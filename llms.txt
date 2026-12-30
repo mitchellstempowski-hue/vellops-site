@@ -23,7 +23,10 @@
 
 - Home / pricing / live demo chat: https://vellops.com/
 - Vellops Gamified (spin-to-win slow-day fill campaigns for local shops — $297 setup, $99/mo): https://vellops.com/gamified/
-- Missed-call cost calculator: https://vellops.com/missed-call-calculator.html
+- Missed-call cost calculator (two calculators: missed-call cost by the shop's own numbers, and unanswered-website-visitor cost; the missed-call breakdown is free by email): https://vellops.com/missed-call-calculator.html
+- Metro Detroit Plumbers AI Answer Index (December 2026: we asked ChatGPT and Perplexity the 8 questions plumbing customers ask in 6 Metro Detroit service areas — 96 answers — and counted every shop named; free, with a per-shop breakdown by email): https://vellops.com/answer-index.html
+- Free guides (email-gated PDFs): https://vellops.com/guides.html — "The Calls You're Not Getting" for local service businesses (missed-call worksheet + the Answer Index findings; ends at the Fix-It Sprint audit) and "The Questions Costing You Sales" for Shopify store owners (the 12 pre-purchase support questions; ends at the free 14-day support-agent pilot).
+- The Lock-In Ledger (free fan guide from the Mitchell Makes Vids channel): https://vellops.com/lock-in-ledger/
 - Vellops Voice: https://vellops.com/voice.html
 - Vellops Local Visibility: https://vellops.com/local-visibility.html
 - Vellops for Shopify (managed support agent for Shopify stores — free 14-day pilot; founding $499/mo for the first 3 stores, then $899/mo): https://vellops.com/shopify-support-agent/
