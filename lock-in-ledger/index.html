@@ -97,26 +97,24 @@ footer a{color:#c9d3e6}
 
   <section>
     <h2>Get the Free PDF</h2>
-    <!-- ============================================================
-         FORMSPREE WIRING — ONE STEP REMAINING:
-         Create a form named "Lock-In Ledger (Mitchell Makes Vids)"
-         in the Formspree dashboard (notify: mitchell@msecomllc.com),
-         then replace the token LOCKIN-LEDGER-FORM-ID in the form
-         action below with the real form ID (e.g. formspree.io/f/abcdwxyz).
-         The AJAX handler + on-site confirmation + POST fallback are
-         already wired and follow the rank-and-rent network pattern.
-         ============================================================ -->
+    <!-- Formspree: the shared vellops.com lead-magnet form (same form as
+         /guides.html and the Shopify guide), with per-guide attribution via
+         the hidden guide/_subject/source fields below — submissions for this
+         magnet are identified by guide = "The Lock-In Ledger (Mitchell Makes Vids)".
+         AJAX handler + on-site confirmation + POST fallback follow the
+         rank-and-rent network pattern. -->
     <div class="form-card">
       <h3>Send me The Lock-In Ledger</h3>
       <p>Drop your email and the download unlocks right here &mdash; no cost, no catch. We&rsquo;ll also send the occasional channel update; unsubscribe any time.</p>
-      <form id="ledger-form" action="https://formspree.io/f/LOCKIN-LEDGER-FORM-ID" method="post">
+      <form id="ledger-form" action="https://formspree.io/f/xbgybdez" method="post" data-pdf="/lock-in-ledger/lock-in-ledger.pdf">
         <label class="f">Email address
           <input type="email" name="email" required placeholder="you@example.com" autocomplete="email">
         </label>
         <label class="f">First name (optional)
           <input type="text" name="name" placeholder="So we can say thanks properly" autocomplete="given-name">
         </label>
-        <input type="hidden" name="_subject" value="Lock-In Ledger download — Mitchell Makes Vids">
+        <input type="hidden" name="guide" value="The Lock-In Ledger (Mitchell Makes Vids)">
+        <input type="hidden" name="_subject" value="Lead magnet download: Lock-In Ledger">
         <input type="hidden" name="source" value="lock-in-ledger-landing">
         <button class="btn" id="ledger-btn" type="submit">Get the free guide</button>
         <p class="fineprint">We use your email only to deliver the guide and send occasional Mitchell Makes Vids updates. We never sell your information. See our <a href="/privacy-policy.html">Privacy Policy</a> and <a href="/terms-of-service.html">Terms of Service</a>.</p>
